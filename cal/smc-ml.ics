@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:2026-11-30-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:മംഗളവാർത്താക്കാലം (സൂവാ
@@ -33,7 +33,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-01-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:മംഗളവാർത്താക്കാലം (സൂവാ
@@ -55,7 +55,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-02-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:മംഗളവാർത്താക്കാലം (സൂവാ
@@ -77,7 +77,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-03-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:വിശുദ്ധ ഫ്രാൻസിസ് സേവ്യ
@@ -103,7 +103,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-04-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:ആദ്യവെള്ളി
@@ -125,7 +125,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-05-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:മംഗളവാർത്താക്കാലം (സൂവാ
@@ -148,7 +148,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-06-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:മംഗളവാർത്തക്കാലം രണ്ടാ
@@ -172,7 +172,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-07-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:വിശുദ്ധ അംബ്രോസ്
@@ -194,7 +194,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-08-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:പരിശുദ്ധ കന്യകാമറിയത്ത
@@ -222,7 +222,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-09-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:മംഗളവാർത്താക്കാലം (സൂവാ
@@ -245,7 +245,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-10-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:മംഗളവാർത്താക്കാലം (സൂവാ
@@ -267,7 +267,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-11-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:മംഗളവാർത്താക്കാലം (സൂവാ
@@ -290,7 +290,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-12-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:മംഗളവാർത്താക്കാലം (സൂവാ
@@ -313,7 +313,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-13-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:മംഗളവാർത്തക്കാലം മൂന്ന
@@ -337,7 +337,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-14-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:കുരിശിന്റെ വിശുദ്ധ യോഹന
@@ -360,7 +360,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-15-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:മംഗളവാർത്താക്കാലം (സൂവാ
@@ -383,7 +383,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-16-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:മംഗളവാർത്താക്കാലം (സൂവാ
@@ -406,7 +406,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:മംഗളവാർത്താക്കാലം (സൂവാ
@@ -428,7 +428,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:മൈലാപ്പൂരിലെ അത്ഭുതക്ക
@@ -454,7 +454,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:മംഗളവാർത്താക്കാലം (സൂവാ
@@ -477,7 +477,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:മംഗളവാർത്തക്കാലം നാലാം 
@@ -500,7 +500,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:മംഗളവാർത്താക്കാലം (സൂവാ
@@ -522,7 +522,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:മംഗളവാർത്താക്കാലം (സൂവാ
@@ -545,18 +545,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:മംഗളവാർത്താക്കാലം (സൂവാ
  റ)
 DESCRIPTION:മംഗളവാർത്തക്കാലം നാലാ
- ം ബുധൻ\n\nശിശുവിനുള്ള ഏശയ്യാ
- യുടെ നാമങ്ങൾ നമ്മുടെ ഏറ്റവ
- ും ആഴമുള്ള ആവശ്യങ്ങൾക്കുള
- ്ള ഉത്തരമാണ്.\n\nവായിക്കാം\, പ
- ്രാർഥിക്കാം: https://daily-word-reflections.github
- .io/?d=2026-12-23&r=smc&l=ml
+ ം ബുധൻ\nഎഫേസോസ് 4:17–24 · യോഹന്ന
+ ാൻ 1:43–51\nപഴയ മനുഷ്യനെ ദൂരെയെ
+ റിയുക\; ദൈവസാദൃശ്യത്തിൽ സൃ
+ ഷ്ടിക്കപ്പെട്ട പുതിയ മനുഷ
+ ്യനെ ധരിക്കുക.\n\nവായിക്കാം\, 
+ പ്രാർഥിക്കാം: https://daily-word-reflections.git
+ hub.io/?d=2026-12-23&r=smc&l=ml
 URL:https://daily-word-reflections.github.io/?d=2026-12-23&r=smc&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -568,16 +569,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-24-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:ക്രിസ്മസ് തലേന്ന്
 DESCRIPTION:മംഗളവാർത്തക്കാലം നാലാ
  ം വ്യാഴം · ക്രിസ്മസ് തലേന്ന
- ്\n\nദൈവം ചെറിയവയെ തെരഞ്ഞെടു
- ക്കുന്നു: ചെറിയ ബേത്ലെഹെം.\n
- \nവായിക്കാം\, പ്രാർഥിക്കാം: ht
- tps://daily-word-reflections.github.io/?d=2026-12-24&r=smc&l=ml
+ ്\nറോമാ 9:6–16 · മത്തായി 5:17–20\nദൈവ
+ വചനം ഒരിക്കലും പരാജയപ്പെട
+ ്ടിട്ടില്ല: ഇന്നു രാത്രി അ
+ തു മാംസം ധരിക്കുന്നു.\n\nവായ
+ ിക്കാം\, പ്രാർഥിക്കാം: https://daily
+ -word-reflections.github.io/?d=2026-12-24&r=smc&l=ml
 URL:https://daily-word-reflections.github.io/?d=2026-12-24&r=smc&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -589,7 +592,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-25-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:ക്രിസ്മസ് – നമ്മുടെ കർത
@@ -616,7 +619,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:ആദ്യരക്തസാക്ഷിയായ വിശു
@@ -642,7 +645,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:പിറവിക്കാലം ഒന്നാം ഞായർ
@@ -670,7 +673,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-28-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:തിരുബാലസഖ്യദിനം (കുഞ്ഞി
@@ -695,16 +698,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:പിറവിക്കാലം (യൽദാ)
 DESCRIPTION:പിറവിക്കാലം ഒന്നാം ചൊ
- വ്വ\nഗലാത്തിയാ 6:1–10 · ലൂക്കാ 2:
- 41–52\nബാല്യംമുതൽ ഈശോ തന്റെ പി
- താവിന്റെ ഭവനം അറിഞ്ഞു.\n\nവാ
- യിക്കാം\, പ്രാർഥിക്കാം: https://da
- ily-word-reflections.github.io/?d=2026-12-29&r=smc&l=ml
+ വ്വ\n2 കോറിന്തോസ് 1:18–22 · യോഹന്
+ നാൻ 13:31b–35\nമിശിഹായിൽ ദൈവത്തി
+ ന്റെ എല്ലാ വാഗ്ദാനങ്ങളും അ
+ തേ എന്നാണ്.\n\nവായിക്കാം\, പ്ര
+ ാർഥിക്കാം: https://daily-word-reflections.github.io/?d
+ =2026-12-29&r=smc&l=ml
 URL:https://daily-word-reflections.github.io/?d=2026-12-29&r=smc&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -716,16 +720,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:പിറവിക്കാലം (യൽദാ)
 DESCRIPTION:പിറവിക്കാലം ഒന്നാം ബു
- ധൻ\n2 കോറിന്തോസ് 12:6–10 · യോഹന്ന
- ാൻ 6:16–24\nബലഹീനതയിലാണു ദൈവശക
- ്തി പൂർണമാകുന്നത്.\n\nവായിക്
- കാം\, പ്രാർഥിക്കാം: https://daily-word-ref
- lections.github.io/?d=2026-12-30&r=smc&l=ml
+ ധൻ\nകൊളോസോസ് 3:12–17 · മത്തായി 2:1
+ –12\nജ്ഞാനികൾ ശിശുവിനെ അന്വേ
+ ഷിച്ചു\, അമ്മയായ മറിയത്തോട
+ ുകൂടെ കണ്ടെത്തി\, ആരാധിച്ച
+ ു.\n\nവായിക്കാം\, പ്രാർഥിക്കാ
+ ം: https://daily-word-reflections.github.io/?d=2026-12-30&r=smc&l=ml
 URL:https://daily-word-reflections.github.io/?d=2026-12-30&r=smc&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -737,7 +742,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:വർഷാവസാനം
@@ -760,7 +765,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-01-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:ഈശോയുടെ തിരുനാമം (നമ്മു
@@ -789,66 +794,72 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-02-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-SUMMARY:പിറവിക്കാലം (യൽദാ)
-DESCRIPTION:പിറവിക്കാലത്തെ ഒന്നാം
-  ശനി\n1 കോറിന്തോസ് 2:11–15 · ലൂക്
- കാ 12:35–40\nദൈവത്തിന്റെ ആഴങ്ങൾ 
- ദൈവാത്മാവുമാത്രം അറിയുന്
- നു\; വിവേചിച്ചറിയാൻ അവിടുന
- ്നു നമ്മെ പഠിപ്പിക്കുന്നു.
- \n\nവായിക്കാം\, പ്രാർഥിക്കാം: 
- https://daily-word-reflections.github.io/?d=2027-01-02&r=smc&l=ml
+SUMMARY:വിശുദ്ധ ചാവറ കുര്യാക്കോ
+ സ് ഏലിയാസ് · പിറവിക്കാലം ഒന
+ ്നാം ശനി
+DESCRIPTION:വിശുദ്ധ ചാവറ കുര്യാക്
+ കോസ് ഏലിയാസ് · പിറവിക്കാലം 
+ ഒന്നാം ശനി\nഉൽപത്തി 12:1–4 · ഏശ
+ യ്യാ 44:1–4 · 1 പത്രോസ് 4:12–19 · മത്
+ തായി 5:1–12\nദൈവം അബ്രാമിനെ വി
+ ളിച്ചു\; അദ്ദേഹത്തിന്റെ അന
+ ുസരണത്തിലൂടെ എല്ലാ കുടുംബ
+ ങ്ങളും അനുഗ്രഹിക്കപ്പെട്
+ ടു.\n\nവായിക്കാം\, പ്രാർഥിക്ക
+ ാം: https://daily-word-reflections.github.io/?d=2027-01-02&r=smc&l=m
+ l
 URL:https://daily-word-reflections.github.io/?d=2027-01-02&r=smc&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:നാളത്തെ വചനം: പിറവിക്ക
- ാലം (യൽദാ)
+DESCRIPTION:നാളത്തെ വചനം: വിശുദ്ധ ച
+ ാവറ കുര്യാക്കോസ് ഏലിയാസ് · 
+ പിറവിക്കാലം ഒന്നാം ശനി
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-03-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-SUMMARY:ദനഹാക്കാലം ഒന്നാം ഞായർ (
- ദനഹായ്ക്കു മുൻപുള്ള ഞായർ)
-DESCRIPTION:ദനഹാക്കാലം ഒന്നാം ഞായ
- ർ (ദനഹായ്ക്കു മുൻപുള്ള ഞായ
- ർ)\nപുറപ്പാട് 3:1–12 · ഏശയ്യാ 44:28
- –45:4 · 2 തിമോത്തേയോസ് 3:10–15 · ലൂക
- ്കാ 4:16–22a\nദൈവം തന്റെ ജനത്തിന
- ്റെ നിലവിളി കേട്ട് അവരെ മോ
- ചിപ്പിക്കാൻ ഇറങ്ങിവരുന്ന
- ു.\n\nവായിക്കാം\, പ്രാർഥിക്കാ
- ം: https://daily-word-reflections.github.io/?d=2027-01-03&r=smc&l=ml
+SUMMARY:പിറവിക്കാലം രണ്ടാം ഞായർ
+DESCRIPTION:പിറവിക്കാലം രണ്ടാം ഞാ
+ യർ\nപുറപ്പാട് 2:1–10 · ഏശയ്യാ 49:1
+ –6 · 2 തിമോത്തേയോസ് 2:16–26 · ലൂക്
+ കാ 2:21–35\nസ്ത്രീകളുടെ ധൈര്യത
+ ്തിലൂടെയും തന്റെ മറഞ്ഞിരി
+ ക്കുന്ന പരിപാലനയിലൂടെയും 
+ ദൈവം ശിശുവായ മോശയെ രക്ഷിച്
+ ചു.\n\nവായിക്കാം\, പ്രാർഥിക്ക
+ ാം: https://daily-word-reflections.github.io/?d=2027-01-03&r=smc&l=m
+ l
 URL:https://daily-word-reflections.github.io/?d=2027-01-03&r=smc&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:നാളത്തെ വചനം: ദനഹാക്കാ
- ലം ഒന്നാം ഞായർ (ദനഹായ്ക്കു 
- മുൻപുള്ള ഞായർ)
+DESCRIPTION:നാളത്തെ വചനം: പിറവിക്ക
+ ാലം രണ്ടാം ഞായർ
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-04-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:പിറവിക്കാലം (യൽദാ)
-DESCRIPTION:ദനഹാക്കാലത്തെ ഒന്നാം 
- തിങ്കൾ\n1 യോഹന്നാൻ 5:1–5 · യോഹന
- ്നാൻ 5:19–23\nഈശോയാണ് മിശിഹാ എന
- ്നു വിശ്വസിക്കുന്നവൻ ദൈവത
- ്തിൽനിന്നു ജനിച്ചവനാണ്.\n\nവ
- ായിക്കാം\, പ്രാർഥിക്കാം: https:/
- /daily-word-reflections.github.io/?d=2027-01-04&r=smc&l=ml
+DESCRIPTION:പിറവിക്കാലം രണ്ടാം തി
+ ങ്കൾ\nഎഫേസോസ് 4:7–12 · മത്തായി 6:
+ 16–21\nമിശിഹായുടെ ദാനത്തിന്റ
+ െ അളവനുസരിച്ച് നമ്മിൽ ഓരോര
+ ുത്തർക്കും കൃപ ലഭിച്ചിരിക
+ ്കുന്നു.\n\nവായിക്കാം\, പ്രാർ
+ ഥിക്കാം: https://daily-word-reflections.github.io/?d=2027-
+ 01-04&r=smc&l=ml
 URL:https://daily-word-reflections.github.io/?d=2027-01-04&r=smc&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -860,19 +871,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-05-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:ദനഹാത്തിരുനാളിന്റെ തലേ
  ന്ന്
-DESCRIPTION:ദനഹാക്കാലത്തെ ഒന്നാം 
- ചൊവ്വ · ദനഹാത്തിരുനാളിന്റ
- െ തലേന്ന്\nതീത്തോസ് 3:8–11 · ലൂ
- ക്കാ 13:23–30\nവിശ്വസിക്കുന്നവ
- ർ സത്പ്രവൃത്തികളിൽ ജാഗരൂക
- രായിരിക്കണം.\n\nവായിക്കാം\, പ
- ്രാർഥിക്കാം: https://daily-word-reflections.github
- .io/?d=2027-01-05&r=smc&l=ml
+DESCRIPTION:പിറവിക്കാലം രണ്ടാം ചൊ
+ വ്വ · ദനഹാത്തിരുനാളിന്റെ ത
+ ലേന്ന്\nഗലാത്തിയാ 6:1–10 · ലൂക്
+ കാ 2:41–52\nആത്മാവുള്ളവർ വീണുപ
+ ോയവരെ സൗമ്യതയോടെ വീണ്ടെടു
+ ക്കുന്നു.\n\nവായിക്കാം\, പ്രാ
+ ർഥിക്കാം: https://daily-word-reflections.github.io/?d=20
+ 27-01-05&r=smc&l=ml
 URL:https://daily-word-reflections.github.io/?d=2027-01-05&r=smc&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -884,7 +895,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-06-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:ദനഹാ · നമ്മുടെ കർത്താവിന
@@ -910,7 +921,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-07-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:ദനഹാക്കാലം
@@ -933,7 +944,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-08-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:സ്നാപകയോഹന്നാന്റെ ഓർമ
@@ -957,7 +968,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-09-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:ദനഹാക്കാലം
@@ -979,7 +990,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-10-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:ദനഹാക്കാലം രണ്ടാം ഞായർ
@@ -1002,7 +1013,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-11-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:ദനഹാക്കാലം
@@ -1024,7 +1035,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-12-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:ദനഹാക്കാലം
@@ -1046,7 +1057,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-13-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:ദനഹാക്കാലം
@@ -1068,7 +1079,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-14-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:വിശുദ്ധ ദേവസഹായം
@@ -1091,7 +1102,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-15-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:ശ്ലീഹന്മാരായ വിശുദ്ധ പത
@@ -1120,7 +1131,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-16-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:ദനഹാക്കാലം
@@ -1142,7 +1153,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-17-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:ദനഹാക്കാലം മൂന്നാം ഞായർ
@@ -1165,7 +1176,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-18-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:മൂന്നുനോമ്പ് ഒന്നാം ദിവ
@@ -1190,7 +1201,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-19-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:മൂന്നുനോമ്പ് രണ്ടാം ദിവ
@@ -1215,7 +1226,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-20-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:മൂന്നുനോമ്പ് മൂന്നാം ദി
@@ -1243,7 +1254,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-21-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:മൂന്നുനോമ്പിനുശേഷമുള്
@@ -1268,7 +1279,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-22-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:സുവിശേഷകരുടെ ഓർമ
@@ -1292,7 +1303,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-23-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:ദനഹാക്കാലം
@@ -1314,7 +1325,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-24-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:ദനഹാക്കാലം നാലാം ഞായർ
@@ -1339,7 +1350,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-25-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:വിശുദ്ധ പൗലോസിന്റെ മാനസ
@@ -1364,7 +1375,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-26-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:ഇന്ത്യയുടെ റിപ്പബ്ലിക് 
@@ -1389,7 +1400,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-27-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:ദനഹാക്കാലം
@@ -1410,7 +1421,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-28-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:വിശുദ്ധ തോമസ് അക്വീനാസ്
@@ -1434,7 +1445,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-29-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:ആദ്യരക്തസാക്ഷിയായ വിശു
@@ -1462,7 +1473,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-30-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:ദനഹാക്കാലം
@@ -1484,7 +1495,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-31-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:ദനഹാക്കാലം അഞ്ചാം ഞായർ
@@ -1507,17 +1518,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-01-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:ദനഹാക്കാലം
 DESCRIPTION:ദനഹാക്കാലത്തെ അഞ്ചാം 
- തിങ്കൾ\n2 തെസലോനിക്കാ 3:1–5 · മ
- ത്തായി 9:18–26\nഎല്ലാവർക്കും വ
- ിശ്വാസമില്ലെങ്കിലും കർത്
- താവ് വിശ്വസ്തനാണ്.\n\nവായിക്
- കാം\, പ്രാർഥിക്കാം: https://daily-word-ref
- lections.github.io/?d=2027-02-01&r=smc&l=ml
+ തിങ്കൾ\nഗലാത്തിയാ 3:21–25 · യോഹ
+ ന്നാൻ 5:41–47\nപൗലോസ്: മിശിഹായു
+ ടെ ആഗമനംവരെ നിയമം നമ്മുടെ 
+ പാലകനായിരുന്നു.\n\nവായിക്കാ
+ ം\, പ്രാർഥിക്കാം: https://daily-word-reflectio
+ ns.github.io/?d=2027-02-01&r=smc&l=ml
 URL:https://daily-word-reflections.github.io/?d=2027-02-01&r=smc&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1529,7 +1540,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-02-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:ഈശോയെ ദേവാലയത്തിൽ സമർപ്
@@ -1556,17 +1567,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-03-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:ദനഹാക്കാലം
 DESCRIPTION:ദനഹാക്കാലത്തെ അഞ്ചാം 
- ബുധൻ\n2 തിമോത്തേയോസ് 4:1–6 · യോ
- ഹന്നാൻ 4:27–38\nപൗലോസ്: അനുകൂലമ
- ായാലും പ്രതികൂലമായാലും വച
- നം പ്രസംഗിക്കുക.\n\nവായിക്കാ
- ം\, പ്രാർഥിക്കാം: https://daily-word-reflectio
- ns.github.io/?d=2027-02-03&r=smc&l=ml
+ ബുധൻ\nകൊളോസോസ് 2:6–10 · മത്തായി
+  12:15b–21\nപൗലോസ്: മിശിഹായിൽ വേര
+ ുപാകി പണിതുയർത്തപ്പെട്ട് 
+ അവിടുന്നിൽ ജീവിക്കുവിൻ.\n\nവ
+ ായിക്കാം\, പ്രാർഥിക്കാം: https:/
+ /daily-word-reflections.github.io/?d=2027-02-03&r=smc&l=ml
 URL:https://daily-word-reflections.github.io/?d=2027-02-03&r=smc&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1578,18 +1589,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-04-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:വിശുദ്ധ ജോൺ ഡി ബ്രിട്ടോ
 DESCRIPTION:ദനഹാക്കാലത്തെ അഞ്ചാം 
  വ്യാഴം · വിശുദ്ധ ജോൺ ഡി ബ്ര
- ിട്ടോ\n2 പത്രോസ് 3:14–18 · ലൂക്കാ
-  6:37–42\nപത്രോസ്: നമ്മുടെ കർത്ത
- ാവിന്റെ ദീർഘക്ഷമ രക്ഷാകരമ
- ാണെന്നു കരുതുവിൻ.\n\nവായിക്ക
- ാം\, പ്രാർഥിക്കാം: https://daily-word-reflec
- tions.github.io/?d=2027-02-04&r=smc&l=ml
+ ിട്ടോ\nഎഫേസോസ് 6:10–17 · മർക്കോ
+ സ് 9:33–37\nപൗലോസ്: ദൈവത്തിന്റെ 
+ എല്ലാ ആയുധങ്ങളും ധരിച്ച് പ
+ ിശാചിന്റെ തന്ത്രങ്ങൾക്കെ
+ തിരെ ഉറച്ചുനിൽക്കുവിൻ.\n\nവാ
+ യിക്കാം\, പ്രാർഥിക്കാം: https://da
+ ily-word-reflections.github.io/?d=2027-02-04&r=smc&l=ml
 URL:https://daily-word-reflections.github.io/?d=2027-02-04&r=smc&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1601,7 +1613,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-05-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:സകല മരിച്ചവിശ്വാസികളുട
@@ -1628,18 +1640,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-06-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:ദനഹാക്കാലം
 DESCRIPTION:ദനഹാക്കാലത്തെ അഞ്ചാം 
- ശനി\nവെളിപാട് 3:14–22 · മത്തായി 1
- 5:29–31\nലവൊദീക്യാക്കാർ മന്ദോഷ
- ്ണരായിരുന്നു\; ഞങ്ങൾക്ക് ഒ
- ന്നിനും കുറവില്ല എന്ന് അവർ
-  പറഞ്ഞു.\n\nവായിക്കാം\, പ്രാർഥ
- ിക്കാം: https://daily-word-reflections.github.io/?d=2027-02-
- 06&r=smc&l=ml
+ ശനി\n1 കോറിന്തോസ് 3:10–17 · ലൂക്ക
+ ാ 11:14–23\nഈശോമിശിഹാ എന്ന അടിസ്
+ ഥാനമല്ലാതെ മറ്റൊന്നു സ്ഥാ
+ പിക്കാൻ ആർക്കും സാധിക്കുക
+ യില്ലെന്നു പൗലോസ് പഠിപ്പി
+ ക്കുന്നു.\n\nവായിക്കാം\, പ്രാ
+ ർഥിക്കാം: https://daily-word-reflections.github.io/?d=20
+ 27-02-06&r=smc&l=ml
 URL:https://daily-word-reflections.github.io/?d=2027-02-06&r=smc&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1651,7 +1664,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-07-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:വലിയ നോമ്പിലെ ഒന്നാം ഞാ
@@ -1675,7 +1688,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-08-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:വിഭൂതി
@@ -1697,7 +1710,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-09-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:വലിയ നോമ്പുകാലം (സൗമാ റമ
@@ -1721,7 +1734,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-10-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:വലിയ നോമ്പുകാലം (സൗമാ റമ
@@ -1745,7 +1758,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-11-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:വലിയ നോമ്പുകാലം (സൗമാ റമ
@@ -1769,7 +1782,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-12-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:വലിയ നോമ്പുകാലം (സൗമാ റമ
@@ -1793,7 +1806,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-13-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:വലിയ നോമ്പുകാലം (സൗമാ റമ
@@ -1816,7 +1829,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-14-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:വലിയ നോമ്പിലെ രണ്ടാം ഞാ
@@ -1840,7 +1853,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-15-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:വലിയ നോമ്പുകാലം (സൗമാ റമ
@@ -1863,7 +1876,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-16-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:വലിയ നോമ്പുകാലം (സൗമാ റമ
@@ -1887,7 +1900,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-17-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:വലിയ നോമ്പുകാലം (സൗമാ റമ
@@ -1909,7 +1922,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-18-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:വലിയ നോമ്പുകാലം (സൗമാ റമ
@@ -1932,7 +1945,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-19-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:വലിയ നോമ്പുകാലം (സൗമാ റമ
@@ -1957,7 +1970,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-20-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:വലിയ നോമ്പുകാലം (സൗമാ റമ
@@ -1981,7 +1994,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-21-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:വലിയ നോമ്പിലെ മൂന്നാം ഞ
@@ -2005,7 +2018,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-22-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270223
 SUMMARY:വലിയ നോമ്പുകാലം (സൗമാ റമ
@@ -2029,7 +2042,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-23-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:വലിയ നോമ്പുകാലം (സൗമാ റമ
@@ -2052,7 +2065,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-24-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:വലിയ നോമ്പുകാലം (സൗമാ റമ
@@ -2075,7 +2088,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-25-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:വാഴ്ത്തപ്പെട്ട റാണി മരി
@@ -2100,7 +2113,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-26-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:വലിയ നോമ്പുകാലം (സൗമാ റമ
@@ -2125,7 +2138,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-27-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:വലിയ നോമ്പുകാലം (സൗമാ റമ
@@ -2148,7 +2161,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-28-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:വലിയ നോമ്പിലെ നാലാം ഞായ
@@ -2174,7 +2187,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-01-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:വലിയ നോമ്പുകാലം (സൗമാ റമ
@@ -2198,7 +2211,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-02-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:വലിയ നോമ്പുകാലം (സൗമാ റമ
@@ -2223,7 +2236,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-03-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:പാതിനോമ്പ്
@@ -2247,7 +2260,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-04-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:വലിയ നോമ്പുകാലം (സൗമാ റമ
@@ -2272,7 +2285,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-05-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:ആദ്യവെള്ളി
@@ -2297,7 +2310,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-06-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:വലിയ നോമ്പുകാലം (സൗമാ റമ
@@ -2322,7 +2335,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-07-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:വലിയ നോമ്പിലെ അഞ്ചാം ഞാ
@@ -2348,7 +2361,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-08-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270309
 SUMMARY:വലിയ നോമ്പുകാലം (സൗമാ റമ
@@ -2371,7 +2384,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-09-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 SUMMARY:വലിയ നോമ്പുകാലം (സൗമാ റമ
@@ -2395,7 +2408,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-10-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:വലിയ നോമ്പുകാലം (സൗമാ റമ
@@ -2419,7 +2432,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-11-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:വലിയ നോമ്പുകാലം (സൗമാ റമ
@@ -2444,7 +2457,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-12-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:വലിയ നോമ്പുകാലം (സൗമാ റമ
@@ -2470,7 +2483,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-13-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:വലിയ നോമ്പുകാലം (സൗമാ റമ
@@ -2495,7 +2508,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-14-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:വലിയ നോമ്പിലെ ആറാം ഞായർ
@@ -2519,7 +2532,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-15-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:വലിയ നോമ്പുകാലം (സൗമാ റമ
@@ -2542,7 +2555,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-16-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 SUMMARY:വലിയ നോമ്പുകാലം (സൗമാ റമ
@@ -2565,7 +2578,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-17-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:വലിയ നോമ്പുകാലം (സൗമാ റമ
@@ -2588,7 +2601,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-18-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:വലിയ നോമ്പുകാലം (സൗമാ റമ
@@ -2612,7 +2625,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-19-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:പരിശുദ്ധ കന്യകാമറിയത്ത
@@ -2641,7 +2654,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-20-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:വലിയ നോമ്പുകാലം (സൗമാ റമ
@@ -2665,7 +2678,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-21-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:ഓശാന ഞായർ · വലിയ നോമ്പില
@@ -2691,7 +2704,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-22-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270323
 SUMMARY:ഹാശാ ആഴ്ചയിലെ തിങ്കൾ
@@ -2716,7 +2729,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-23-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:ഹാശാ ആഴ്ചയിലെ ചൊവ്വ
@@ -2742,7 +2755,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-24-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:ഹാശാ ആഴ്ചയിലെ ബുധൻ
@@ -2768,7 +2781,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-25-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:കർത്താവിന്റെ അത്താഴത്ത
@@ -2797,7 +2810,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-26-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:ഹാശാആഴ്ച
@@ -2823,7 +2836,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-27-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:ഹാശാആഴ്ച
@@ -2845,7 +2858,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-28-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:ഉയിർപ്പുതിരുനാൾ: നമ്മുട
@@ -2873,7 +2886,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-29-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270329
 DTEND;VALUE=DATE:20270330
 SUMMARY:ഉയിർപ്പുകാലം (ഖ്യാംതാ)
@@ -2897,7 +2910,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-30-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270330
 DTEND;VALUE=DATE:20270331
 SUMMARY:ഉയിർപ്പുകാലം (ഖ്യാംതാ)
@@ -2921,7 +2934,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-31-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:ഉയിർപ്പുകാലം (ഖ്യാംതാ)
@@ -2946,7 +2959,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-01-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:ഉയിർപ്പുകാലം (ഖ്യാംതാ)
@@ -2971,7 +2984,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-02-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:ഉയിർപ്പുകാലം (ഖ്യാംതാ)
@@ -2997,7 +3010,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-03-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:ഉയിർപ്പുകാലം (ഖ്യാംതാ)
@@ -3021,7 +3034,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-04-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:ഉയിർപ്പുകാലത്തിലെ രണ്ട
@@ -3048,7 +3061,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-05-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270406
 SUMMARY:ഉയിർപ്പുകാലം (ഖ്യാംതാ)
@@ -3072,7 +3085,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-06-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:ഉയിർപ്പുകാലം (ഖ്യാംതാ)
@@ -3095,7 +3108,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-07-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:ഉയിർപ്പുകാലം (ഖ്യാംതാ)
@@ -3119,7 +3132,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-08-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:ഉയിർപ്പുകാലം (ഖ്യാംതാ)
@@ -3142,7 +3155,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-09-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
 SUMMARY:ഉയിർപ്പുകാലം (ഖ്യാംതാ)
@@ -3167,7 +3180,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-10-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:ഉയിർപ്പുകാലം (ഖ്യാംതാ)
@@ -3191,7 +3204,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-11-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:ഉയിർപ്പുകാലത്തിലെ മൂന്
@@ -3215,7 +3228,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-12-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270412
 DTEND;VALUE=DATE:20270413
 SUMMARY:ഉയിർപ്പുകാലം (ഖ്യാംതാ)
@@ -3239,7 +3252,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-13-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270414
 SUMMARY:ഉയിർപ്പുകാലം (ഖ്യാംതാ)
@@ -3263,7 +3276,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-14-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
 SUMMARY:ഉയിർപ്പുകാലം (ഖ്യാംതാ)
@@ -3285,7 +3298,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-15-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:ഉയിർപ്പുകാലം (ഖ്യാംതാ)
@@ -3310,7 +3323,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-16-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:ഉയിർപ്പുകാലം (ഖ്യാംതാ)
@@ -3334,7 +3347,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-17-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:ഉയിർപ്പുകാലം (ഖ്യാംതാ)
@@ -3357,7 +3370,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-18-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:ഉയിർപ്പുകാലത്തിലെ നാലാ
@@ -3388,7 +3401,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-19-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270419
 DTEND;VALUE=DATE:20270420
 SUMMARY:ഉയിർപ്പുകാലം (ഖ്യാംതാ)
@@ -3413,7 +3426,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-20-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270421
 SUMMARY:ഉയിർപ്പുകാലം (ഖ്യാംതാ)
@@ -3438,7 +3451,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-21-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:ഉയിർപ്പുകാലം (ഖ്യാംതാ)
@@ -3464,7 +3477,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-22-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
 SUMMARY:ഉയിർപ്പുകാലം (ഖ്യാംതാ)
@@ -3487,7 +3500,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-23-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:ഉയിർപ്പുകാലം (ഖ്യാംതാ)
@@ -3510,7 +3523,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-24-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:രക്തസാക്ഷിയായ വിശുദ്ധ ഗ
@@ -3539,7 +3552,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-25-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:ഉയിർപ്പുകാലത്തിലെ അഞ്ച
@@ -3567,7 +3580,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-26-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270427
 SUMMARY:ഉയിർപ്പുകാലം (ഖ്യാംതാ)
@@ -3591,7 +3604,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-27-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270428
 SUMMARY:ഉയിർപ്പുകാലം (ഖ്യാംതാ)
@@ -3614,7 +3627,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-28-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
 SUMMARY:ഉയിർപ്പുകാലം (ഖ്യാംതാ)
@@ -3638,7 +3651,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-29-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
 SUMMARY:സിയെന്നായിലെ വിശുദ്ധ കത
@@ -3664,7 +3677,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-30-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:ഉയിർപ്പുകാലം (ഖ്യാംതാ)
@@ -3689,7 +3702,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-01-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:തൊഴിലാളികളുടെ മധ്യസ്ഥന
@@ -3717,7 +3730,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-02-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:ഉയിർപ്പുകാലത്തിലെ ആറാം 
@@ -3743,7 +3756,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-03-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270504
 SUMMARY:മാർ പീലിപ്പോസും മാർ യാക
@@ -3770,7 +3783,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-04-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
 SUMMARY:ഉയിർപ്പുകാലം (ഖ്യാംതാ)
@@ -3793,7 +3806,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-05-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270506
 SUMMARY:ഉയിർപ്പുകാലം (ഖ്യാംതാ)
@@ -3817,7 +3830,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-06-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:ഈശോയുടെ സ്വർഗാരോഹണം
@@ -3843,7 +3856,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-07-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270507
 DTEND;VALUE=DATE:20270508
 SUMMARY:ആദ്യവെള്ളി
@@ -3866,7 +3879,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-08-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:ഉയിർപ്പുകാലം (ഖ്യാംതാ)
@@ -3890,7 +3903,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-09-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:ഉയിർപ്പുകാലത്തിലെ ഏഴാം 
@@ -3920,7 +3933,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-10-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270510
 DTEND;VALUE=DATE:20270511
 SUMMARY:ഉയിർപ്പുകാലം (ഖ്യാംതാ)
@@ -3944,7 +3957,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-11-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270512
 SUMMARY:ഉയിർപ്പുകാലം (ഖ്യാംതാ)
@@ -3968,7 +3981,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-12-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270512
 DTEND;VALUE=DATE:20270513
 SUMMARY:ഉയിർപ്പുകാലം (ഖ്യാംതാ)
@@ -3994,7 +4007,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-13-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:ഉയിർപ്പുകാലം (ഖ്യാംതാ)
@@ -4020,7 +4033,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-14-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270515
 SUMMARY:മാർ മത്തിയാസ് ശ്ലീഹാ
@@ -4045,7 +4058,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-15-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:വിളവുകളുടെ സംരക്ഷകയായ പ
@@ -4073,7 +4086,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-16-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:ശ്ലീഹാക്കാലത്തിലെ ഒന്ന
@@ -4102,7 +4115,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-17-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270517
 DTEND;VALUE=DATE:20270518
 SUMMARY:സഭയുടെ മാതാവായ പരിശുദ്ധ
@@ -4129,7 +4142,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-18-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:ശ്ലീഹാക്കാലത്തിലെ ഒന്ന
@@ -4155,7 +4168,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-19-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270519
 DTEND;VALUE=DATE:20270520
 SUMMARY:ശ്ലീഹാക്കാലത്തിലെ ഒന്ന
@@ -4179,7 +4192,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-20-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270521
 SUMMARY:ശ്ലീഹാക്കാലത്തിലെ ഒന്ന
@@ -4205,7 +4218,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-21-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270521
 DTEND;VALUE=DATE:20270522
 SUMMARY:സ്വർണവെള്ളി
@@ -4230,7 +4243,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-22-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:ശ്ലീഹാക്കാലത്തിലെ ഒന്ന
@@ -4254,7 +4267,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-23-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:ശ്ലീഹാക്കാലത്തിലെ രണ്ട
@@ -4285,7 +4298,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-24-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270524
 DTEND;VALUE=DATE:20270525
 SUMMARY:ശ്ലീഹാക്കാലത്തിലെ രണ്ട
@@ -4310,7 +4323,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-25-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270526
 SUMMARY:ശ്ലീഹാക്കാലത്തിലെ രണ്ട
@@ -4335,7 +4348,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-26-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270527
 SUMMARY:ശ്ലീഹാക്കാലത്തിലെ രണ്ട
@@ -4360,7 +4373,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-27-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270528
 SUMMARY:ശ്ലീഹാക്കാലത്തിലെ രണ്ട
@@ -4392,7 +4405,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-28-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:ശ്ലീഹാക്കാലത്തിലെ രണ്ട
@@ -4417,7 +4430,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-29-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 SUMMARY:ശ്ലീഹാക്കാലത്തിലെ രണ്ട
@@ -4442,7 +4455,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-30-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 SUMMARY:ശ്ലീഹാക്കാലത്തിലെ മൂന്
@@ -4467,7 +4480,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-31-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:പരിശുദ്ധ കന്യകാമറിയത്ത
@@ -4494,7 +4507,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-01-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 SUMMARY:വിശുദ്ധ ജസ്റ്റിൻ\, രക്തസ
@@ -4522,7 +4535,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-02-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270602
 DTEND;VALUE=DATE:20270603
 SUMMARY:ശ്ലീഹാക്കാലത്തിലെ മൂന്
@@ -4547,7 +4560,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-03-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270603
 DTEND;VALUE=DATE:20270604
 SUMMARY:ശ്ലീഹാക്കാലത്തിലെ മൂന്
@@ -4573,7 +4586,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-04-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:ശ്ലീഹാക്കാലത്തിലെ മൂന്
@@ -4605,7 +4618,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-05-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270605
 DTEND;VALUE=DATE:20270606
 SUMMARY:ശ്ലീഹാക്കാലത്തിലെ മൂന്
@@ -4638,7 +4651,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-06-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270607
 SUMMARY:ശ്ലീഹാക്കാലത്തിലെ നാലാ
@@ -4666,7 +4679,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-07-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270607
 DTEND;VALUE=DATE:20270608
 SUMMARY:ശ്ലീഹാക്കാലത്തിലെ നാലാ
@@ -4691,7 +4704,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-08-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270608
 DTEND;VALUE=DATE:20270609
 SUMMARY:വിശുദ്ധ മറിയം ത്രേസ്യ
@@ -4718,7 +4731,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-09-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270609
 DTEND;VALUE=DATE:20270610
 SUMMARY:മാർ അപ്രേം
@@ -4743,7 +4756,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-10-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270611
 SUMMARY:ശ്ലീഹാക്കാലത്തിലെ നാലാ
@@ -4767,7 +4780,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-11-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270611
 DTEND;VALUE=DATE:20270612
 SUMMARY:മാർ ബർണബാസ് ശ്ലീഹാ
@@ -4794,7 +4807,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-12-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270613
 SUMMARY:ശ്ലീഹാക്കാലത്തിലെ നാലാ
@@ -4818,7 +4831,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-13-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270613
 DTEND;VALUE=DATE:20270614
 SUMMARY:ശ്ലീഹാക്കാലത്തിലെ അഞ്ച
@@ -4846,7 +4859,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-14-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270615
 SUMMARY:ശ്ലീഹാക്കാലത്തിലെ അഞ്ച
@@ -4873,7 +4886,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-15-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:ശ്ലീഹാക്കാലത്തിലെ അഞ്ച
@@ -4901,7 +4914,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-16-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270617
 SUMMARY:ശ്ലീഹാക്കാലത്തിലെ അഞ്ച
@@ -4927,7 +4940,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-17-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270617
 DTEND;VALUE=DATE:20270618
 SUMMARY:ശ്ലീഹാക്കാലത്തിലെ അഞ്ച
@@ -4952,7 +4965,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-18-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270618
 DTEND;VALUE=DATE:20270619
 SUMMARY:ശ്ലീഹാക്കാലത്തിലെ അഞ്ച
@@ -4978,7 +4991,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-19-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270619
 DTEND;VALUE=DATE:20270620
 SUMMARY:വിശുദ്ധ ജെർവാസിസും പ്രോ
@@ -5003,7 +5016,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-20-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270620
 DTEND;VALUE=DATE:20270621
 SUMMARY:ശ്ലീഹാക്കാലത്തിലെ ആറാം 
@@ -5029,7 +5042,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-21-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270621
 DTEND;VALUE=DATE:20270622
 SUMMARY:വിശുദ്ധ അലോഷ്യസ് ഗോൺസാഗ
@@ -5054,7 +5067,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-22-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270622
 DTEND;VALUE=DATE:20270623
 SUMMARY:രക്തസാക്ഷികളായ വിശുദ്ധ 
@@ -5086,7 +5099,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-23-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270623
 DTEND;VALUE=DATE:20270624
 SUMMARY:ശ്ലീഹാക്കാലത്തിലെ ആറാം 
@@ -5111,7 +5124,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-24-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270624
 DTEND;VALUE=DATE:20270625
 SUMMARY:സ്നാപകയോഹന്നാന്റെ ജനനം
@@ -5138,7 +5151,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-25-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270625
 DTEND;VALUE=DATE:20270626
 SUMMARY:ശ്ലീഹാക്കാലത്തിലെ ആറാം 
@@ -5163,7 +5176,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-26-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270626
 DTEND;VALUE=DATE:20270627
 SUMMARY:ശ്ലീഹാക്കാലത്തിലെ ആറാം 
@@ -5188,7 +5201,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-27-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270627
 DTEND;VALUE=DATE:20270628
 SUMMARY:ശ്ലീഹാക്കാലത്തിലെ ഏഴാം 
@@ -5214,7 +5227,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-28-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270628
 DTEND;VALUE=DATE:20270629
 SUMMARY:വിശുദ്ധ ഇരണേവൂസ്\, മെത്ര
@@ -5248,7 +5261,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-29-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270629
 DTEND;VALUE=DATE:20270630
 SUMMARY:മാർ പത്രോസും മാർ പൗലോസു
@@ -5276,7 +5289,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-30-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:ശ്ലീഹാക്കാലത്തിലെ ഏഴാം 
@@ -5303,7 +5316,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-01-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 SUMMARY:ശ്ലീഹാക്കാലത്തിലെ ഏഴാം 
@@ -5329,7 +5342,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-02-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270702
 DTEND;VALUE=DATE:20270703
 SUMMARY:ഈശോയുടെ എഴുപത് ശിഷ്യന്മ
@@ -5357,7 +5370,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-03-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270703
 DTEND;VALUE=DATE:20270704
 SUMMARY:മാർ തോമാശ്ലീഹായുടെ ദുക്
@@ -5385,7 +5398,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-04-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270704
 DTEND;VALUE=DATE:20270705
 SUMMARY:കൈത്താക്കാലത്തിലെ ഒന്ന
@@ -5417,7 +5430,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-05-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270705
 DTEND;VALUE=DATE:20270706
 SUMMARY:കൈത്താക്കാലത്തിലെ ഒന്ന
@@ -5444,7 +5457,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-06-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270706
 DTEND;VALUE=DATE:20270707
 SUMMARY:വിശുദ്ധ മരിയ ഗൊരേത്തി (Mari
@@ -5472,7 +5485,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-07-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270707
 DTEND;VALUE=DATE:20270708
 SUMMARY:കൈത്താക്കാലത്തിലെ ഒന്ന
@@ -5497,7 +5510,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-08-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270708
 DTEND;VALUE=DATE:20270709
 SUMMARY:കൈത്താക്കാലത്തിലെ ഒന്ന
@@ -5524,7 +5537,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-09-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270709
 DTEND;VALUE=DATE:20270710
 SUMMARY:നിസിബിസിലെ മാർ യാക്കോബ്
@@ -5551,7 +5564,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-10-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270710
 DTEND;VALUE=DATE:20270711
 SUMMARY:കൈത്താക്കാലത്തിലെ ഒന്ന
@@ -5577,7 +5590,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-11-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270711
 DTEND;VALUE=DATE:20270712
 SUMMARY:കൈത്താക്കാലത്തിലെ രണ്ട
@@ -5605,7 +5618,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-12-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270712
 DTEND;VALUE=DATE:20270713
 SUMMARY:കൈത്താക്കാലത്തിലെ രണ്ട
@@ -5631,7 +5644,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-13-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270713
 DTEND;VALUE=DATE:20270714
 SUMMARY:കൈത്താക്കാലത്തിലെ രണ്ട
@@ -5657,7 +5670,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-14-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270714
 DTEND;VALUE=DATE:20270715
 SUMMARY:കൈത്താക്കാലത്തിലെ രണ്ട
@@ -5685,7 +5698,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-15-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270715
 DTEND;VALUE=DATE:20270716
 SUMMARY:വിശുദ്ധ കുര്യാക്കോസും വ
@@ -5718,7 +5731,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-16-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270716
 DTEND;VALUE=DATE:20270717
 SUMMARY:കർമ്മലമാതാവിന്റെ തിരുന
@@ -5757,7 +5770,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-17-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270717
 DTEND;VALUE=DATE:20270718
 SUMMARY:കൈത്താക്കാലത്തിലെ രണ്ട
@@ -5784,7 +5797,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-18-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270718
 DTEND;VALUE=DATE:20270719
 SUMMARY:കൈത്താക്കാലത്തിലെ മൂന്
@@ -5812,7 +5825,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-19-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270719
 DTEND;VALUE=DATE:20270720
 SUMMARY:കൈത്താക്കാലത്തിലെ മൂന്
@@ -5839,7 +5852,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-20-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270720
 DTEND;VALUE=DATE:20270721
 SUMMARY:കൈത്താക്കാലത്തിലെ മൂന്
@@ -5867,7 +5880,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-21-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270721
 DTEND;VALUE=DATE:20270722
 SUMMARY:കൈത്താക്കാലത്തിലെ മൂന്
@@ -5895,7 +5908,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-22-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270722
 DTEND;VALUE=DATE:20270723
 SUMMARY:വിശുദ്ധ മഗ്ദലേന മറിയം
@@ -5925,7 +5938,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-23-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270723
 DTEND;VALUE=DATE:20270724
 SUMMARY:കൈത്താക്കാലത്തിലെ മൂന്
@@ -5954,7 +5967,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-24-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270724
 DTEND;VALUE=DATE:20270725
 SUMMARY:കൈത്താക്കാലത്തിലെ മൂന്
@@ -5981,7 +5994,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-25-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270725
 DTEND;VALUE=DATE:20270726
 SUMMARY:കൈത്താക്കാലത്തിലെ നാലാ
@@ -6007,7 +6020,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-26-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270726
 DTEND;VALUE=DATE:20270727
 SUMMARY:വിശുദ്ധ യോവാക്കിമും വിശ
@@ -6037,7 +6050,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-27-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270727
 DTEND;VALUE=DATE:20270728
 SUMMARY:കൈത്താക്കാലത്തിലെ നാലാ
@@ -6063,7 +6076,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-28-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270728
 DTEND;VALUE=DATE:20270729
 SUMMARY:വിശുദ്ധ അൽഫോൻസാ
@@ -6090,7 +6103,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-29-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270729
 DTEND;VALUE=DATE:20270730
 SUMMARY:വിശുദ്ധ മർത്താ
@@ -6116,7 +6129,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-30-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270730
 DTEND;VALUE=DATE:20270731
 SUMMARY:കൈത്താക്കാലത്തിലെ നാലാ
@@ -6141,7 +6154,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-31-smc-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T054213Z
+DTSTAMP:20261207T123627Z
 DTSTART;VALUE=DATE:20270731
 DTEND;VALUE=DATE:20270801
 SUMMARY:ലൊയോളയിലെ വിശുദ്ധ ഇഗ്നേ
