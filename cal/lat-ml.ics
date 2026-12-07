@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:2026-11-30-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:വിശുദ്ധ അന്ത്രയോസ് അപ്പ
@@ -34,7 +34,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-01-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:ആഗമനകാലം
@@ -56,7 +56,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-02-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:ആഗമനകാലം
@@ -78,7 +78,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-03-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:വ്യാഴം · വിശുദ്ധ ഫ്രാൻസി
@@ -105,7 +105,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-04-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:ആഗമനകാലം
@@ -126,7 +126,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-05-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:ആഗമനകാലം
@@ -148,7 +148,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-06-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:ആഗമനകാലം രണ്ടാം ഞായർ
@@ -170,7 +170,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-07-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:തിങ്കൾ · വിശുദ്ധ അംബ്രോസ
@@ -195,7 +195,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-08-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:പരിശുദ്ധ കന്യകാമറിയത്ത
@@ -221,7 +221,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-09-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:ആഗമനകാലം
@@ -241,7 +241,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-10-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:ആഗമനകാലം
@@ -262,7 +262,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-11-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:ആഗമനകാലം
@@ -283,7 +283,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-12-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:ശനി · ഗ്വാദലൂപ്പെ മാതാവ്
@@ -306,7 +306,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-13-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:ആഗമനകാലം മൂന്നാം ഞായർ (ആ
@@ -330,7 +330,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-14-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:തിങ്കൾ · കുരിശിന്റെ വിശു
@@ -358,7 +358,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-15-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:ആഗമനകാലം
@@ -379,7 +379,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-16-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:ആഗമനകാലം
@@ -401,7 +401,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:ഡിസംബർ 17 · ആഗമനകാല പ്രവൃത
@@ -426,7 +426,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:ഡിസംബർ 18 · ആഗമനകാല പ്രവൃത
@@ -451,7 +451,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:ഡിസംബർ 19 · ആഗമനകാല പ്രവൃത
@@ -476,7 +476,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:ആഗമനകാലം നാലാം ഞായർ
@@ -499,7 +499,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:ഡിസംബർ 21 · ആഗമനകാല പ്രവൃത
@@ -525,7 +525,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:ഡിസംബർ 22 · ആഗമനകാല പ്രവൃത
@@ -551,7 +551,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:ഡിസംബർ 23 · ആഗമനകാല പ്രവൃത
@@ -576,7 +576,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-24-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:ഡിസംബർ 24 · ആഗമനകാല പ്രവൃത
@@ -603,7 +603,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-25-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:കർത്താവിന്റെ തിരുപ്പിറ
@@ -629,7 +629,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:പ്രഥമരക്തസാക്ഷിയായ വിശ
@@ -656,7 +656,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:യേശു\, മറിയം\, ജോസഫ് എന്നി
@@ -683,7 +683,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-28-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:കുഞ്ഞിപ്പൈതങ്ങൾ\, രക്തസ
@@ -709,7 +709,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:ഡിസംബർ 29 · ക്രിസ്മസ് അഷ്ട
@@ -734,7 +734,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:ഡിസംബർ 30 · ക്രിസ്മസ് അഷ്ട
@@ -760,7 +760,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:ഡിസംബർ 31 · ക്രിസ്മസ് അഷ്ട
@@ -785,7 +785,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-01-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:ദൈവമാതാവായ പരിശുദ്ധ മറി
@@ -813,7 +813,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-02-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:ജനുവരി 2 · മഹാനായ വിശുദ്ധ 
@@ -844,7 +844,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-03-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:കർത്താവിന്റെ പ്രത്യക്ഷ
@@ -869,7 +869,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-04-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:ജനുവരി 4 · പ്രത്യക്ഷീകരണ
@@ -895,7 +895,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-05-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:ജനുവരി 5 · പ്രത്യക്ഷീകരണ
@@ -920,7 +920,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-06-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:ജനുവരി 6 · പ്രത്യക്ഷീകരണ
@@ -930,9 +930,10 @@ DESCRIPTION:ജനുവരി 6 · പ്രത്യക്ഷീകര
  ന്നാൻ 4:11–18 · സങ്കീർത്തനം 72:1–2\
  , 10\, 12–13 · മർക്കോസ് 6:45–52\nയേശു മ
  ലയിൽ പ്രാർഥിക്കുന്നു\; നാം 
- വലയുന്നത് അവൻ കാണുന്നു.\n\nവ
- ായിക്കാം\, പ്രാർഥിക്കാം: https:/
- /daily-word-reflections.github.io/?d=2027-01-06&r=lat&l=ml
+ വലയുന്നത് അവിടുന്ന് കാണുന
+ ്നു.\n\nവായിക്കാം\, പ്രാർഥിക്
+ കാം: https://daily-word-reflections.github.io/?d=2027-01-06&r=lat&
+ l=ml
 URL:https://daily-word-reflections.github.io/?d=2027-01-06&r=lat&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -945,7 +946,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-07-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:ജനുവരി 7 · പ്രത്യക്ഷീകരണ
@@ -971,7 +972,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-08-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:ജനുവരി 8 · പ്രത്യക്ഷീകരണ
@@ -981,10 +982,10 @@ DESCRIPTION:ജനുവരി 8 · പ്രത്യക്ഷീകര
  ോഹന്നാൻ 5:5–13 · സങ്കീർത്തനം 147:
  12–15\, 19–20 · ലൂക്കാ 5:12–16\nകുഷ്ഠരോ
  ഗി യേശുവിന്റെ ശക്തിയിൽ ആശ്
- രയിച്ച് അവന്റെ മനസ്സു ചോദി
- ക്കുന്നു.\n\nവായിക്കാം\, പ്രാ
- ർഥിക്കാം: https://daily-word-reflections.github.io/?d=20
- 27-01-08&r=lat&l=ml
+ രയിച്ച് അവിടുത്തെ മനസ്സു ച
+ ോദിക്കുന്നു.\n\nവായിക്കാം\, പ
+ ്രാർഥിക്കാം: https://daily-word-reflections.github
+ .io/?d=2027-01-08&r=lat&l=ml
 URL:https://daily-word-reflections.github.io/?d=2027-01-08&r=lat&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -997,7 +998,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-09-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:ജനുവരി 9 · പ്രത്യക്ഷീകരണ
@@ -1006,10 +1007,10 @@ DESCRIPTION:ജനുവരി 9 · പ്രത്യക്ഷീകര
  ണത്തിനുശേഷമുള്ള ശനി\n1 യോഹന
  ്നാൻ 5:14–21 · സങ്കീർത്തനം 149:1–6\, 
  9 · യോഹന്നാൻ 3:22–30\nയേശു മണവാളന
- ാണ്\; യോഹന്നാൻ അവന്റെ സ്നേഹ
- ിതൻ.\n\nവായിക്കാം\, പ്രാർഥിക്
- കാം: https://daily-word-reflections.github.io/?d=2027-01-09&r=lat&
- l=ml
+ ാണ്\; യോഹന്നാൻ അവിടുത്തെ സ്
+ നേഹിതൻ.\n\nവായിക്കാം\, പ്രാർഥ
+ ിക്കാം: https://daily-word-reflections.github.io/?d=2027-01-
+ 09&r=lat&l=ml
 URL:https://daily-word-reflections.github.io/?d=2027-01-09&r=lat&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1022,7 +1023,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-10-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:കർത്താവിന്റെ മാമ്മോദീസ
@@ -1046,7 +1047,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-11-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:ആണ്ടുവട്ടക്കാലം
@@ -1068,7 +1069,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-12-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:ആണ്ടുവട്ടക്കാലം
@@ -1090,7 +1091,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-13-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:ആണ്ടുവട്ടക്കാലം
@@ -1113,7 +1114,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-14-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:ആണ്ടുവട്ടക്കാലം
@@ -1135,7 +1136,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-15-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:ആണ്ടുവട്ടക്കാലം
@@ -1158,7 +1159,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-16-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:ആണ്ടുവട്ടക്കാലം
@@ -1180,7 +1181,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-17-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:ആണ്ടുവട്ടം രണ്ടാം ഞായർ
@@ -1203,7 +1204,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-18-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:ആണ്ടുവട്ടക്കാലം
@@ -1226,7 +1227,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-19-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:ആണ്ടുവട്ടക്കാലം
@@ -1248,7 +1249,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-20-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:ബുധൻ · വിശുദ്ധ ഫാബിയനും 
@@ -1274,7 +1275,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-21-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:കന്യകയും രക്തസാക്ഷിയുമ
@@ -1300,7 +1301,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-22-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:ആണ്ടുവട്ടക്കാലം
@@ -1323,7 +1324,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-23-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:ആണ്ടുവട്ടക്കാലം
@@ -1346,7 +1347,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-24-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:ആണ്ടുവട്ടം മൂന്നാം ഞായർ
@@ -1371,7 +1372,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-25-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:വിശുദ്ധ പൗലോസ് അപ്പസ്തോ
@@ -1398,7 +1399,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-26-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:വിശുദ്ധരായ തിമോത്തിയും 
@@ -1425,7 +1426,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-27-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:ആണ്ടുവട്ടക്കാലം
@@ -1448,7 +1449,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-28-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:വേദപാരംഗതനും വൈദികനുമാ
@@ -1473,7 +1474,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-29-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:ആണ്ടുവട്ടക്കാലം
@@ -1496,7 +1497,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-30-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:ആണ്ടുവട്ടക്കാലം
@@ -1518,7 +1519,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-31-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:ആണ്ടുവട്ടം നാലാം ഞായർ
@@ -1542,7 +1543,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-01-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:ആണ്ടുവട്ടക്കാലം
@@ -1564,20 +1565,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-02-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:കർത്താവിന്റെ സമർപ്പണം
 DESCRIPTION:കർത്താവിന്റെ സമർപ്പണം
- \nമലാക്കി 3:1–4 (അല്ലെങ്കിൽ ഹെ
- ബ്രായർ 2:14–18) · സങ്കീർത്തനം 24:7
- –10 · ലൂക്കാ 2:22–40 (അല്ലെങ്കിൽ 
- ലൂക്കാ 2:22–32)\nജനനത്തിനു നാൽപ
- തു ദിവസത്തിനുശേഷം യേശു ദേവ
- ാലയത്തിൽ സമർപ്പിക്കപ്പെട
- ുന്നു.\n\nവായിക്കാം\, പ്രാർഥി
- ക്കാം: https://daily-word-reflections.github.io/?d=2027-02-02&
- r=lat&l=ml
+ \nമലാക്കി 3:1–4 · സങ്കീർത്തനം 24:
+ 7–10 · ഹെബ്രായർ 2:14–18 · ലൂക്കാ 2:22
+ –40 (അല്ലെങ്കിൽ ലൂക്കാ 2:22–32)\nജ
+ നനത്തിനു നാൽപതു ദിവസത്തിന
+ ുശേഷം യേശു ദേവാലയത്തിൽ സമർ
+ പ്പിക്കപ്പെടുന്നു.\n\nവായിക
+ ്കാം\, പ്രാർഥിക്കാം: https://daily-word-
+ reflections.github.io/?d=2027-02-02&r=lat&l=ml
 URL:https://daily-word-reflections.github.io/?d=2027-02-02&r=lat&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1589,7 +1589,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-03-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:വിശുദ്ധ ബ്ലെയ്സ്\; വിശുദ
@@ -1615,7 +1615,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-04-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:ആണ്ടുവട്ടക്കാലം
@@ -1639,7 +1639,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-05-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:കന്യകയും രക്തസാക്ഷിയുമ
@@ -1663,7 +1663,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-06-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:വിശുദ്ധ പോൾ മിക്കിയും സ
@@ -1689,7 +1689,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-07-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:ആണ്ടുവട്ടം അഞ്ചാം ഞായർ
@@ -1712,7 +1712,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-08-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:ആണ്ടുവട്ടക്കാലം
@@ -1734,7 +1734,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-09-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:ആണ്ടുവട്ടക്കാലം
@@ -1757,10 +1757,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-10-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-SUMMARY:നോമ്പുകാലം
+SUMMARY:തപസ്സുകാലം
 DESCRIPTION:വിഭൂതിബുധൻ\nജോയേൽ 2:12–18 · 
  സങ്കീർത്തനം 51:1–4\, 10–12\, 15 · 2 കോറ
  ിന്തോസ് 5:20–6:2 · മത്തായി 6:1–6\, 16
@@ -1773,17 +1773,17 @@ URL:https://daily-word-reflections.github.io/?d=2027-02-10&r=lat&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:നാളത്തെ വചനം: നോമ്പുകാ
+DESCRIPTION:നാളത്തെ വചനം: തപസ്സുകാ
  ലം
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-11-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
-SUMMARY:നോമ്പുകാലം
+SUMMARY:തപസ്സുകാലം
 DESCRIPTION:വിഭൂതിബുധനുശേഷമുള്ള വ
  ്യാഴം\nനിയമാവർത്തനം 30:15–20 · സ
  ങ്കീർത്തനം 1:1–4\, 6 · ലൂക്കാ 9:22–
@@ -1796,17 +1796,17 @@ URL:https://daily-word-reflections.github.io/?d=2027-02-11&r=lat&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:നാളത്തെ വചനം: നോമ്പുകാ
+DESCRIPTION:നാളത്തെ വചനം: തപസ്സുകാ
  ലം
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-12-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
-SUMMARY:നോമ്പുകാലം
+SUMMARY:തപസ്സുകാലം
 DESCRIPTION:വിഭൂതിബുധനുശേഷമുള്ള വ
  െള്ളി\nഏശയ്യാ 58:1–9 · സങ്കീർത്
  തനം 51:1–4\, 16–17 · മത്തായി 9:14–15\nദര
@@ -1820,17 +1820,17 @@ URL:https://daily-word-reflections.github.io/?d=2027-02-12&r=lat&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:നാളത്തെ വചനം: നോമ്പുകാ
+DESCRIPTION:നാളത്തെ വചനം: തപസ്സുകാ
  ലം
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-13-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
-SUMMARY:നോമ്പുകാലം
+SUMMARY:തപസ്സുകാലം
 DESCRIPTION:വിഭൂതിബുധനുശേഷമുള്ള ശ
  നി\nഏശയ്യാ 58:9–14 · സങ്കീർത്തന
  ം 86:1–6 · ലൂക്കാ 5:27–32\nകുറ്റപ്പ
@@ -1842,18 +1842,18 @@ URL:https://daily-word-reflections.github.io/?d=2027-02-13&r=lat&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:നാളത്തെ വചനം: നോമ്പുകാ
+DESCRIPTION:നാളത്തെ വചനം: തപസ്സുകാ
  ലം
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-14-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
-SUMMARY:നോമ്പുകാലം ഒന്നാം ഞായർ
-DESCRIPTION:നോമ്പുകാലം ഒന്നാം ഞായ
+SUMMARY:തപസ്സുകാലം ഒന്നാം ഞായർ
+DESCRIPTION:തപസ്സുകാലം ഒന്നാം ഞായ
  ർ\nഉൽപത്തി 9:8–15 · സങ്കീർത്തനം
   25:4–9 · 1 പത്രോസ് 3:18–22 · മർക്കോസ
  ് 1:12–15\nഎല്ലാ സൃഷ്ടികളുമായു
@@ -1866,18 +1866,18 @@ URL:https://daily-word-reflections.github.io/?d=2027-02-14&r=lat&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:നാളത്തെ വചനം: നോമ്പുകാ
+DESCRIPTION:നാളത്തെ വചനം: തപസ്സുകാ
  ലം ഒന്നാം ഞായർ
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-15-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
-SUMMARY:നോമ്പുകാലം
-DESCRIPTION:നോമ്പുകാലം ഒന്നാം ആഴ്
+SUMMARY:തപസ്സുകാലം
+DESCRIPTION:തപസ്സുകാലം ഒന്നാം ആഴ്
  ച തിങ്കൾ\nലേവ്യർ 19:1–2\, 11–18 · സങ
  ്കീർത്തനം 19:7–9\, 14 · മത്തായി 25:31
  –46\nദൈവം പറയുന്നു: ഞാൻ പരിശു
@@ -1891,18 +1891,18 @@ URL:https://daily-word-reflections.github.io/?d=2027-02-15&r=lat&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:നാളത്തെ വചനം: നോമ്പുകാ
+DESCRIPTION:നാളത്തെ വചനം: തപസ്സുകാ
  ലം
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-16-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
-SUMMARY:നോമ്പുകാലം
-DESCRIPTION:നോമ്പുകാലം ഒന്നാം ആഴ്
+SUMMARY:തപസ്സുകാലം
+DESCRIPTION:തപസ്സുകാലം ഒന്നാം ആഴ്
  ച ചൊവ്വ\nഏശയ്യാ 55:10–11 · സങ്കീർ
  ത്തനം 34:3–6\, 15–18 · മത്തായി 6:7–15\n
  ദൈവവചനം മഴപോലെയാണ്: അത് എപ
@@ -1913,18 +1913,18 @@ URL:https://daily-word-reflections.github.io/?d=2027-02-16&r=lat&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:നാളത്തെ വചനം: നോമ്പുകാ
+DESCRIPTION:നാളത്തെ വചനം: തപസ്സുകാ
  ലം
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-17-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
-SUMMARY:നോമ്പുകാലം
-DESCRIPTION:നോമ്പുകാലം ഒന്നാം ആഴ്
+SUMMARY:തപസ്സുകാലം
+DESCRIPTION:തപസ്സുകാലം ഒന്നാം ആഴ്
  ച ബുധൻ\nയോനാ 3:1–10 · സങ്കീർത്ത
  നം 51:1–2\, 10–11\, 16–17 · ലൂക്കാ 11:29–32\n
  ദൈവം യോനായ്ക്ക് ഒരു രണ്ടാമ
@@ -1936,18 +1936,18 @@ URL:https://daily-word-reflections.github.io/?d=2027-02-17&r=lat&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:നാളത്തെ വചനം: നോമ്പുകാ
+DESCRIPTION:നാളത്തെ വചനം: തപസ്സുകാ
  ലം
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-18-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
-SUMMARY:നോമ്പുകാലം
-DESCRIPTION:നോമ്പുകാലം ഒന്നാം ആഴ്
+SUMMARY:തപസ്സുകാലം
+DESCRIPTION:തപസ്സുകാലം ഒന്നാം ആഴ്
  ച വ്യാഴം\nഎസ്തേർ C:12\, 14–16\, 23–25 (ഗ
  ്രീക്ക് കൂട്ടിച്ചേർക്കൽ\; 
  എസ്തേറിന്റെ പ്രാർഥന) · സങ്ക
@@ -1962,18 +1962,18 @@ URL:https://daily-word-reflections.github.io/?d=2027-02-18&r=lat&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:നാളത്തെ വചനം: നോമ്പുകാ
+DESCRIPTION:നാളത്തെ വചനം: തപസ്സുകാ
  ലം
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-19-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
-SUMMARY:നോമ്പുകാലം
-DESCRIPTION:നോമ്പുകാലം ഒന്നാം ആഴ്
+SUMMARY:തപസ്സുകാലം
+DESCRIPTION:തപസ്സുകാലം ഒന്നാം ആഴ്
  ച വെള്ളി\nഎസെക്കിയേൽ 18:21–28 · സ
  ങ്കീർത്തനം 130:1–8 · മത്തായി 5:20
  –26\nപാപി മരിക്കാനല്ല\, പിന്ത
@@ -1985,18 +1985,18 @@ URL:https://daily-word-reflections.github.io/?d=2027-02-19&r=lat&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:നാളത്തെ വചനം: നോമ്പുകാ
+DESCRIPTION:നാളത്തെ വചനം: തപസ്സുകാ
  ലം
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-20-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:നോമ്പുകാലം
-DESCRIPTION:നോമ്പുകാലം ഒന്നാം ആഴ്
+SUMMARY:തപസ്സുകാലം
+DESCRIPTION:തപസ്സുകാലം ഒന്നാം ആഴ്
  ച ശനി\nനിയമാവർത്തനം 26:16–19 · സങ
  ്കീർത്തനം 119:1–2\, 4–5\, 7–8 · മത്താ
  യി 5:43–48\nദൈവവും ഇസ്രായേലും ഉ
@@ -2008,18 +2008,18 @@ URL:https://daily-word-reflections.github.io/?d=2027-02-20&r=lat&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:നാളത്തെ വചനം: നോമ്പുകാ
+DESCRIPTION:നാളത്തെ വചനം: തപസ്സുകാ
  ലം
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-21-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
-SUMMARY:നോമ്പുകാലം രണ്ടാം ഞായർ
-DESCRIPTION:നോമ്പുകാലം രണ്ടാം ഞായ
+SUMMARY:തപസ്സുകാലം രണ്ടാം ഞായർ
+DESCRIPTION:തപസ്സുകാലം രണ്ടാം ഞായ
  ർ\nഉൽപത്തി 22:1–2\, 9a\, 10–13\, 15–18 · സങ
  ്കീർത്തനം 116:10\, 15–19 · റോമാ 8:31b–34 
  · മർക്കോസ് 9:2–10\nതന്റെ ഏകപുത്
@@ -2032,14 +2032,14 @@ URL:https://daily-word-reflections.github.io/?d=2027-02-21&r=lat&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:നാളത്തെ വചനം: നോമ്പുകാ
+DESCRIPTION:നാളത്തെ വചനം: തപസ്സുകാ
  ലം രണ്ടാം ഞായർ
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-22-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270223
 SUMMARY:വിശുദ്ധ പത്രോസ് അപ്പസ്ത
@@ -2065,11 +2065,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-23-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
-SUMMARY:നോമ്പുകാലം
-DESCRIPTION:നോമ്പുകാലം രണ്ടാം ആഴ്
+SUMMARY:തപസ്സുകാലം
+DESCRIPTION:തപസ്സുകാലം രണ്ടാം ആഴ്
  ച: ചൊവ്വ\nഏശയ്യാ 1:10\, 16–20 · സങ്ക
  ീർത്തനം 50:8–9\, 16–17\, 21\, 23 · മത്തായ
  ി 23:1–12\nദൈവം പാപികളെ ക്ഷണിക്
@@ -2082,42 +2082,42 @@ URL:https://daily-word-reflections.github.io/?d=2027-02-23&r=lat&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:നാളത്തെ വചനം: നോമ്പുകാ
+DESCRIPTION:നാളത്തെ വചനം: തപസ്സുകാ
  ലം
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-24-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
-SUMMARY:നോമ്പുകാലം
-DESCRIPTION:നോമ്പുകാലം രണ്ടാം ആഴ്
+SUMMARY:തപസ്സുകാലം
+DESCRIPTION:തപസ്സുകാലം രണ്ടാം ആഴ്
  ച: ബുധൻ\nജറെമിയാ 18:18–20 · സങ്കീ
  ർത്തനം 31:4–5\, 13–15 · മത്തായി 20:17–2
  8\nചെയ്ത നന്മയ്ക്കു പ്രതിഫല
  മായി ജറെമിയായ്ക്കു തിന്മ ല
- ഭിച്ചു\; എന്നിട്ടും അവൻ പ്ര
- ാർഥിച്ചു.\n\nവായിക്കാം\, പ്രാ
- ർഥിക്കാം: https://daily-word-reflections.github.io/?d=20
- 27-02-24&r=lat&l=ml
+ ഭിച്ചു\; എന്നിട്ടും അദ്ദേഹ
+ ം പ്രാർഥിച്ചു.\n\nവായിക്കാം\, 
+ പ്രാർഥിക്കാം: https://daily-word-reflections.git
+ hub.io/?d=2027-02-24&r=lat&l=ml
 URL:https://daily-word-reflections.github.io/?d=2027-02-24&r=lat&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:നാളത്തെ വചനം: നോമ്പുകാ
+DESCRIPTION:നാളത്തെ വചനം: തപസ്സുകാ
  ലം
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-25-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
-SUMMARY:നോമ്പുകാലം
-DESCRIPTION:നോമ്പുകാലം രണ്ടാം ആഴ്
+SUMMARY:തപസ്സുകാലം
+DESCRIPTION:തപസ്സുകാലം രണ്ടാം ആഴ്
  ച: വ്യാഴം\nജറെമിയാ 17:5–10 · സങ്ക
  ീർത്തനം 1:1–4\, 6 · ലൂക്കാ 16:19–31\nക
  ർത്താവിൽ ആശ്രയിക്കുന്നവൻ 
@@ -2129,18 +2129,18 @@ URL:https://daily-word-reflections.github.io/?d=2027-02-25&r=lat&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:നാളത്തെ വചനം: നോമ്പുകാ
+DESCRIPTION:നാളത്തെ വചനം: തപസ്സുകാ
  ലം
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-26-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
-SUMMARY:നോമ്പുകാലം
-DESCRIPTION:നോമ്പുകാലം രണ്ടാം ആഴ്
+SUMMARY:തപസ്സുകാലം
+DESCRIPTION:തപസ്സുകാലം രണ്ടാം ആഴ്
  ച: വെള്ളി\nഉൽപത്തി 37:3–4\, 12–13\, 17
  –28 · സങ്കീർത്തനം 105:16–21 · മത്ത
  ായി 21:33–43\, 45–46\nപ്രിയപുത്രനായ 
@@ -2153,18 +2153,18 @@ URL:https://daily-word-reflections.github.io/?d=2027-02-26&r=lat&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:നാളത്തെ വചനം: നോമ്പുകാ
+DESCRIPTION:നാളത്തെ വചനം: തപസ്സുകാ
  ലം
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-27-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
-SUMMARY:നോമ്പുകാലം
-DESCRIPTION:നോമ്പുകാലം രണ്ടാം ആഴ്
+SUMMARY:തപസ്സുകാലം
+DESCRIPTION:തപസ്സുകാലം രണ്ടാം ആഴ്
  ച: ശനി\nമിക്കാ 7:14–15\, 18–20 · സങ്ക
  ീർത്തനം 103:1–4\, 9–12 · ലൂക്കാ 15:1–3\
  , 11–32\nദൈവം കാരുണ്യത്തിൽ ആനന
@@ -2177,18 +2177,18 @@ URL:https://daily-word-reflections.github.io/?d=2027-02-27&r=lat&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:നാളത്തെ വചനം: നോമ്പുകാ
+DESCRIPTION:നാളത്തെ വചനം: തപസ്സുകാ
  ലം
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-28-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
-SUMMARY:നോമ്പുകാലം മൂന്നാം ഞായർ
-DESCRIPTION:നോമ്പുകാലം മൂന്നാം ഞാ
+SUMMARY:തപസ്സുകാലം മൂന്നാം ഞായർ
+DESCRIPTION:തപസ്സുകാലം മൂന്നാം ഞാ
  യർ\nപുറപ്പാട് 20:1–17 (അല്ലെങ്ക
  ിൽ 20:1–3\, 7–8\, 12–17) · സങ്കീർത്തനം 
  19:7–10 · 1 കോറിന്തോസ് 1:22–25 · യോഹന
@@ -2201,18 +2201,18 @@ URL:https://daily-word-reflections.github.io/?d=2027-02-28&r=lat&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:നാളത്തെ വചനം: നോമ്പുകാ
+DESCRIPTION:നാളത്തെ വചനം: തപസ്സുകാ
  ലം മൂന്നാം ഞായർ
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-01-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
-SUMMARY:നോമ്പുകാലം
-DESCRIPTION:നോമ്പുകാലം മൂന്നാം ആഴ
+SUMMARY:തപസ്സുകാലം
+DESCRIPTION:തപസ്സുകാലം മൂന്നാം ആഴ
  ്ച: തിങ്കൾ\n2 രാജാക്കന്മാർ 5:1
  –15 · സങ്കീർത്തനം 42:1–2\; 43:3–4 · ലൂ
  ക്കാ 4:24–30\nഅഹങ്കാരിയായ സൈന്
@@ -2226,18 +2226,18 @@ URL:https://daily-word-reflections.github.io/?d=2027-03-01&r=lat&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:നാളത്തെ വചനം: നോമ്പുകാ
+DESCRIPTION:നാളത്തെ വചനം: തപസ്സുകാ
  ലം
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-02-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
-SUMMARY:നോമ്പുകാലം
-DESCRIPTION:നോമ്പുകാലം മൂന്നാം ആഴ
+SUMMARY:തപസ്സുകാലം
+DESCRIPTION:തപസ്സുകാലം മൂന്നാം ആഴ
  ്ച: ചൊവ്വ\nദാനിയേൽ 3:25\, 34–43 · സങ
  ്കീർത്തനം 25:4–9 · മത്തായി 18:21–35
  \nതീച്ചൂളയിൽ അസറിയാ അനുതാപ
@@ -2250,18 +2250,18 @@ URL:https://daily-word-reflections.github.io/?d=2027-03-02&r=lat&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:നാളത്തെ വചനം: നോമ്പുകാ
+DESCRIPTION:നാളത്തെ വചനം: തപസ്സുകാ
  ലം
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-03-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
-SUMMARY:നോമ്പുകാലം
-DESCRIPTION:നോമ്പുകാലം മൂന്നാം ആഴ
+SUMMARY:തപസ്സുകാലം
+DESCRIPTION:തപസ്സുകാലം മൂന്നാം ആഴ
  ്ച: ബുധൻ\nനിയമാവർത്തനം 4:1\, 5–9 
  · സങ്കീർത്തനം 147:12–13\, 15–16\, 19–20 · 
  മത്തായി 5:17–19\nദൈവത്തിന്റെ ന
@@ -2276,18 +2276,18 @@ URL:https://daily-word-reflections.github.io/?d=2027-03-03&r=lat&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:നാളത്തെ വചനം: നോമ്പുകാ
+DESCRIPTION:നാളത്തെ വചനം: തപസ്സുകാ
  ലം
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-04-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
-SUMMARY:നോമ്പുകാലം
-DESCRIPTION:നോമ്പുകാലം മൂന്നാം ആഴ
+SUMMARY:തപസ്സുകാലം
+DESCRIPTION:തപസ്സുകാലം മൂന്നാം ആഴ
  ്ച: വ്യാഴം\nജറെമിയാ 7:23–28 · സങ്
  കീർത്തനം 95:1–2\, 6–9 · ലൂക്കാ 11:14–
  23\nദൈവസ്വരം ശ്രവിക്കാത്ത ഒര
@@ -2299,18 +2299,18 @@ URL:https://daily-word-reflections.github.io/?d=2027-03-04&r=lat&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:നാളത്തെ വചനം: നോമ്പുകാ
+DESCRIPTION:നാളത്തെ വചനം: തപസ്സുകാ
  ലം
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-05-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
-SUMMARY:നോമ്പുകാലം
-DESCRIPTION:നോമ്പുകാലം മൂന്നാം ആഴ
+SUMMARY:തപസ്സുകാലം
+DESCRIPTION:തപസ്സുകാലം മൂന്നാം ആഴ
  ്ച: വെള്ളി\nഹോസിയാ 14:1–9 · സങ്ക
  ീർത്തനം 81:5–10\, 13\, 16 · മർക്കോസ് 12
  :28–34\nതിരിച്ചുവരാനുള്ള വാക്
@@ -2324,18 +2324,18 @@ URL:https://daily-word-reflections.github.io/?d=2027-03-05&r=lat&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:നാളത്തെ വചനം: നോമ്പുകാ
+DESCRIPTION:നാളത്തെ വചനം: തപസ്സുകാ
  ലം
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-06-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
-SUMMARY:നോമ്പുകാലം
-DESCRIPTION:നോമ്പുകാലം മൂന്നാം ആഴ
+SUMMARY:തപസ്സുകാലം
+DESCRIPTION:തപസ്സുകാലം മൂന്നാം ആഴ
  ്ച: ശനി\nഹോസിയാ 6:1–6 · സങ്കീർത
  ്തനം 51:1–2\, 16–19 · ലൂക്കാ 18:9–14\nനമ
  ്മുടെ സ്നേഹം പ്രഭാതത്തിലെ 
@@ -2350,19 +2350,19 @@ URL:https://daily-word-reflections.github.io/?d=2027-03-06&r=lat&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:നാളത്തെ വചനം: നോമ്പുകാ
+DESCRIPTION:നാളത്തെ വചനം: തപസ്സുകാ
  ലം
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-07-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
-SUMMARY:നോമ്പുകാലം നാലാം ഞായർ (ല
+SUMMARY:തപസ്സുകാലം നാലാം ഞായർ (ല
  െത്താരെ)
-DESCRIPTION:നോമ്പുകാലം നാലാം ഞായർ (
+DESCRIPTION:തപസ്സുകാലം നാലാം ഞായർ (
  ലെത്താരെ)\n2 ദിനവൃത്താന്തം 36:
  14–16\, 19–23 · സങ്കീർത്തനം 137:1–6 · എ
  ഫേസോസ് 2:4–10 · യോഹന്നാൻ 3:14–21\nത
@@ -2376,18 +2376,18 @@ URL:https://daily-word-reflections.github.io/?d=2027-03-07&r=lat&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:നാളത്തെ വചനം: നോമ്പുകാ
+DESCRIPTION:നാളത്തെ വചനം: തപസ്സുകാ
  ലം നാലാം ഞായർ (ലെത്താരെ)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-08-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270309
-SUMMARY:നോമ്പുകാലം
-DESCRIPTION:നോമ്പുകാലം നാലാം ആഴ്ച: 
+SUMMARY:തപസ്സുകാലം
+DESCRIPTION:തപസ്സുകാലം നാലാം ആഴ്ച: 
  തിങ്കൾ\nഏശയ്യാ 65:17–21 · സങ്കീർ
  ത്തനം 30:1\, 3–5\, 10–12 · യോഹന്നാൻ 4:43
  –54\nകരച്ചിലില്ലാത്ത ഒരു ലോക
@@ -2400,18 +2400,18 @@ URL:https://daily-word-reflections.github.io/?d=2027-03-08&r=lat&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:നാളത്തെ വചനം: നോമ്പുകാ
+DESCRIPTION:നാളത്തെ വചനം: തപസ്സുകാ
  ലം
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-09-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
-SUMMARY:നോമ്പുകാലം
-DESCRIPTION:നോമ്പുകാലം നാലാം ആഴ്ച: 
+SUMMARY:തപസ്സുകാലം
+DESCRIPTION:തപസ്സുകാലം നാലാം ആഴ്ച: 
  ചൊവ്വ\nഎസെക്കിയേൽ 47:1–9\, 12 · സങ
  ്കീർത്തനം 46:1–2\, 4–5\, 7–8 · യോഹന്
  നാൻ 5:1–16\nചെല്ലുന്നിടത്തെല്
@@ -2424,18 +2424,18 @@ URL:https://daily-word-reflections.github.io/?d=2027-03-09&r=lat&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:നാളത്തെ വചനം: നോമ്പുകാ
+DESCRIPTION:നാളത്തെ വചനം: തപസ്സുകാ
  ലം
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-10-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
-SUMMARY:നോമ്പുകാലം
-DESCRIPTION:നോമ്പുകാലം നാലാം ആഴ്ച: 
+SUMMARY:തപസ്സുകാലം
+DESCRIPTION:തപസ്സുകാലം നാലാം ആഴ്ച: 
  ബുധൻ\nഏശയ്യാ 49:8–15 · സങ്കീർത്
  തനം 145:8–9\, 13c–14\, 17–18 · യോഹന്നാൻ 5:1
  7–30\nദൈവം പറയുന്നു: അമ്മ തന്റ
@@ -2447,18 +2447,18 @@ URL:https://daily-word-reflections.github.io/?d=2027-03-10&r=lat&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:നാളത്തെ വചനം: നോമ്പുകാ
+DESCRIPTION:നാളത്തെ വചനം: തപസ്സുകാ
  ലം
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-11-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
-SUMMARY:നോമ്പുകാലം
-DESCRIPTION:നോമ്പുകാലം നാലാം ആഴ്ച: 
+SUMMARY:തപസ്സുകാലം
+DESCRIPTION:തപസ്സുകാലം നാലാം ആഴ്ച: 
  വ്യാഴം\nപുറപ്പാട് 32:7–14 · സങ്
  കീർത്തനം 106:19–23 · യോഹന്നാൻ 5:31–
  47\nഇസ്രായേൽ സ്വർണക്കാളക്കു
@@ -2471,18 +2471,18 @@ URL:https://daily-word-reflections.github.io/?d=2027-03-11&r=lat&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:നാളത്തെ വചനം: നോമ്പുകാ
+DESCRIPTION:നാളത്തെ വചനം: തപസ്സുകാ
  ലം
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-12-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
-SUMMARY:നോമ്പുകാലം
-DESCRIPTION:നോമ്പുകാലം നാലാം ആഴ്ച: 
+SUMMARY:തപസ്സുകാലം
+DESCRIPTION:തപസ്സുകാലം നാലാം ആഴ്ച: 
  വെള്ളി\nജ്ഞാനം 2:1a\, 12–22 · സങ്കീ
  ർത്തനം 34:16–20\, 22 · യോഹന്നാൻ 7:1–2\,
   10\, 25–30\nദൈവത്തെ പിതാവെന്നു വ
@@ -2496,18 +2496,18 @@ URL:https://daily-word-reflections.github.io/?d=2027-03-12&r=lat&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:നാളത്തെ വചനം: നോമ്പുകാ
+DESCRIPTION:നാളത്തെ വചനം: തപസ്സുകാ
  ലം
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-13-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-SUMMARY:നോമ്പുകാലം
-DESCRIPTION:നോമ്പുകാലം നാലാം ആഴ്ച: 
+SUMMARY:തപസ്സുകാലം
+DESCRIPTION:തപസ്സുകാലം നാലാം ആഴ്ച: 
  ശനി\nജറെമിയാ 11:18–20 · സങ്കീർത്
  തനം 7:1–2\, 8b–11 · യോഹന്നാൻ 7:40–53\nഗ
  ൂഢാലോചനയ്ക്കിരയായ ജറെമിയ
@@ -2521,18 +2521,18 @@ URL:https://daily-word-reflections.github.io/?d=2027-03-13&r=lat&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:നാളത്തെ വചനം: നോമ്പുകാ
+DESCRIPTION:നാളത്തെ വചനം: തപസ്സുകാ
  ലം
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-14-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
-SUMMARY:നോമ്പുകാലം അഞ്ചാം ഞായർ
-DESCRIPTION:നോമ്പുകാലം അഞ്ചാം ഞായ
+SUMMARY:തപസ്സുകാലം അഞ്ചാം ഞായർ
+DESCRIPTION:തപസ്സുകാലം അഞ്ചാം ഞായ
  ർ\nജറെമിയാ 31:31–34 · സങ്കീർത്തന
  ം 51:1–2\, 10–13 · ഹെബ്രായർ 5:7–9 · യോഹ
  ന്നാൻ 12:20–33\nപാപങ്ങൾ ക്ഷമിക്
@@ -2546,18 +2546,18 @@ URL:https://daily-word-reflections.github.io/?d=2027-03-14&r=lat&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:നാളത്തെ വചനം: നോമ്പുകാ
+DESCRIPTION:നാളത്തെ വചനം: തപസ്സുകാ
  ലം അഞ്ചാം ഞായർ
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-15-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
-SUMMARY:നോമ്പുകാലം
-DESCRIPTION:നോമ്പുകാലം അഞ്ചാം ആഴ്
+SUMMARY:തപസ്സുകാലം
+DESCRIPTION:തപസ്സുകാലം അഞ്ചാം ആഴ്
  ച: തിങ്കൾ\nദാനിയേൽ 13:1–9\, 15–17\, 19
  –30\, 33–62 (അല്ലെങ്കിൽ 13:41c–62) · സങ
  ്കീർത്തനം 23:1–6 · യോഹന്നാൻ 8:1–1
@@ -2571,18 +2571,18 @@ URL:https://daily-word-reflections.github.io/?d=2027-03-15&r=lat&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:നാളത്തെ വചനം: നോമ്പുകാ
+DESCRIPTION:നാളത്തെ വചനം: തപസ്സുകാ
  ലം
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-16-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
-SUMMARY:നോമ്പുകാലം
-DESCRIPTION:നോമ്പുകാലം അഞ്ചാം ആഴ്
+SUMMARY:തപസ്സുകാലം
+DESCRIPTION:തപസ്സുകാലം അഞ്ചാം ആഴ്
  ച: ചൊവ്വ\nസംഖ്യ 21:4–9 · സങ്കീർത
  ്തനം 102:1–2\, 15–20 · യോഹന്നാൻ 8:21–30\n
  ഇസ്രായേൽ ക്ഷമ നശിച്ച് ദൈവത
@@ -2594,18 +2594,18 @@ URL:https://daily-word-reflections.github.io/?d=2027-03-16&r=lat&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:നാളത്തെ വചനം: നോമ്പുകാ
+DESCRIPTION:നാളത്തെ വചനം: തപസ്സുകാ
  ലം
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-17-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
-SUMMARY:നോമ്പുകാലം
-DESCRIPTION:നോമ്പുകാലം അഞ്ചാം ആഴ്
+SUMMARY:തപസ്സുകാലം
+DESCRIPTION:തപസ്സുകാലം അഞ്ചാം ആഴ്
  ച: ബുധൻ\nദാനിയേൽ 3:14–20\, 91–92\, 95 (മ
  ലയാളം ബൈബിളിൽ ദാനിയേൽ 3:14–20\, 
  24–25\, 28) · ദാനിയേൽ 3:52–56 (മൂന്നു യ
@@ -2620,37 +2620,37 @@ URL:https://daily-word-reflections.github.io/?d=2027-03-17&r=lat&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:നാളത്തെ വചനം: നോമ്പുകാ
+DESCRIPTION:നാളത്തെ വചനം: തപസ്സുകാ
  ലം
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-18-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
-SUMMARY:നോമ്പുകാലം
-DESCRIPTION:നോമ്പുകാലം അഞ്ചാം ആഴ്
+SUMMARY:തപസ്സുകാലം
+DESCRIPTION:തപസ്സുകാലം അഞ്ചാം ആഴ്
  ച: വ്യാഴം\nഉൽപത്തി 17:3–9 · സങ്ക
  ീർത്തനം 105:4–9 · യോഹന്നാൻ 8:51–59\n
  ദൈവം അബ്രാഹവുമായി ഒരു നിത്
- യഉടമ്പടി ചെയ്ത് അവനു പുതിയ
-  പേരു നൽകി.\n\nവായിക്കാം\, പ്ര
- ാർഥിക്കാം: https://daily-word-reflections.github.io/?d
- =2027-03-18&r=lat&l=ml
+ യഉടമ്പടി ചെയ്ത് അദ്ദേഹത്ത
+ ിനു പുതിയ പേരു നൽകി.\n\nവായിക
+ ്കാം\, പ്രാർഥിക്കാം: https://daily-word-
+ reflections.github.io/?d=2027-03-18&r=lat&l=ml
 URL:https://daily-word-reflections.github.io/?d=2027-03-18&r=lat&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:നാളത്തെ വചനം: നോമ്പുകാ
+DESCRIPTION:നാളത്തെ വചനം: തപസ്സുകാ
  ലം
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-19-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:പരിശുദ്ധ കന്യകാമറിയത്ത
@@ -2680,11 +2680,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-20-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-SUMMARY:നോമ്പുകാലം
-DESCRIPTION:നോമ്പുകാലം അഞ്ചാം ആഴ്
+SUMMARY:തപസ്സുകാലം
+DESCRIPTION:തപസ്സുകാലം അഞ്ചാം ആഴ്
  ച: ശനി\nഎസെക്കിയേൽ 37:21–28 · ജറെ
  മിയാ 31:10–13 · യോഹന്നാൻ 11:45–56\nചി
  തറിപ്പോയ തന്റെ ജനത്തെ ഒരിട
@@ -2697,14 +2697,14 @@ URL:https://daily-word-reflections.github.io/?d=2027-03-20&r=lat&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:നാളത്തെ വചനം: നോമ്പുകാ
+DESCRIPTION:നാളത്തെ വചനം: തപസ്സുകാ
  ലം
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-21-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:കർത്താവിന്റെ പീഡാനുഭവത
@@ -2734,7 +2734,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-22-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270323
 SUMMARY:വിശുദ്ധവാരവും പെസഹാത്ര
@@ -2743,9 +2743,10 @@ DESCRIPTION:വിശുദ്ധവാരം: തിങ്കൾ\nഏശ
  യ്യാ 42:1–7 · സങ്കീർത്തനം 27:1–3\, 13
  –14 · യോഹന്നാൻ 12:1–11\nകർത്താവിന
  ്റെ ദാസൻ സൗമ്യനാണ്: ചതഞ്ഞ ഞ
- ാങ്ങണ അവൻ മുറിക്കുന്നില്ല.
- \n\nവായിക്കാം\, പ്രാർഥിക്കാം: 
- https://daily-word-reflections.github.io/?d=2027-03-22&r=lat&l=ml
+ ാങ്ങണ അവിടുന്ന് മുറിക്കുന
+ ്നില്ല.\n\nവായിക്കാം\, പ്രാർഥ
+ ിക്കാം: https://daily-word-reflections.github.io/?d=2027-03-
+ 22&r=lat&l=ml
 URL:https://daily-word-reflections.github.io/?d=2027-03-22&r=lat&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2757,7 +2758,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-23-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:വിശുദ്ധവാരവും പെസഹാത്ര
@@ -2781,7 +2782,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-24-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:വിശുദ്ധവാരവും പെസഹാത്ര
@@ -2791,9 +2792,10 @@ DESCRIPTION:വിശുദ്ധവാരം: ബുധൻ\nഏശയ്
  \, 30\, 32–33 · മത്തായി 26:14–25\nദാസൻ എല
  ്ലാ പ്രഭാതത്തിലും ദൈവത്തെ 
  ശ്രവിക്കുന്നു\; സഹനത്തിൽനി
- ന്ന് അവൻ പിന്തിരിയുന്നില്
- ല.\n\nവായിക്കാം\, പ്രാർഥിക്കാ
- ം: https://daily-word-reflections.github.io/?d=2027-03-24&r=lat&l=ml
+ ന്ന് അവിടുന്ന് പിന്തിരിയു
+ ന്നില്ല.\n\nവായിക്കാം\, പ്രാർ
+ ഥിക്കാം: https://daily-word-reflections.github.io/?d=2027-
+ 03-24&r=lat&l=ml
 URL:https://daily-word-reflections.github.io/?d=2027-03-24&r=lat&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2805,7 +2807,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-25-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:വിശുദ്ധവാരവും പെസഹാത്ര
@@ -2832,7 +2834,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-26-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:വിശുദ്ധവാരവും പെസഹാത്ര
@@ -2859,7 +2861,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-27-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:വിശുദ്ധരാത്രിയിലെ ഈസ്റ
@@ -2899,7 +2901,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-28-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:ഈസ്റ്റർ: കർത്താവിന്റെ ഉ
@@ -2928,7 +2930,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-29-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270329
 DTEND;VALUE=DATE:20270330
 SUMMARY:ഉയിർപ്പുകാലം
@@ -2937,11 +2939,11 @@ DESCRIPTION:ഈസ്റ്റർ അഷ്ടദിനത്തിലെ
  ങ്കീർത്തനം 16:1–2a\, 5\, 7–11 · മത്താ
  യി 28:8–15\nപത്രോസ്: ദൈവം യേശുവി
  നെ ഉയിർപ്പിച്ചു\; മരണത്തിന
- ് അവനെ പിടിച്ചുവയ്ക്കാനായ
- ില്ല\; ഞങ്ങളെല്ലാവരും സാക്
- ഷികളാണ്.\n\nവായിക്കാം\, പ്രാർ
- ഥിക്കാം: https://daily-word-reflections.github.io/?d=2027-
- 03-29&r=lat&l=ml
+ ് അവിടുത്തെ പിടിച്ചുവയ്ക്
+ കാനായില്ല\; ഞങ്ങളെല്ലാവരും
+  സാക്ഷികളാണ്.\n\nവായിക്കാം\, പ
+ ്രാർഥിക്കാം: https://daily-word-reflections.github
+ .io/?d=2027-03-29&r=lat&l=ml
 URL:https://daily-word-reflections.github.io/?d=2027-03-29&r=lat&l=ml
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2953,7 +2955,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-30-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270330
 DTEND;VALUE=DATE:20270331
 SUMMARY:ഉയിർപ്പുകാലം
@@ -2978,7 +2980,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-31-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:ഉയിർപ്പുകാലം
@@ -3002,7 +3004,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-01-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:ഉയിർപ്പുകാലം
@@ -3027,7 +3029,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-02-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:ഉയിർപ്പുകാലം
@@ -3053,7 +3055,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-03-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:ഉയിർപ്പുകാലം
@@ -3077,7 +3079,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-04-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:ഈസ്റ്റർകാലം രണ്ടാം ഞായർ
@@ -3106,7 +3108,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-05-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270406
 SUMMARY:കർത്താവിന്റെ മംഗളവാർത്
@@ -3133,7 +3135,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-06-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:ഉയിർപ്പുകാലം
@@ -3157,7 +3159,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-07-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:വൈദികനായ വിശുദ്ധ ജോൺ ബാ
@@ -3187,7 +3189,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-08-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:ഉയിർപ്പുകാലം
@@ -3211,7 +3213,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-09-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
 SUMMARY:ഉയിർപ്പുകാലം
@@ -3236,7 +3238,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-10-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:ഉയിർപ്പുകാലം
@@ -3260,7 +3262,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-11-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:ഈസ്റ്റർകാലം മൂന്നാം ഞായ
@@ -3286,7 +3288,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-12-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270412
 DTEND;VALUE=DATE:20270413
 SUMMARY:ഉയിർപ്പുകാലം
@@ -3311,7 +3313,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-13-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270414
 SUMMARY:ഉയിർപ്പുകാലം
@@ -3338,7 +3340,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-14-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
 SUMMARY:ഉയിർപ്പുകാലം
@@ -3362,7 +3364,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-15-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:ഉയിർപ്പുകാലം
@@ -3388,7 +3390,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-16-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:ഉയിർപ്പുകാലം
@@ -3412,7 +3414,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-17-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:ഉയിർപ്പുകാലം
@@ -3437,7 +3439,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-18-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:ഈസ്റ്റർകാലം നാലാം ഞായർ (
@@ -3465,7 +3467,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-19-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270419
 DTEND;VALUE=DATE:20270420
 SUMMARY:ഉയിർപ്പുകാലം
@@ -3489,7 +3491,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-20-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270421
 SUMMARY:ഉയിർപ്പുകാലം
@@ -3512,7 +3514,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-21-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:വിശുദ്ധ ആൻസലം (Anselm)
@@ -3538,7 +3540,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-22-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
 SUMMARY:ഉയിർപ്പുകാലം
@@ -3564,7 +3566,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-23-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:വിശുദ്ധ ഗീവർഗീസ്\; വിശുദ
@@ -3592,7 +3594,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-24-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:സിഗ്മാരിങ്ങനിലെ (Sigmaringen) വ
@@ -3619,7 +3621,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-25-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:ഈസ്റ്റർകാലം അഞ്ചാം ഞായർ
@@ -3645,7 +3647,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-26-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270427
 SUMMARY:ഉയിർപ്പുകാലം
@@ -3671,7 +3673,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-27-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270428
 SUMMARY:ഉയിർപ്പുകാലം
@@ -3697,7 +3699,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-28-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
 SUMMARY:വിശുദ്ധ പീറ്റർ ഷനേൽ\; മോൺ
@@ -3729,7 +3731,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-29-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
 SUMMARY:കന്യകയും വേദപാരംഗതയുമാ
@@ -3758,7 +3760,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-30-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:വിശുദ്ധ പീയൂസ് അഞ്ചാമൻ 
@@ -3788,7 +3790,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-01-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:ഉയിർപ്പുകാലം
@@ -3813,7 +3815,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-02-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:ഈസ്റ്റർകാലം ആറാം ഞായർ
@@ -3840,7 +3842,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-03-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270504
 SUMMARY:അപ്പസ്തോലന്മാരായ വിശുദ
@@ -3873,7 +3875,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-04-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
 SUMMARY:ഉയിർപ്പുകാലം
@@ -3898,7 +3900,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-05-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270506
 SUMMARY:ഉയിർപ്പുകാലം
@@ -3925,7 +3927,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-06-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:ഉയിർപ്പുകാലം
@@ -3951,7 +3953,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-07-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270507
 DTEND;VALUE=DATE:20270508
 SUMMARY:ഉയിർപ്പുകാലം
@@ -3977,7 +3979,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-08-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:ഉയിർപ്പുകാലം
@@ -4002,7 +4004,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-09-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:കർത്താവിന്റെ സ്വർഗാരോഹ
@@ -4032,7 +4034,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-10-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270510
 DTEND;VALUE=DATE:20270511
 SUMMARY:ഉയിർപ്പുകാലം
@@ -4059,7 +4061,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-11-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270512
 SUMMARY:ഉയിർപ്പുകാലം
@@ -4085,7 +4087,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-12-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270512
 DTEND;VALUE=DATE:20270513
 SUMMARY:വിശുദ്ധ നെരേയൂസും അക്കി
@@ -4115,7 +4117,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-13-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:ഫാത്തിമാ മാതാവ്
@@ -4142,7 +4144,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-14-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270515
 SUMMARY:വിശുദ്ധ മത്തിയാസ് അപ്പസ
@@ -4170,7 +4172,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-15-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:ഉയിർപ്പുകാലം
@@ -4196,7 +4198,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-16-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:പന്തക്കുസ്താ ഞായർ
@@ -4225,7 +4227,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-17-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270517
 DTEND;VALUE=DATE:20270518
 SUMMARY:സഭയുടെ മാതാവായ പരിശുദ്ധ
@@ -4254,7 +4256,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-18-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:വിശുദ്ധ ജോൺ ഒന്നാമൻ പാപ
@@ -4283,7 +4285,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-19-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270519
 DTEND;VALUE=DATE:20270520
 SUMMARY:ആണ്ടുവട്ടക്കാലം
@@ -4307,7 +4309,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-20-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270521
 SUMMARY:സിയെന്നായിലെ വിശുദ്ധ ബെ
@@ -4333,7 +4335,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-21-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270521
 DTEND;VALUE=DATE:20270522
 SUMMARY:വിശുദ്ധ ക്രിസ്റ്റഫർ മഗല
@@ -4361,7 +4363,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-22-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:കാഷ്യയിലെ വിശുദ്ധ റീത്ത
@@ -4388,7 +4390,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-23-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:പരിശുദ്ധ ത്രിത്വത്തിന്
@@ -4415,7 +4417,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-24-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270524
 DTEND;VALUE=DATE:20270525
 SUMMARY:ആണ്ടുവട്ടക്കാലം
@@ -4440,7 +4442,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-25-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270526
 SUMMARY:വണക്കത്തിനർഹനായ വിശുദ്
@@ -4475,7 +4477,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-26-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270527
 SUMMARY:വൈദികനായ വിശുദ്ധ ഫിലിപ്
@@ -4506,7 +4508,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-27-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270528
 SUMMARY:കാന്റർബറിയിലെ വിശുദ്ധ അ
@@ -4536,7 +4538,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-28-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:ആണ്ടുവട്ടക്കാലം
@@ -4562,7 +4564,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-29-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 SUMMARY:വിശുദ്ധ പോൾ ആറാമൻ പാപ്പ
@@ -4589,7 +4591,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-30-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 SUMMARY:ക്രിസ്തുവിന്റെ തിരുശരീ
@@ -4618,7 +4620,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-31-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:പരിശുദ്ധ കന്യകാമറിയത്ത
@@ -4645,7 +4647,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-01-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 SUMMARY:രക്തസാക്ഷിയായ വിശുദ്ധ ജ
@@ -4675,7 +4677,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-02-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270602
 DTEND;VALUE=DATE:20270603
 SUMMARY:വിശുദ്ധ മാർസെലിനൂസും വി
@@ -4704,7 +4706,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-03-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270603
 DTEND;VALUE=DATE:20270604
 SUMMARY:വിശുദ്ധ ചാൾസ് ലുവാങ്ഗയു
@@ -4735,7 +4737,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-04-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:യേശുവിന്റെ തിരുഹൃദയത്ത
@@ -4765,7 +4767,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-05-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270605
 DTEND;VALUE=DATE:20270606
 SUMMARY:പരിശുദ്ധ കന്യകാമറിയത്ത
@@ -4796,7 +4798,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-06-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270607
 SUMMARY:ആണ്ടുവട്ടം പത്താം ഞായർ
@@ -4824,7 +4826,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-07-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270607
 DTEND;VALUE=DATE:20270608
 SUMMARY:ആണ്ടുവട്ടക്കാലം
@@ -4851,7 +4853,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-08-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270608
 DTEND;VALUE=DATE:20270609
 SUMMARY:ആണ്ടുവട്ടക്കാലം
@@ -4877,7 +4879,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-09-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270609
 DTEND;VALUE=DATE:20270610
 SUMMARY:ഡീക്കനും വേദപാരംഗതനുമാ
@@ -4907,7 +4909,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-10-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270611
 SUMMARY:ആണ്ടുവട്ടക്കാലം
@@ -4933,7 +4935,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-11-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270611
 DTEND;VALUE=DATE:20270612
 SUMMARY:വിശുദ്ധ ബാർണബാസ് അപ്പസ്
@@ -4962,7 +4964,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-12-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270613
 SUMMARY:ആണ്ടുവട്ടക്കാലം
@@ -4989,7 +4991,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-13-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270613
 DTEND;VALUE=DATE:20270614
 SUMMARY:ആണ്ടുവട്ടം പതിനൊന്നാം ഞ
@@ -5017,7 +5019,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-14-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270615
 SUMMARY:ആണ്ടുവട്ടക്കാലം
@@ -5042,7 +5044,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-15-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:ആണ്ടുവട്ടക്കാലം
@@ -5069,7 +5071,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-16-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270617
 SUMMARY:ആണ്ടുവട്ടക്കാലം
@@ -5095,7 +5097,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-17-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270617
 DTEND;VALUE=DATE:20270618
 SUMMARY:ആണ്ടുവട്ടക്കാലം
@@ -5125,7 +5127,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-18-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270618
 DTEND;VALUE=DATE:20270619
 SUMMARY:ആണ്ടുവട്ടക്കാലം
@@ -5152,7 +5154,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-19-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270619
 DTEND;VALUE=DATE:20270620
 SUMMARY:ആശ്രമാധിപനായ വിശുദ്ധ റൊ
@@ -5180,7 +5182,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-20-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270620
 DTEND;VALUE=DATE:20270621
 SUMMARY:ആണ്ടുവട്ടം പന്ത്രണ്ടാം 
@@ -5208,7 +5210,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-21-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270621
 DTEND;VALUE=DATE:20270622
 SUMMARY:സന്യസ്തനായ വിശുദ്ധ അലോഷ
@@ -5239,7 +5241,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-22-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270622
 DTEND;VALUE=DATE:20270623
 SUMMARY:നോളായിലെ വിശുദ്ധ പൗളീനൂ
@@ -5272,7 +5274,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-23-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270623
 DTEND;VALUE=DATE:20270624
 SUMMARY:ആണ്ടുവട്ടക്കാലം
@@ -5300,7 +5302,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-24-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270624
 DTEND;VALUE=DATE:20270625
 SUMMARY:വിശുദ്ധ സ്നാപകയോഹന്നാന
@@ -5331,7 +5333,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-25-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270625
 DTEND;VALUE=DATE:20270626
 SUMMARY:ആണ്ടുവട്ടക്കാലം
@@ -5358,7 +5360,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-26-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270626
 DTEND;VALUE=DATE:20270627
 SUMMARY:ആണ്ടുവട്ടക്കാലം
@@ -5383,7 +5385,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-27-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270627
 DTEND;VALUE=DATE:20270628
 SUMMARY:ആണ്ടുവട്ടം പതിമൂന്നാം ഞ
@@ -5412,7 +5414,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-28-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270628
 DTEND;VALUE=DATE:20270629
 SUMMARY:മെത്രാനും രക്തസാക്ഷിയു
@@ -5445,7 +5447,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-29-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270629
 DTEND;VALUE=DATE:20270630
 SUMMARY:അപ്പസ്തോലന്മാരായ വിശുദ
@@ -5477,7 +5479,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-30-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:റോമൻ സഭയിലെ ആദ്യരക്തസാക
@@ -5507,7 +5509,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-01-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 SUMMARY:ആണ്ടുവട്ടക്കാലം
@@ -5534,7 +5536,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-02-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270702
 DTEND;VALUE=DATE:20270703
 SUMMARY:ആണ്ടുവട്ടക്കാലം
@@ -5560,7 +5562,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-03-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270703
 DTEND;VALUE=DATE:20270704
 SUMMARY:അപ്പസ്തോലനായ വിശുദ്ധ തോ
@@ -5587,7 +5589,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-04-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270704
 DTEND;VALUE=DATE:20270705
 SUMMARY:ആണ്ടുവട്ടം പതിനാലാം ഞായ
@@ -5615,7 +5617,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-05-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270705
 DTEND;VALUE=DATE:20270706
 SUMMARY:ആണ്ടുവട്ടക്കാലം
@@ -5641,7 +5643,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-06-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270706
 DTEND;VALUE=DATE:20270707
 SUMMARY:ആണ്ടുവട്ടക്കാലം
@@ -5666,7 +5668,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-07-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270707
 DTEND;VALUE=DATE:20270708
 SUMMARY:ആണ്ടുവട്ടക്കാലം
@@ -5694,7 +5696,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-08-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270708
 DTEND;VALUE=DATE:20270709
 SUMMARY:ആണ്ടുവട്ടക്കാലം
@@ -5722,7 +5724,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-09-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270709
 DTEND;VALUE=DATE:20270710
 SUMMARY:ചൈനയിലെ വിശുദ്ധ അഗസ്റ്റ
@@ -5756,7 +5758,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-10-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270710
 DTEND;VALUE=DATE:20270711
 SUMMARY:ആണ്ടുവട്ടക്കാലം
@@ -5785,7 +5787,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-11-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270711
 DTEND;VALUE=DATE:20270712
 SUMMARY:ആണ്ടുവട്ടം പതിനഞ്ചാം ഞാ
@@ -5814,7 +5816,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-12-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270712
 DTEND;VALUE=DATE:20270713
 SUMMARY:ആണ്ടുവട്ടക്കാലം
@@ -5842,7 +5844,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-13-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270713
 DTEND;VALUE=DATE:20270714
 SUMMARY:വിശുദ്ധ ഹെൻറി
@@ -5870,7 +5872,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-14-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270714
 DTEND;VALUE=DATE:20270715
 SUMMARY:വിശുദ്ധ കമില്ലസ് ഡി ലെല
@@ -5899,7 +5901,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-15-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270715
 DTEND;VALUE=DATE:20270716
 SUMMARY:വിശുദ്ധ ബൊനവെന്തൂര\, മെത
@@ -5931,7 +5933,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-16-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270716
 DTEND;VALUE=DATE:20270717
 SUMMARY:കർമ്മലമാതാവ്
@@ -5959,7 +5961,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-17-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270717
 DTEND;VALUE=DATE:20270718
 SUMMARY:ആണ്ടുവട്ടക്കാലം
@@ -5985,7 +5987,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-18-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270718
 DTEND;VALUE=DATE:20270719
 SUMMARY:ആണ്ടുവട്ടം പതിനാറാം ഞായ
@@ -6013,7 +6015,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-19-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270719
 DTEND;VALUE=DATE:20270720
 SUMMARY:ആണ്ടുവട്ടക്കാലം
@@ -6039,7 +6041,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-20-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270720
 DTEND;VALUE=DATE:20270721
 SUMMARY:വിശുദ്ധ അപ്പോളിനാരിസ്
@@ -6066,7 +6068,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-21-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270721
 DTEND;VALUE=DATE:20270722
 SUMMARY:ബ്രിൻഡിസിയിലെ വിശുദ്ധ ല
@@ -6096,7 +6098,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-22-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270722
 DTEND;VALUE=DATE:20270723
 SUMMARY:വിശുദ്ധ മഗ്ദലേന മറിയം
@@ -6121,7 +6123,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-23-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270723
 DTEND;VALUE=DATE:20270724
 SUMMARY:സ്വീഡനിലെ വിശുദ്ധ ബ്രിജ
@@ -6150,7 +6152,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-24-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270724
 DTEND;VALUE=DATE:20270725
 SUMMARY:വിശുദ്ധ ഷർബേൽ മഖ്‌ലൂഫ്
@@ -6178,7 +6180,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-25-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270725
 DTEND;VALUE=DATE:20270726
 SUMMARY:ആണ്ടുവട്ടം പതിനേഴാം ഞായ
@@ -6205,7 +6207,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-26-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270726
 DTEND;VALUE=DATE:20270727
 SUMMARY:വിശുദ്ധരായ യോവാക്കിമും 
@@ -6240,7 +6242,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-27-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270727
 DTEND;VALUE=DATE:20270728
 SUMMARY:ആണ്ടുവട്ടക്കാലം
@@ -6266,7 +6268,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-28-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270728
 DTEND;VALUE=DATE:20270729
 SUMMARY:അമലോദ്ഭവ മാതാവിന്റെ വിശ
@@ -6298,7 +6300,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-29-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270729
 DTEND;VALUE=DATE:20270730
 SUMMARY:വിശുദ്ധരായ മർത്താ\, മറിയ
@@ -6329,7 +6331,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-30-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270730
 DTEND;VALUE=DATE:20270731
 SUMMARY:വിശുദ്ധ പീറ്റർ ക്രിസോലോ
@@ -6356,7 +6358,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-31-lat-ml@daily-word-reflections.github.io
-DTSTAMP:20261207T123627Z
+DTSTAMP:20261207T145658Z
 DTSTART;VALUE=DATE:20270731
 DTEND;VALUE=DATE:20270801
 SUMMARY:ലൊയോളയിലെ വിശുദ്ധ ഇഗ്നേ
