@@ -222,3 +222,66 @@
   W.LABELS_SHARE = LABELS;
   W.shareExtButtons = shareExtButtons; W.shareBarExt = shareBarExt; W.utmInText = utmInText; W.utmUrl = utmUrl;
 })(window);
+
+/* ---- One formal Share button with a menu, and a quiet Follow line (12 Dec 2026) ---- */
+(function () {
+  var W = window, D = document;
+  var T = {
+    share: { en: "Share", ml: "പങ്കിടുക", ta: "பகிருங்கள்", hi: "साझा करें", te: "పంచుకోండి", kn: "ಹಂಚಿಕೊಳ್ಳಿ", de: "Teilen", it: "Condividi", es: "Compartir", pt: "Partilhar", fr: "Partager", tl: "Ibahagi", sw: "Shiriki", pl: "Udostępnij" },
+    copy: { en: "Copy link", ml: "ലിങ്ക് പകർത്തുക", ta: "இணைப்பை நகலெடுக்க", hi: "लिंक कॉपी करें", te: "లింక్ కాపీ చేయండి", kn: "ಲಿಂಕ್ ನಕಲಿಸಿ", de: "Link kopieren", it: "Copia il link", es: "Copiar enlace", pt: "Copiar ligação", fr: "Copier le lien", tl: "Kopyahin ang link", sw: "Nakili kiungo", pl: "Kopiuj link" },
+    follow: { en: "Follow", ml: "പിന്തുടരുക", ta: "பின்தொடர", hi: "फ़ॉलो करें", te: "అనుసరించండి", kn: "ಅನುಸರಿಸಿ", de: "Folgen", it: "Segui", es: "Seguir", pt: "Seguir", fr: "Suivre", tl: "Sundan", sw: "Fuata", pl: "Obserwuj" }
+  };
+  function lg() { return (W.S && W.S.lang) || "en"; }
+  function t(k) { return T[k][lg()] || T[k].en; }
+  var ICON = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 8l5-5 5 5"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg>';
+  var CSS = ".sharebar.dwm-on{display:flex;flex-direction:column;align-items:center;gap:10px;position:relative}" +
+    ".shmain{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 22px;border:1px solid var(--rule,#d8cfbf);border-radius:999px;background:var(--paper,#fff);color:var(--ink,#2a2620);font:600 15px/1.2 inherit;cursor:pointer}" +
+    ".shmain:focus-visible,.shmenu .shb:focus-visible{outline:2px solid var(--accent,#8a5a2b);outline-offset:2px}" +
+    ".shmenu{position:absolute;top:52px;left:50%;transform:translateX(-50%);z-index:60;width:min(280px,90vw);background:var(--paper,#fff);border:1px solid var(--rule,#d8cfbf);border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.15);padding:6px;display:flex;flex-direction:column}" +
+    ".shmenu[hidden]{display:none}" +
+    ".shmenu .shb{all:unset;box-sizing:border-box;display:flex;align-items:center;gap:12px;width:100%;min-height:44px;padding:0 12px;border-radius:10px;color:var(--ink,#2a2620);font-size:15px;cursor:pointer}" +
+    ".sharebar .shmenu .shb{background:none!important;color:var(--ink,#2a2620)!important;border:0!important;box-shadow:none!important;width:100%!important;height:auto!important;border-radius:10px!important;font:15px/1.3 system-ui,-apple-system,'Segoe UI',sans-serif!important}" + ".sharebar .shmenu .shb:hover{background:var(--bg,#f4f1ea)!important}.shmenu .shb svg{width:20px;height:20px;flex:none;color:var(--muted,#6b6357)}" +
+    ".shmenu .shb svg [fill='#fff'],.shmenu .shb svg[fill='#fff']{fill:currentColor}.shmenu .shb svg [stroke='#fff']{stroke:currentColor}" +
+    ".shfol{font-size:13px;color:var(--muted,#6b6357);text-align:center}.shfol a{color:inherit;text-decoration:underline}" +
+    "@media print{.sharebar{display:none!important}}";
+  function css() { if (D.getElementById("dwm-share-css")) return; var s = D.createElement("style"); s.id = "dwm-share-css"; s.textContent = CSS; D.head.appendChild(s); }
+  function closeAll(except) {
+    [].forEach.call(D.querySelectorAll(".shmenu:not([hidden])"), function (m) { if (m !== except) { m.hidden = true; var b = m.previousSibling; if (b && b.setAttribute) b.setAttribute("aria-expanded", "false"); } });
+  }
+  function enh(bar) {
+    if (bar.getAttribute("data-dwm")) return; bar.setAttribute("data-dwm", "1"); bar.classList.add("dwm-on");
+    var host = bar.parentNode;
+    if (host && host.classList && host.classList.contains("hshare")) {
+      [].slice.call(host.children).forEach(function (e) { if (e !== bar && e.classList && (e.classList.contains("chf") || e.classList.contains("soc"))) bar.appendChild(e); });
+    }
+    var items = [].slice.call(bar.children).filter(function (e) { return e.classList && e.classList.contains("shb"); });
+    var follow = items.filter(function (e) { return e.classList.contains("chf") || e.classList.contains("soc"); });
+    var share = items.filter(function (e) { return follow.indexOf(e) < 0; });
+    if (!share.length) return;
+    var btn = D.createElement("button"); btn.type = "button"; btn.className = "shmain"; btn.setAttribute("aria-haspopup", "menu"); btn.setAttribute("aria-expanded", "false");
+    btn.innerHTML = ICON + "<span></span>"; btn.lastChild.textContent = t("share");
+    var menu = D.createElement("div"); menu.className = "shmenu"; menu.hidden = true; menu.setAttribute("role", "menu");
+    share.forEach(function (e) {
+      var name = e.classList.contains("wa") ? "WhatsApp" : e.classList.contains("tg") ? "Telegram" : e.classList.contains("cp") ? t("copy") : (e.getAttribute("aria-label") || "");
+      var sp = D.createElement("span"); sp.textContent = name; e.appendChild(sp); e.setAttribute("role", "menuitem"); menu.appendChild(e);
+    });
+    bar.insertBefore(menu, bar.firstChild); bar.insertBefore(btn, menu);
+    btn.addEventListener("click", function (ev) { ev.stopPropagation(); var open = menu.hidden; closeAll(menu); menu.hidden = !open; btn.setAttribute("aria-expanded", String(open)); });
+    menu.addEventListener("click", function () { setTimeout(function () { menu.hidden = true; btn.setAttribute("aria-expanded", "false"); }, 200); });
+    if (follow.length) {
+      var f = D.createElement("div"); f.className = "shfol"; f.appendChild(D.createTextNode(t("follow") + ": "));
+      follow.forEach(function (e, i) {
+        var a = D.createElement("a"); a.href = e.getAttribute("href"); a.target = "_blank"; a.rel = "noopener";
+        a.textContent = e.classList.contains("chf") ? "WhatsApp" : (e.getAttribute("aria-label") || e.getAttribute("title") || "");
+        if (i) f.appendChild(D.createTextNode(" · ")); f.appendChild(a); e.parentNode.removeChild(e);
+      });
+      bar.appendChild(f);
+    }
+  }
+  function run() { css(); [].forEach.call(D.querySelectorAll(".sharebar:not([data-dwm])"), enh); }
+  var q = 0; function soon() { if (q) return; q = setTimeout(function () { q = 0; run(); }, 30); }
+  D.addEventListener("click", function () { closeAll(null); });
+  D.addEventListener("keydown", function (e) { if (e.key === "Escape") closeAll(null); });
+  if (D.readyState === "loading") D.addEventListener("DOMContentLoaded", function () { run(); new MutationObserver(soon).observe(D.body, { childList: true, subtree: true }); });
+  else { run(); new MutationObserver(soon).observe(D.body, { childList: true, subtree: true }); }
+})();
