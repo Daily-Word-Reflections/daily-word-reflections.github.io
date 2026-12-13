@@ -3,7 +3,7 @@ Reads social/queue.json; each item: id, at (ISO time with zone), img (path on th
 Secrets: META_PAGE_TOKEN (Page access token), META_PAGE_ID, META_IG_ID. Runs from GitHub Actions every 15 minutes."""
 import json, os, time, urllib.request, urllib.parse, datetime as dt
 G = 'https://graph.facebook.com/v21.0/'
-SITE = 'https://daily-word-reflections.github.io/'
+SITE = 'https://dailywordreflections.org/'
 TOKEN, PAGE, IG = os.environ.get('META_PAGE_TOKEN', ''), os.environ.get('META_PAGE_ID', ''), os.environ.get('META_IG_ID', '')
 Q = 'social/queue.json'
 
