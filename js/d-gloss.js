@@ -1,4 +1,4 @@
-/* Daily Word: Know your liturgy glossary, loaded on demand by index.html (APP 2026.12.16.1054) */
+/* Daily Word: Know your liturgy glossary, loaded on demand by index.html (APP 2026.12.16.1325) */
 GLOSS={
 smc:{
  en:[["Holy Qurbana","Syriac for “offering”. The Eucharistic liturgy of the Syro-Malabar Church, which belongs to the East Syriac tradition received from the Church of the East."],
