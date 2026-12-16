@@ -66,12 +66,14 @@ a{color:var(--wine)}
 .lx .prayer{font-style:italic;background:#faf6ec;border-left:3px solid #b08a3e;padding:10px 14px;border-radius:6px}
 /* print and PDF: clean page, faint watermark, address on every page */
 @media print{
- @page{size:A4;margin:16mm 16mm 20mm 16mm}
+ @page{size:A4;margin:16mm 16mm 20mm 16mm;@bottom-center{content:"Daily Word \00B7 dailywordreflections.org";font:9pt Arial,sans-serif;color:#666}}
  .lfloat,.lnav,.sp,#lprint{display:none!important}
  body{background:#fff!important;color:#111!important}
  details{border:0!important} details>summary{font-weight:700;list-style:none}
  body::before{content:"Daily Word";position:fixed;top:45%;left:0;right:0;text-align:center;font:700 72pt Georgia,serif;color:#000;opacity:.05;transform:rotate(-30deg);z-index:0;pointer-events:none}
- body::after{content:"Daily Word \00B7 dailywordreflections.org";position:fixed;bottom:0;left:0;right:0;text-align:center;font:9pt Arial,sans-serif;color:#666}
+ .lfoot{display:none!important}
+ p,li{orphans:3;widows:3}
+ .status,.prayer{break-inside:avoid}
  a{color:#111;text-decoration:none}
  img{max-width:60%!important;break-inside:avoid}
  h3{break-after:avoid}
