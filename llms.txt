@@ -1,0 +1,19 @@
+# Daily Word (dailywordreflections.org)
+
+> Catholic daily Scripture readings, theological reflections and homilies for three Catholic rites: Syro-Malabar, Syro-Malankara and Latin (Roman). Written and reviewed by Catholic priests. English and Malayalam, with Tamil, Hindi, Telugu, Kannada, German, Italian, Spanish, Portuguese, French, Tagalog, Swahili and Polish.
+
+English Scripture is quoted from the NRSV; Malayalam from the POC Bible. Each daily page gives the readings with references, a reflection, a homily outline, a full homily, a homily for children and a prayer, for one date in one rite and language.
+
+## Daily readings and homilies
+- [All days, English](https://dailywordreflections.org/h/en/): one page per day for each rite, at /h/<language>/<rite>/<YYYY-MM-DD>/ (rite: smc Syro-Malabar, smk Syro-Malankara, lat Latin)
+- [All days, Malayalam](https://dailywordreflections.org/h/ml/)
+- Saints: /h/<language>/saint/<name>/ (life, homily, prayer); special occasions: /h/<language>/occasion/<name>/
+
+## Library (English and Malayalam)
+- [Library](https://dailywordreflections.org/library/): papal and Holy See documents, Tradition, Marian studies, Eucharistic miracles, Marian apparitions, Church Fathers, Gospels and Epistles, Catechism guide, reading plans, glossary
+- [Liturgy of our rites explained](https://dailywordreflections.org/library/liturgy/): the Holy Mass, Holy Qurbana and Holy Qurbono part by part, the liturgical year and the sacraments in each rite
+- Malayalam versions: /library/ml/...
+
+## Other
+- [Help for priests in distress (SOS)](https://dailywordreflections.org/sos/)
+- [Sitemap](https://dailywordreflections.org/sitemap.xml)

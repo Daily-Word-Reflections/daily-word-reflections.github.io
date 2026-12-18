@@ -1,4 +1,8 @@
+# Daily Word: search engines and AI search are welcome.
 User-agent: *
 Allow: /
+Disallow: /?
+Disallow: /social/
+Disallow: /wa/
 
 Sitemap: https://dailywordreflections.org/sitemap.xml
