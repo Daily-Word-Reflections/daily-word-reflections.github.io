@@ -9,26 +9,8 @@ X-APPLE-CALENDAR-COLOR:#2D6A4E
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:2026-12-11-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Adwent
-DESCRIPTION:Friday of the Second Week of Advent\nIsaiah 48:17–19 · Psa
- lm 1:1–2\, 3\, 4 and 6 · Matthew 11:16–19\nGod's commandments lead 
- to peace like a river.\n\nCzytaj i módl się: https://dailywordreflecti
- ons.org/?d=2026-12-11&r=lat&l=pl
-URL:https://dailywordreflections.org/?d=2026-12-11&r=lat&l=pl
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Słowo na jutro: Adwent
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-12-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Our Lady of Guadalupe
@@ -46,7 +28,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-13-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Third Sunday of Advent (Gaudete Sunday)
@@ -65,7 +47,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-14-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Św. Jana od Krzyża\, prezbitera i doktora Kościoła
@@ -85,7 +67,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-15-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Adwent
@@ -103,7 +85,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-16-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Adwent
@@ -121,7 +103,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:17 grudnia · Dzień powszedni Adwentu (O Mądrości)
@@ -140,7 +122,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:18 grudnia · Dzień powszedni Adwentu (O Adonai)
@@ -159,7 +141,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:19 grudnia · Dzień powszedni Adwentu (O Korzeniu Jessego)
@@ -178,7 +160,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:IV Niedziela Adwentu
@@ -196,7 +178,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:21 grudnia · Dzień powszedni Adwentu (O Wschodzie)
@@ -215,7 +197,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:22 grudnia · Dzień powszedni Adwentu (O Królu narodów)
@@ -234,7 +216,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:23 grudnia · Dzień powszedni Adwentu (O Emmanuelu)
@@ -253,7 +235,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-24-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:24 grudnia · Dzień powszedni Adwentu (Msza Święta rano)
@@ -272,7 +254,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-25-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Narodzenie Pańskie (Boże Narodzenie) · Uroczystość
@@ -292,7 +274,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Św. Szczepan\, pierwszy męczennik · Święto
@@ -311,7 +293,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Świętej Rodziny: Jezusa\, Maryi i Józefa · Święto
@@ -331,7 +313,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-28-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Świętych Młodzianków\, męczenników · Święto
@@ -350,7 +332,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:29 grudnia · Piąty dzień w oktawie Narodzenia Pańskiego
@@ -369,7 +351,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:30 grudnia · Szósty dzień w oktawie Narodzenia Pańskiego
@@ -388,7 +370,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:31 grudnia · Siódmy dzień w oktawie Narodzenia Pańskiego
@@ -407,201 +389,204 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-01-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-SUMMARY:Mary\, the Holy Mother of God · Solemnity · Octave Day of Chris
- tmas
-DESCRIPTION:Mary\, the Holy Mother of God · Solemnity · Octave Day of C
- hristmas\nNumbers 6:22–27 · Psalm 67:1–2\, 4\, 5\, 7 · Galatians 4
- :4–7 · Luke 2:16–21\nMary is truly the Mother of God\, because her 
- Son is God.\n\nCzytaj i módl się: https://dailywordreflections.org/?d=
- 2027-01-01&r=lat&l=pl
+SUMMARY:Świętej Bożej Rodzicielki Maryi · Uroczystość · Oktawa Nar
+ odzenia Pańskiego
+DESCRIPTION:Świętej Bożej Rodzicielki Maryi · Uroczystość · Oktawa
+  Narodzenia Pańskiego\nLb 6\,22-27 · Ps 67\,2-3.5.6.8 · Ga 4\,4-7 · 
+ Łk 2\,16-21\nMaryja jest prawdziwie Matką Boga\, ponieważ jej Syn jes
+ t Bogiem.\n\nCzytaj i módl się: https://dailywordreflections.org/?d=20
+ 27-01-01&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-01-01&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Słowo na jutro: Mary\, the Holy Mother of God · Solemnity 
- · Octave Day of Christmas
+DESCRIPTION:Słowo na jutro: Świętej Bożej Rodzicielki Maryi · Uroczy
+ stość · Oktawa Narodzenia Pańskiego
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-02-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-SUMMARY:2 January · Saints Basil the Great and Gregory Nazianzen\, Bisho
- ps and Doctors · Memorial
-DESCRIPTION:2 January · Saints Basil the Great and Gregory Nazianzen\, B
- ishops and Doctors · Memorial\n1 John 2:22–28 · Psalm 98:1\, 2–3ab
- \, 3cd–4 · John 1:19–28\nJohn the Baptist is a voice that points to
-  Christ.\n\nCzytaj i módl się: https://dailywordreflections.org/?d=202
- 7-01-02&r=lat&l=pl
+SUMMARY:2 stycznia · Świętych Bazylego Wielkiego i Grzegorza z Nazjanz
+ u\, biskupów i doktorów Kościoła · Wspomnienie obowiązkowe
+DESCRIPTION:2 stycznia · Świętych Bazylego Wielkiego i Grzegorza z Naz
+ janzu\, biskupów i doktorów Kościoła · Wspomnienie obowiązkowe\n1 
+ J 2\,22-28 · Ps 98\,1.2-3ab.3cd-4 · J 1\,19-28\nJan Chrzciciel jest g
+ łosem\, który wskazuje na Chrystusa.\n\nCzytaj i módl się: https://d
+ ailywordreflections.org/?d=2027-01-02&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-01-02&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Słowo na jutro: 2 January · Saints Basil the Great and Greg
- ory Nazianzen\, Bishops and Doctors · Memorial
+DESCRIPTION:Słowo na jutro: 2 stycznia · Świętych Bazylego Wielkiego 
+ i Grzegorza z Nazjanzu\, biskupów i doktorów Kościoła · Wspomnienie
+  obowiązkowe
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-03-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-SUMMARY:The Epiphany of the Lord · Solemnity
-DESCRIPTION:The Epiphany of the Lord · Solemnity\nIsaiah 60:1–6 · Psa
- lm 72:1–2\, 7–8\, 10–11\, 12–13 · Ephesians 3:2–3a\, 5–6 ·
-  Matthew 2:1–12\nChrist is revealed to all the nations.\n\nCzytaj i m
- ódl się: https://dailywordreflections.org/?d=2027-01-03&r=lat&l=pl
+SUMMARY:II Niedziela po Narodzeniu Pańskim
+DESCRIPTION:II Niedziela po Narodzeniu Pańskim\nSyr 24\,1-2.8-12 · Ps 1
+ 47\,12-13.14-15.19-20 · Ef 1\,3-6.15-18 · J 1\,1-18\nDziecię z Betlej
+ em jest odwiecznym Słowem Ojca.\n\nCzytaj i módl się: https://dailywo
+ rdreflections.org/?d=2027-01-03&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-01-03&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Słowo na jutro: The Epiphany of the Lord · Solemnity
+DESCRIPTION:Słowo na jutro: II Niedziela po Narodzeniu Pańskim
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-04-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
-SUMMARY:4 January · Monday after the Epiphany
-DESCRIPTION:4 January · Monday after the Epiphany\n1 John 3:22–4:6 · 
- Psalm 2:7–8\, 10–12a · Matthew 4:12–17\, 23–25\nJesus begins hi
- s preaching where people sit in darkness.\n\nCzytaj i módl się: https:
- //dailywordreflections.org/?d=2027-01-04&r=lat&l=pl
+SUMMARY:4 stycznia · Poniedziałek przed Objawieniem Pańskim
+DESCRIPTION:4 stycznia · Poniedziałek przed Objawieniem Pańskim\n1 J 3
+ \,7-10 · Ps 98\,1.7-8.9 · J 1\,35-42\nJan Chrzciciel wskazuje na Jezus
+ a\, a nie na siebie.\n\nCzytaj i módl się: https://dailywordreflection
+ s.org/?d=2027-01-04&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-01-04&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Słowo na jutro: 4 January · Monday after the Epiphany
+DESCRIPTION:Słowo na jutro: 4 stycznia · Poniedziałek przed Objawienie
+ m Pańskim
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-05-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-SUMMARY:5 January · Tuesday after the Epiphany
-DESCRIPTION:5 January · Tuesday after the Epiphany\n1 John 4:7–10 · P
- salm 72:1–2\, 3–4\, 7–8 · Mark 6:34–44\nGod is love\, and he lo
- ved us first.\n\nCzytaj i módl się: https://dailywordreflections.org/?
- d=2027-01-05&r=lat&l=pl
+SUMMARY:5 stycznia · Wtorek przed Objawieniem Pańskim
+DESCRIPTION:5 stycznia · Wtorek przed Objawieniem Pańskim\n1 J 3\,11-21
+  · Ps 100\,1-2.3.4.5 · J 1\,43-51\nJezus sam odnajduje Filipa i mówi:
+  pójdź za Mną.\n\nCzytaj i módl się: https://dailywordreflections.o
+ rg/?d=2027-01-05&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-01-05&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Słowo na jutro: 5 January · Tuesday after the Epiphany
+DESCRIPTION:Słowo na jutro: 5 stycznia · Wtorek przed Objawieniem Pańs
+ kim
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-06-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-SUMMARY:6 January · Wednesday after the Epiphany
-DESCRIPTION:6 January · Wednesday after the Epiphany\n1 John 4:11–18 
- · Psalm 72:1–2\, 10\, 12–13 · Mark 6:45–52\nJesus prays on the m
- ountain and sees us straining.\n\nCzytaj i módl się: https://dailyword
- reflections.org/?d=2027-01-06&r=lat&l=pl
+SUMMARY:Objawienie Pańskie · Uroczystość
+DESCRIPTION:Objawienie Pańskie · Uroczystość\nIz 60\,1-6 · Ps 72\,1-
+ 2.7-8.10-11.12-13 · Ef 3\,2-3a.5-6 · Mt 2\,1-12\nChrystus objawia się
+  wszystkim narodom.\n\nCzytaj i módl się: https://dailywordreflections
+ .org/?d=2027-01-06&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-01-06&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Słowo na jutro: 6 January · Wednesday after the Epiphany
+DESCRIPTION:Słowo na jutro: Objawienie Pańskie · Uroczystość
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-07-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-SUMMARY:7 January · Thursday after the Epiphany
-DESCRIPTION:7 January · Thursday after the Epiphany\n1 John 4:19–5:4 
- · Psalm 72:1–2\, 14 and 15bc\, 17 · Luke 4:14–22a\nJesus is the An
- ointed One\, sent to the poor and the captive.\n\nCzytaj i módl się: h
- ttps://dailywordreflections.org/?d=2027-01-07&r=lat&l=pl
+SUMMARY:7 stycznia · Czwartek po Objawieniu Pańskim
+DESCRIPTION:7 stycznia · Czwartek po Objawieniu Pańskim\n1 J 3\,22-4\,6
+  · Ps 2\,7-8.10-12a · Mt 4\,12-17.23-25\nJezus rozpoczyna nauczanie ta
+ m\, gdzie ludzie siedzą w ciemności.\n\nCzytaj i módl się: https://d
+ ailywordreflections.org/?d=2027-01-07&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-01-07&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Słowo na jutro: 7 January · Thursday after the Epiphany
+DESCRIPTION:Słowo na jutro: 7 stycznia · Czwartek po Objawieniu Pański
+ m
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-08-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
-SUMMARY:8 January · Friday after the Epiphany
-DESCRIPTION:8 January · Friday after the Epiphany\n1 John 5:5–13 · Ps
- alm 147:12–13\, 14–15\, 19–20 · Luke 5:12–16\nThe leper trusts 
- Jesus' power and asks for his will.\n\nCzytaj i módl się: https://dail
- ywordreflections.org/?d=2027-01-08&r=lat&l=pl
+SUMMARY:8 stycznia · Piątek po Objawieniu Pańskim
+DESCRIPTION:8 stycznia · Piątek po Objawieniu Pańskim\n1 J 4\,7-10 · 
+ Ps 72\,1-2.3-4.7-8 · Mk 6\,34-44\nBóg jest miłością i On pierwszy n
+ as umiłował.\n\nCzytaj i módl się: https://dailywordreflections.org/
+ ?d=2027-01-08&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-01-08&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Słowo na jutro: 8 January · Friday after the Epiphany
+DESCRIPTION:Słowo na jutro: 8 stycznia · Piątek po Objawieniu Pańskim
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-09-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
-SUMMARY:9 January · Saturday after the Epiphany
-DESCRIPTION:9 January · Saturday after the Epiphany\n1 John 5:14–21 ·
-  Psalm 149:1–2\, 3–4\, 5 and 6a and 9b · John 3:22–30\nJesus is t
- he Bridegroom\; John is his friend.\n\nCzytaj i módl się: https://dail
- ywordreflections.org/?d=2027-01-09&r=lat&l=pl
+SUMMARY:9 stycznia · Sobota po Objawieniu Pańskim
+DESCRIPTION:9 stycznia · Sobota po Objawieniu Pańskim\n1 J 4\,11-18 · 
+ Ps 72\,1-2.10.12-13 · Mk 6\,45-52\nJezus modli się na górze i widzi\,
+  jak się trudzimy.\n\nCzytaj i módl się: https://dailywordreflections
+ .org/?d=2027-01-09&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-01-09&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Słowo na jutro: 9 January · Saturday after the Epiphany
+DESCRIPTION:Słowo na jutro: 9 stycznia · Sobota po Objawieniu Pańskim
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-10-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
-SUMMARY:The Baptism of the Lord · Feast
-DESCRIPTION:The Baptism of the Lord · Feast\nIsaiah 42:1–4\, 6–7 · 
- Psalm 29:1a and 2\, 3ac–4\, 3b and 9b–10 · Acts 10:34–38 · Mark 
- 1:7–11\nAt the Jordan the heavens open and the Trinity is revealed.\n\
- nCzytaj i módl się: https://dailywordreflections.org/?d=2027-01-10&r=l
- at&l=pl
+SUMMARY:Chrzest Pański · Święto
+DESCRIPTION:Chrzest Pański · Święto\nIz 42\,1-4.6-7 · Ps 29\,1a i 2.
+ 3ac-4.3b i 9b-10 · Dz 10\,34-38 · Mk 1\,7-11\nNad Jordanem otwierają 
+ się niebiosa i objawia się Trójca Święta.\n\nCzytaj i módl się: h
+ ttps://dailywordreflections.org/?d=2027-01-10&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-01-10&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Słowo na jutro: The Baptism of the Lord · Feast
+DESCRIPTION:Słowo na jutro: Chrzest Pański · Święto
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-11-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Okres zwykły
-DESCRIPTION:Monday of the First Week in Ordinary Time\nHebrews 1:1–6 ·
-  Psalm 97:1 and 2b\, 6 and 7c\, 9 · Mark 1:14–20\nGod has spoken his 
- final Word in his Son.\n\nCzytaj i módl się: https://dailywordreflecti
- ons.org/?d=2027-01-11&r=lat&l=pl
+DESCRIPTION:Poniedziałek I tygodnia okresu zwykłego\nHbr 1\,1-6 · Ps 9
+ 7\,1 i 2b.6 i 7c.9 · Mk 1\,14-20\nBóg wypowiedział swoje ostateczne S
+ łowo w Synu.\n\nCzytaj i módl się: https://dailywordreflections.org/?
+ d=2027-01-11&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-01-11&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -612,14 +597,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-12-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Okres zwykły
-DESCRIPTION:Tuesday of the First Week in Ordinary Time\nHebrews 2:5–12 
- · Psalm 8:1\, 4\, 5–6\, 7–8 · Mark 1:21–28\nJesus teaches with h
- is own authority.\n\nCzytaj i módl się: https://dailywordreflections.o
- rg/?d=2027-01-12&r=lat&l=pl
+DESCRIPTION:Wtorek I tygodnia okresu zwykłego\nHbr 2\,5-12 · Ps 8\,2ab.
+ 5.6-7.8-9 · Mk 1\,21-28\nJezus naucza z własną władzą.\n\nCzytaj i 
+ módl się: https://dailywordreflections.org/?d=2027-01-12&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-01-12&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -630,14 +614,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-13-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Okres zwykły
-DESCRIPTION:Wednesday of the First Week in Ordinary Time\nHebrews 2:14–
- 18 · Psalm 105:1–2\, 3–4\, 6–7\, 8–9 · Mark 1:29–39\nJesus l
- ifts up the sick woman\, and she serves.\n\nCzytaj i módl się: https:/
- /dailywordreflections.org/?d=2027-01-13&r=lat&l=pl
+DESCRIPTION:Środa I tygodnia okresu zwykłego\nHbr 2\,14-18 · Ps 105\,1
+ -2.3-4.6-7.8-9 · Mk 1\,29-39\nJezus podnosi chorą kobietę\, a ona sł
+ uży.\n\nCzytaj i módl się: https://dailywordreflections.org/?d=2027-0
+ 1-13&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-01-13&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -648,14 +632,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-14-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Okres zwykły
-DESCRIPTION:Thursday of the First Week in Ordinary Time\nHebrews 3:7–14
-  · Psalm 95:6–7c\, 8–9\, 10–11 · Mark 1:40–45\nToday\, do not 
- harden your hearts.\n\nCzytaj i módl się: https://dailywordreflections
- .org/?d=2027-01-14&r=lat&l=pl
+DESCRIPTION:Czwartek I tygodnia okresu zwykłego\nHbr 3\,7-14 · Ps 95\,6
+ -7c.8-9.10-11 · Mk 1\,40-45\nDziś nie zatwardzajcie serc.\n\nCzytaj i 
+ módl się: https://dailywordreflections.org/?d=2027-01-14&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-01-14&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -666,14 +649,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-15-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Okres zwykły
-DESCRIPTION:Friday of the First Week in Ordinary Time\nHebrews 4:1–5\, 
- 11 · Psalm 78:3 and 4bc\, 6c–7\, 8 · Mark 2:1–12\nFour friends car
- ry the paralytic to Jesus.\n\nCzytaj i módl się: https://dailywordrefl
- ections.org/?d=2027-01-15&r=lat&l=pl
+DESCRIPTION:Piątek I tygodnia okresu zwykłego\nHbr 4\,1-5.11 · Ps 78\,
+ 3 i 4bc.6c-7.8 · Mk 2\,1-12\nCzterej przyjaciele przynoszą paralityka 
+ do Jezusa.\n\nCzytaj i módl się: https://dailywordreflections.org/?d=2
+ 027-01-15&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-01-15&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -684,14 +667,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-16-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Okres zwykły
-DESCRIPTION:Saturday of the First Week in Ordinary Time\nHebrews 4:12–1
- 6 · Psalm 19:7\, 8\, 9\, 14 · Mark 2:13–17\nGod's word is living and
-  sees the heart.\n\nCzytaj i módl się: https://dailywordreflections.or
- g/?d=2027-01-16&r=lat&l=pl
+DESCRIPTION:Sobota I tygodnia okresu zwykłego\nHbr 4\,12-16 · Ps 19\,7.
+ 8.9.14 · Mk 2\,13-17\nSłowo Boże jest żywe i widzi serce.\n\nCzytaj 
+ i módl się: https://dailywordreflections.org/?d=2027-01-16&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-01-16&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -702,32 +684,32 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-17-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-SUMMARY:Second Sunday in Ordinary Time
-DESCRIPTION:Second Sunday in Ordinary Time\n1 Samuel 3:3b–10\, 19 · Ps
- alm 40:1\, 3\, 6–7\, 7–8\, 9 · 1 Corinthians 6:13c–15a\, 17–20 
- · John 1:35–42\nJesus asks: what are you looking for?\n\nCzytaj i mó
- dl się: https://dailywordreflections.org/?d=2027-01-17&r=lat&l=pl
+SUMMARY:II Niedziela zwykła
+DESCRIPTION:II Niedziela zwykła\n1 Sm 3\,3b-10.19 · Ps 40\,2.4ab.7-8a.8
+ b-9.10 · 1 Kor 6\,13c-15a.17-20 · J 1\,35-42\nJezus pyta: czego szukac
+ ie?\n\nCzytaj i módl się: https://dailywordreflections.org/?d=2027-01-
+ 17&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-01-17&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Słowo na jutro: Second Sunday in Ordinary Time
+DESCRIPTION:Słowo na jutro: II Niedziela zwykła
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-18-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Okres zwykły
-DESCRIPTION:Monday of the Second Week in Ordinary Time\nHebrews 5:1–10 
- · Psalm 110:1\, 2\, 3\, 4 · Mark 2:18–22\nChrist the High Priest lea
- rned obedience through suffering.\n\nCzytaj i módl się: https://dailyw
- ordreflections.org/?d=2027-01-18&r=lat&l=pl
+DESCRIPTION:Poniedziałek II tygodnia zwykłego\nHbr 5\,1-10 · Ps 110\,1
+ .2.3.4 · Mk 2\,18-22\nChrystus\, Najwyższy Kapłan\, nauczył się pos
+ łuszeństwa przez cierpienie.\n\nCzytaj i módl się: https://dailyword
+ reflections.org/?d=2027-01-18&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-01-18&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -738,14 +720,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-19-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Okres zwykły
-DESCRIPTION:Tuesday of the Second Week in Ordinary Time\nHebrews 6:10–2
- 0 · Psalm 111:1–2\, 4–5\, 9 and 10c · Mark 2:23–28\nGod does not
-  forget the love we show.\n\nCzytaj i módl się: https://dailywordrefle
- ctions.org/?d=2027-01-19&r=lat&l=pl
+DESCRIPTION:Wtorek II tygodnia zwykłego\nHbr 6\,10-20 · Ps 111\,1-2.4-5
+ .9.10c · Mk 2\,23-28\nBóg nie zapomina miłości\, którą okazujemy.\
+ n\nCzytaj i módl się: https://dailywordreflections.org/?d=2027-01-19&r
+ =lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-01-19&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -756,50 +738,50 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-20-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-SUMMARY:Sts Fabian and Sebastian
-DESCRIPTION:Wednesday of the Second Week in Ordinary Time · Sts Fabian a
- nd Sebastian\nHebrews 7:1–3\, 15–17 · Psalm 110:1\, 2\, 3\, 4 · Ma
- rk 3:1–6\nChrist is a priest for ever\, like Melchizedek.\n\nCzytaj i 
- módl się: https://dailywordreflections.org/?d=2027-01-20&r=lat&l=pl
+SUMMARY:Św. Fabiana i św. Sebastiana
+DESCRIPTION:Środa II tygodnia zwykłego · Św. Fabiana i św. Sebastian
+ a\nHbr 7\,1-3.15-17 · Ps 110\,1.2.3.4 · Mk 3\,1-6\nChrystus jest Kapł
+ anem na wieki\, jak Melchizedek.\n\nCzytaj i módl się: https://dailywo
+ rdreflections.org/?d=2027-01-20&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-01-20&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Słowo na jutro: Sts Fabian and Sebastian
+DESCRIPTION:Słowo na jutro: Św. Fabiana i św. Sebastiana
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-21-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-SUMMARY:Saint Agnes\, Virgin and Martyr
-DESCRIPTION:Saint Agnes\, Virgin and Martyr\nHebrews 7:25–8:6 · Psalm 
- 40:6–7a\, 7b–8\, 9\, 16 · Mark 3:7–12\nChrist always lives to int
- ercede for us.\n\nCzytaj i módl się: https://dailywordreflections.org/
- ?d=2027-01-21&r=lat&l=pl
+SUMMARY:Św. Agnieszki\, dziewicy i męczennicy
+DESCRIPTION:Św. Agnieszki\, dziewicy i męczennicy\nHbr 7\,25-8\,6 · Ps
+  40\,7-8a.8b-9.10.17 · Mk 3\,7-12\nChrystus zawsze żyje\, aby się za 
+ nami wstawiać.\n\nCzytaj i módl się: https://dailywordreflections.org
+ /?d=2027-01-21&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-01-21&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Słowo na jutro: Saint Agnes\, Virgin and Martyr
+DESCRIPTION:Słowo na jutro: Św. Agnieszki\, dziewicy i męczennicy
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-22-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Okres zwykły
-DESCRIPTION:Friday of the Second Week in Ordinary Time\nHebrews 8:6–13 
- · Psalm 85:7 and 9\, 10–11\, 12–13 · Mark 3:13–19\nIn the new co
- venant God writes his law on our hearts.\n\nCzytaj i módl się: https:/
- /dailywordreflections.org/?d=2027-01-22&r=lat&l=pl
+DESCRIPTION:Piątek II tygodnia zwykłego\nHbr 8\,6-13 · Ps 85\,8.10.11-
+ 12.13-14 · Mk 3\,13-19\nW nowym przymierzu Bóg wypisuje swoje prawo na
+  naszych sercach.\n\nCzytaj i módl się: https://dailywordreflections.o
+ rg/?d=2027-01-22&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-01-22&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -810,14 +792,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-23-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Okres zwykły
-DESCRIPTION:Saturday of the Second Week in Ordinary Time\nHebrews 9:2–3
- \, 11–14 · Psalm 47:1–2\, 5–6\, 7–8 · Mark 3:20–21\nChrist e
- ntered once for all with his own blood.\n\nCzytaj i módl się: https://
- dailywordreflections.org/?d=2027-01-23&r=lat&l=pl
+DESCRIPTION:Sobota II tygodnia zwykłego\nHbr 9\,2-3.11-14 · Ps 47\,2-3.
+ 6-7.8-9 · Mk 3\,20-21\nChrystus wszedł raz na zawsze z własną krwią
+ .\n\nCzytaj i módl się: https://dailywordreflections.org/?d=2027-01-23
+ &r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-01-23&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -828,107 +810,106 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-24-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
-SUMMARY:Third Sunday in Ordinary Time · Sunday of the Word of God
-DESCRIPTION:Third Sunday in Ordinary Time · Sunday of the Word of God\nJ
- onah 3:1–5\, 10 · Psalm 25:4–5\, 6–7\, 8–9 · 1 Corinthians 7:2
- 9–31 · Mark 1:14–20\nThe time is fulfilled\; the Kingdom has come n
- ear.\n\nCzytaj i módl się: https://dailywordreflections.org/?d=2027-01
- -24&r=lat&l=pl
+SUMMARY:III Niedziela zwykła · Niedziela Słowa Bożego
+DESCRIPTION:III Niedziela zwykła · Niedziela Słowa Bożego\nJon 3\,1-5
+ .10 · Ps 25\,4-5.6-7.8-9 · 1 Kor 7\,29-31 · Mk 1\,14-20\nCzas się wy
+ pełnił\; bliskie jest królestwo Boże.\n\nCzytaj i módl się: https:
+ //dailywordreflections.org/?d=2027-01-24&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-01-24&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Słowo na jutro: Third Sunday in Ordinary Time · Sunday of t
- he Word of God
+DESCRIPTION:Słowo na jutro: III Niedziela zwykła · Niedziela Słowa Bo
+ żego
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-25-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
-SUMMARY:The Conversion of Saint Paul\, Apostle
-DESCRIPTION:The Conversion of Saint Paul\, Apostle\nActs 22:3–16 (or Ac
- ts 9:1–22) · Psalm 117:1\, 2 · Mark 16:15–18\nSaul the persecutor 
- met the risen Jesus on the road to Damascus.\n\nCzytaj i módl się: htt
- ps://dailywordreflections.org/?d=2027-01-25&r=lat&l=pl
+SUMMARY:Nawrócenie św. Pawła\, Apostoła
+DESCRIPTION:Nawrócenie św. Pawła\, Apostoła\nDz 22\,3-16 (lub Dz 9\,1
+ -22) · Ps 117\,1.2 · Mk 16\,15-18\nSzaweł\, prześladowca\, spotkał 
+ zmartwychwstałego Jezusa w drodze do Damaszku.\n\nCzytaj i módl się: 
+ https://dailywordreflections.org/?d=2027-01-25&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-01-25&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Słowo na jutro: The Conversion of Saint Paul\, Apostle
+DESCRIPTION:Słowo na jutro: Nawrócenie św. Pawła\, Apostoła
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-26-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
-SUMMARY:Republic Day (India) · Mass for the Nation
-DESCRIPTION:Republic Day (India) · Mass for the Nation\n1 Timothy 2:1–
- 8 · Psalm 91:1–2\, 3–4\, 5–6\, 10–11 · John 8:31–42\nChristi
- ans pray for those who govern (1 Timothy 2:1–2).\n\nCzytaj i módl si
- ę: https://dailywordreflections.org/?d=2027-01-26&r=lat&l=pl
+SUMMARY:Świętych Tymoteusza i Tytusa\, biskupów
+DESCRIPTION:Świętych Tymoteusza i Tytusa\, biskupów\n2 Tm 1\,1-8 (lub 
+ Tt 1\,1-5) · Ps 96\,1-2a.2b-3.7-8a.10 · Mk 3\,31-35\nWiara jest przeka
+ zywana w rodzinach\, jak w przypadku Tymoteusza.\n\nCzytaj i módl się:
+  https://dailywordreflections.org/?d=2027-01-26&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-01-26&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Słowo na jutro: Republic Day (India) · Mass for the Nation
+DESCRIPTION:Słowo na jutro: Świętych Tymoteusza i Tytusa\, biskupów
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-27-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
-SUMMARY:Saints Timothy and Titus\, Bishops
-DESCRIPTION:Saints Timothy and Titus\, Bishops\n2 Timothy 1:1–8 (or Tit
- us 1:1–5) · Psalm 96:1–2a\, 2b–3\, 7–8a\, 10 · Luke 10:1–9\n
- Faith is handed on in families\, as with Timothy.\n\nCzytaj i módl się
- : https://dailywordreflections.org/?d=2027-01-27&r=lat&l=pl
+SUMMARY:Środa III tygodnia zwykłego
+DESCRIPTION:Środa III tygodnia zwykłego\nHbr 10\,11-18 · Ps 110\,1.2.3
+ .4 · Mk 4\,1-20\nJedna ofiara Chrystusa udoskonala nas na wieki.\n\nCzy
+ taj i módl się: https://dailywordreflections.org/?d=2027-01-27&r=lat&l
+ =pl
 URL:https://dailywordreflections.org/?d=2027-01-27&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Słowo na jutro: Saints Timothy and Titus\, Bishops
+DESCRIPTION:Słowo na jutro: Środa III tygodnia zwykłego
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-28-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-SUMMARY:Saint Thomas Aquinas\, Priest and Doctor of the Church
-DESCRIPTION:Saint Thomas Aquinas\, Priest and Doctor of the Church\nHebre
- ws 10:19–25 · Psalm 24:1–2\, 3–4ab\, 5–6 · Mark 4:21–25\nThr
- ough Jesus we approach God with confidence.\n\nCzytaj i módl się: http
- s://dailywordreflections.org/?d=2027-01-28&r=lat&l=pl
+SUMMARY:Św. Tomasza z Akwinu\, prezbitera i doktora Kościoła
+DESCRIPTION:Św. Tomasza z Akwinu\, prezbitera i doktora Kościoła\nHbr 
+ 10\,19-25 · Ps 24\,1-2.3-4ab.5-6 · Mk 4\,21-25\nPrzez Jezusa przystęp
+ ujemy do Boga z ufnością.\n\nCzytaj i módl się: https://dailywordref
+ lections.org/?d=2027-01-28&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-01-28&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Słowo na jutro: Saint Thomas Aquinas\, Priest and Doctor of 
- the Church
+DESCRIPTION:Słowo na jutro: Św. Tomasza z Akwinu\, prezbitera i doktora
+  Kościoła
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-29-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Okres zwykły
-DESCRIPTION:Friday of the Third Week in Ordinary Time\nHebrews 10:32–39
-  · Psalm 37:3–4\, 5–6\, 23–24\, 39–40 · Mark 4:26–34\nDo not
-  abandon your confidence\; you need endurance.\n\nCzytaj i módl się: h
- ttps://dailywordreflections.org/?d=2027-01-29&r=lat&l=pl
+DESCRIPTION:Piątek III tygodnia zwykłego\nHbr 10\,32-39 · Ps 37\,3-4.5
+ -6.23-24.39-40 · Mk 4\,26-34\nNie traćcie ufności\; potrzebujecie wyt
+ rwałości.\n\nCzytaj i módl się: https://dailywordreflections.org/?d=
+ 2027-01-29&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-01-29&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -939,14 +920,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-30-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Okres zwykły
-DESCRIPTION:Saturday of the Third Week in Ordinary Time\nHebrews 11:1–2
- \, 8–19 · Luke 1:69–70\, 71–72\, 73–75 · Mark 4:35–41\nFaith
-  is the assurance of things hoped for.\n\nCzytaj i módl się: https://d
- ailywordreflections.org/?d=2027-01-30&r=lat&l=pl
+DESCRIPTION:Sobota III tygodnia zwykłego\nHbr 11\,1-2.8-19 · Łk 1\,69-
+ 70.71-72.73-75 · Mk 4\,35-41\nWiara jest pewnością tego\, czego się 
+ spodziewamy.\n\nCzytaj i módl się: https://dailywordreflections.org/?d
+ =2027-01-30&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-01-30&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -957,32 +938,32 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-31-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-SUMMARY:Fourth Sunday in Ordinary Time
-DESCRIPTION:Fourth Sunday in Ordinary Time\nDeuteronomy 18:15–20 · Psa
- lm 95:1–2\, 6–7\, 7–9 · 1 Corinthians 7:32–35 · Mark 1:21–28
- \nGod promised a prophet like Moses\; Jesus is that prophet.\n\nCzytaj i
-  módl się: https://dailywordreflections.org/?d=2027-01-31&r=lat&l=pl
+SUMMARY:IV Niedziela zwykła
+DESCRIPTION:IV Niedziela zwykła\nPwt 18\,15-20 · Ps 95\,1-2.6-7.7-9 · 
+ 1 Kor 7\,32-35 · Mk 1\,21-28\nBóg obiecał proroka podobnego do Mojże
+ sza\; Jezus jest tym prorokiem.\n\nCzytaj i módl się: https://dailywor
+ dreflections.org/?d=2027-01-31&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-01-31&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Słowo na jutro: Fourth Sunday in Ordinary Time
+DESCRIPTION:Słowo na jutro: IV Niedziela zwykła
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-01-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Okres zwykły
-DESCRIPTION:Monday of the Fourth Week in Ordinary Time\nHebrews 11:32–4
- 0 · Psalm 31:19\, 20\, 21\, 22\, 23 · Mark 5:1–20\nThe heroes of fai
- th suffered\, yet they believed.\n\nCzytaj i módl się: https://dailywo
- rdreflections.org/?d=2027-02-01&r=lat&l=pl
+DESCRIPTION:Poniedziałek IV tygodnia zwykłego\nHbr 11\,32-40 · Ps 31\,
+ 20.21.22.23.24 · Mk 5\,1-20\nBohaterowie wiary cierpieli\, a jednak wie
+ rzyli.\n\nCzytaj i módl się: https://dailywordreflections.org/?d=2027-
+ 02-01&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-02-01&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -993,51 +974,50 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-02-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
-SUMMARY:The Presentation of the Lord
-DESCRIPTION:The Presentation of the Lord\nMalachi 3:1–4 · Psalm 24:7\,
-  8\, 9\, 10 · Hebrews 2:14–18 · Luke 2:22–40 (or 2:22–32)\nForty
-  days after his birth Jesus is presented in the temple.\n\nCzytaj i mód
- l się: https://dailywordreflections.org/?d=2027-02-02&r=lat&l=pl
+SUMMARY:Ofiarowanie Pańskie
+DESCRIPTION:Ofiarowanie Pańskie\nMl 3\,1-4 · Ps 24\,7.8.9.10 · Hbr 2\,
+ 14-18 · Łk 2\,22-40 (lub 2\,22-32)\nCzterdzieści dni po narodzeniu Je
+ zus zostaje ofiarowany w świątyni.\n\nCzytaj i módl się: https://dai
+ lywordreflections.org/?d=2027-02-02&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-02-02&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Słowo na jutro: The Presentation of the Lord
+DESCRIPTION:Słowo na jutro: Ofiarowanie Pańskie
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-03-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
-SUMMARY:St Blaise\; St Ansgar
-DESCRIPTION:Wednesday of the Fourth Week in Ordinary Time · St Blaise\; 
- St Ansgar\nHebrews 12:4–7\, 11–15 · Psalm 103:1–2\, 13–14\, 17
- –18a · Mark 6:1–6\nGod disciplines us as a Father\, for our holines
- s.\n\nCzytaj i módl się: https://dailywordreflections.org/?d=2027-02-0
- 3&r=lat&l=pl
+SUMMARY:Św. Błażeja\; św. Oskara
+DESCRIPTION:Środa IV tygodnia zwykłego · Św. Błażeja\; św. Oskara\
+ nHbr 12\,4-7.11-15 · Ps 103\,1-2.13-14.17-18a · Mk 6\,1-6\nBóg wychow
+ uje nas jak Ojciec\, dla naszej świętości.\n\nCzytaj i módl się: ht
+ tps://dailywordreflections.org/?d=2027-02-03&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-02-03&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Słowo na jutro: St Blaise\; St Ansgar
+DESCRIPTION:Słowo na jutro: Św. Błażeja\; św. Oskara
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-04-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Okres zwykły
-DESCRIPTION:Thursday of the Fourth Week in Ordinary Time\nHebrews 12:18
- –19\, 21–24 · Psalm 48:1–2a\, 2b–3\, 8\, 9–10 · Mark 6:7–1
- 3\nWe have come not to frightening Sinai but to joyful Zion.\n\nCzytaj i
-  módl się: https://dailywordreflections.org/?d=2027-02-04&r=lat&l=pl
+DESCRIPTION:Czwartek IV tygodnia zwykłego\nHbr 12\,18-19.21-24 · Ps 48\
+ ,2-3a.3b-4.9.10-11 · Mk 6\,7-13\nNie przyszliśmy do przerażającego S
+ ynaju\, lecz do radosnego Syjonu.\n\nCzytaj i módl się: https://dailyw
+ ordreflections.org/?d=2027-02-04&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-02-04&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1048,68 +1028,69 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-05-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
-SUMMARY:Saint Agatha\, Virgin and Martyr
-DESCRIPTION:Saint Agatha\, Virgin and Martyr\nHebrews 13:1–8 · Psalm 2
- 7:1\, 3\, 5\, 8b–9abc · Mark 6:14–29\nLet mutual love and hospitali
- ty continue.\n\nCzytaj i módl się: https://dailywordreflections.org/?d
- =2027-02-05&r=lat&l=pl
+SUMMARY:Św. Agaty\, dziewicy i męczennicy
+DESCRIPTION:Św. Agaty\, dziewicy i męczennicy\nHbr 13\,1-8 · Ps 27\,1.
+ 3.5.8b-9abc · Mk 6\,14-29\nNiech trwa braterska miłość i gościnnoś
+ ć.\n\nCzytaj i módl się: https://dailywordreflections.org/?d=2027-02-
+ 05&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-02-05&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Słowo na jutro: Saint Agatha\, Virgin and Martyr
+DESCRIPTION:Słowo na jutro: Św. Agaty\, dziewicy i męczennicy
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-06-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-SUMMARY:Saints Paul Miki and Companions\, Martyrs
-DESCRIPTION:Saints Paul Miki and Companions\, Martyrs\nHebrews 13:15–17
- \, 20–21 · Psalm 23:1–3a\, 3b–4\, 5\, 6 · Mark 6:30–34\nOffer 
- God a sacrifice of praise and of sharing.\n\nCzytaj i módl się: https:
- //dailywordreflections.org/?d=2027-02-06&r=lat&l=pl
+SUMMARY:Świętych męczenników Pawła Miki i Towarzyszy
+DESCRIPTION:Świętych męczenników Pawła Miki i Towarzyszy\nHbr 13\,15
+ -17.20-21 · Ps 23\,1-3a.3b-4.5.6 · Mk 6\,30-34\nSkładaj Bogu ofiarę 
+ uwielbienia i dzielenia się.\n\nCzytaj i módl się: https://dailywordr
+ eflections.org/?d=2027-02-06&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-02-06&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Słowo na jutro: Saints Paul Miki and Companions\, Martyrs
+DESCRIPTION:Słowo na jutro: Świętych męczenników Pawła Miki i Towar
+ zyszy
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-07-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
-SUMMARY:Fifth Sunday in Ordinary Time
-DESCRIPTION:Fifth Sunday in Ordinary Time\nJob 7:1–4\, 6–7 · Psalm 1
- 47:1–2\, 3–4\, 5–6 · 1 Corinthians 9:16–19\, 22–23 · Mark 1:
- 29–39\nJob cries out in his long night of suffering.\n\nCzytaj i módl
-  się: https://dailywordreflections.org/?d=2027-02-07&r=lat&l=pl
+SUMMARY:V Niedziela zwykła
+DESCRIPTION:V Niedziela zwykła\nHi 7\,1-4.6-7 · Ps 147\,1-2.3-4.5-6 · 
+ 1 Kor 9\,16-19.22-23 · Mk 1\,29-39\nHiob woła w swojej długiej nocy c
+ ierpienia.\n\nCzytaj i módl się: https://dailywordreflections.org/?d=2
+ 027-02-07&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-02-07&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Słowo na jutro: Fifth Sunday in Ordinary Time
+DESCRIPTION:Słowo na jutro: V Niedziela zwykła
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-08-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Okres zwykły
-DESCRIPTION:Monday of the Fifth Week in Ordinary Time\nGenesis 1:1–19 
- · Psalm 104:1–2a\, 5–6\, 10 and 12\, 24 and 35c · Mark 6:53–56\n
- In the beginning God created the heavens and the earth.\n\nCzytaj i mód
- l się: https://dailywordreflections.org/?d=2027-02-08&r=lat&l=pl
+DESCRIPTION:Poniedziałek V tygodnia zwykłego\nRdz 1\,1-19 · Ps 104\,1-
+ 2a.5-6.10.12.24.35c · Mk 6\,53-56\nNa początku Bóg stworzył niebo i 
+ ziemię.\n\nCzytaj i módl się: https://dailywordreflections.org/?d=202
+ 7-02-08&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-02-08&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1120,14 +1101,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-09-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Okres zwykły
-DESCRIPTION:Tuesday of the Fifth Week in Ordinary Time\nGenesis 1:20–2:
- 4a · Psalm 8:3–4\, 5–6\, 7–8 · Mark 7:1–13\nGod created humank
- ind in his image\, male and female.\n\nCzytaj i módl się: https://dail
- ywordreflections.org/?d=2027-02-09&r=lat&l=pl
+DESCRIPTION:Wtorek V tygodnia zwykłego\nRdz 1\,20-2\,4a · Ps 8\,4-5.6-7
+ .8-9 · Mk 7\,1-13\nBóg stworzył człowieka na swój obraz\, mężczyz
+ nę i niewiastę.\n\nCzytaj i módl się: https://dailywordreflections.o
+ rg/?d=2027-02-09&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-02-09&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1138,15 +1119,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-10-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Wielki Post
-DESCRIPTION:Ash Wednesday\nJoel 2:12–18 · Psalm 51:1–2\, 3–4a\, 10
- –11\, 12 and 15 · 2 Corinthians 5:20–6:2 · Matthew 6:1–6\, 16–
- 18\nReturn to the Lord with all your heart\; rend your hearts\, not your
-  clothing.\n\nCzytaj i módl się: https://dailywordreflections.org/?d=2
- 027-02-10&r=lat&l=pl
+DESCRIPTION:Środa Popielcowa\nJl 2\,12-18 · Ps 51\,3-4.5-6a.12-13.14.17
+  · 2 Kor 5\,20-6\,2 · Mt 6\,1-6.16-18\nNawróćcie się do Pana całym
+  sercem\; rozdzierajcie serca\, a nie szaty.\n\nCzytaj i módl się: htt
+ ps://dailywordreflections.org/?d=2027-02-10&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-02-10&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1157,14 +1137,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-11-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:Wielki Post
-DESCRIPTION:Thursday after Ash Wednesday\nDeuteronomy 30:15–20 · Psalm
-  1:1–2\, 3\, 4 and 6 · Luke 9:22–25\nGod sets before us life and de
- ath: choose life.\n\nCzytaj i módl się: https://dailywordreflections.o
- rg/?d=2027-02-11&r=lat&l=pl
+DESCRIPTION:Czwartek po Popielcu\nPwt 30\,15-20 · Ps 1\,1-2.3.4.6 · Łk
+  9\,22-25\nBóg kładzie przed nami życie i śmierć: wybierz życie.\n
+ \nCzytaj i módl się: https://dailywordreflections.org/?d=2027-02-11&r=
+ lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-02-11&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1175,14 +1155,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-12-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Wielki Post
-DESCRIPTION:Friday after Ash Wednesday\nIsaiah 58:1–9a · Psalm 51:1–
- 2\, 3–4a\, 16–17 · Matthew 9:14–15\nGod rejects fasting that igno
- res the poor and oppresses workers.\n\nCzytaj i módl się: https://dail
- ywordreflections.org/?d=2027-02-12&r=lat&l=pl
+DESCRIPTION:Piątek po Popielcu\nIz 58\,1-9a · Ps 51\,3-4.5-6a.18-19 · 
+ Mt 9\,14-15\nBóg odrzuca post\, który pomija ubogich i uciska robotnik
+ ów.\n\nCzytaj i módl się: https://dailywordreflections.org/?d=2027-02
+ -12&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-02-12&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1193,14 +1173,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-13-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Wielki Post
-DESCRIPTION:Saturday after Ash Wednesday\nIsaiah 58:9b–14 · Psalm 86:1
- –2\, 3–4\, 5–6 · Luke 5:27–32\nRemove the pointing finger and t
- he speaking of evil.\n\nCzytaj i módl się: https://dailywordreflection
- s.org/?d=2027-02-13&r=lat&l=pl
+DESCRIPTION:Sobota po Popielcu\nIz 58\,9b-14 · Ps 86\,1-2.3-4.5-6 · Łk
+  5\,27-32\nUsuń wytykanie palcem i złą mowę.\n\nCzytaj i módl się:
+  https://dailywordreflections.org/?d=2027-02-13&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-02-13&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1211,32 +1190,33 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-14-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
-SUMMARY:First Sunday of Lent
-DESCRIPTION:First Sunday of Lent\nGenesis 9:8–15 · Psalm 25:4–5\, 6
- –7\, 8–9 · 1 Peter 3:18–22 · Mark 1:12–15\nGod set his bow in 
- the clouds as a sign of his covenant with all creation.\n\nCzytaj i mód
- l się: https://dailywordreflections.org/?d=2027-02-14&r=lat&l=pl
+SUMMARY:I Niedziela Wielkiego Postu
+DESCRIPTION:I Niedziela Wielkiego Postu\nRdz 9\,8-15 · Ps 25\,4-5.6-7.8-
+ 9 · 1 P 3\,18-22 · Mk 1\,12-15\nBóg położył swój łuk na obłokac
+ h na znak przymierza z całym stworzeniem.\n\nCzytaj i módl się: https
+ ://dailywordreflections.org/?d=2027-02-14&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-02-14&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Słowo na jutro: First Sunday of Lent
+DESCRIPTION:Słowo na jutro: I Niedziela Wielkiego Postu
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-15-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Wielki Post
-DESCRIPTION:Monday of the First Week of Lent\nLeviticus 19:1–2\, 11–1
- 8 · Psalm 19:7\, 8\, 9\, 14 · Matthew 25:31–46\nGod says: be holy\, 
- for I am holy\; do not cheat\, lie or hold a grudge.\n\nCzytaj i módl s
- ię: https://dailywordreflections.org/?d=2027-02-15&r=lat&l=pl
+DESCRIPTION:Poniedziałek I tygodnia Wielkiego Postu\nKpł 19\,1-2.11-18 
+ · Ps 19\,8.9.10.15 · Mt 25\,31-46\nBóg mówi: bądźcie świętymi\, 
+ bo Ja jestem święty\; nie oszukujcie\, nie kłamcie\, nie chowajcie ur
+ azy.\n\nCzytaj i módl się: https://dailywordreflections.org/?d=2027-02
+ -15&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-02-15&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1247,14 +1227,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-16-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Wielki Post
-DESCRIPTION:Tuesday of the First Week of Lent\nIsaiah 55:10–11 · Psalm
-  34:3–4\, 5–6\, 15–16\, 17–18 · Matthew 6:7–15\nGod's Word is
-  like rain: it always brings fruit.\n\nCzytaj i módl się: https://dail
- ywordreflections.org/?d=2027-02-16&r=lat&l=pl
+DESCRIPTION:Wtorek I tygodnia Wielkiego Postu\nIz 55\,10-11 · Ps 34\,4-5
+ .6-7.16-17.18-19 · Mt 6\,7-15\nSłowo Boże jest jak deszcz: zawsze prz
+ ynosi owoc.\n\nCzytaj i módl się: https://dailywordreflections.org/?d=
+ 2027-02-16&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-02-16&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1265,14 +1245,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-17-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Wielki Post
-DESCRIPTION:Wednesday of the First Week of Lent\nJonah 3:1–10 · Psalm 
- 51:1–2\, 10–11\, 16–17 · Luke 11:29–32\nGod gives Jonah a secon
- d chance\, and Jonah preaches to Nineveh.\n\nCzytaj i módl się: https:
- //dailywordreflections.org/?d=2027-02-17&r=lat&l=pl
+DESCRIPTION:Środa I tygodnia Wielkiego Postu\nJon 3\,1-10 · Ps 51\,3-4.
+ 12-13.18-19 · Łk 11\,29-32\nBóg daje Jonaszowi drugą szansę\, a Jon
+ asz przepowiada w Niniwie.\n\nCzytaj i módl się: https://dailywordrefl
+ ections.org/?d=2027-02-17&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-02-17&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1283,15 +1263,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-18-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Wielki Post
-DESCRIPTION:Thursday of the First Week of Lent\nEsther C:12\, 14–16\, 2
- 3–25 (Greek additions\; in many Bibles 14:1\, 3–5\, 12–14) · Psal
- m 138:1–2a\, 2bc–3\, 7c–8 · Matthew 7:7–12\nQueen Esther\, alon
- e and in danger\, prays to God for courage and help.\n\nCzytaj i módl s
- ię: https://dailywordreflections.org/?d=2027-02-18&r=lat&l=pl
+DESCRIPTION:Czwartek I tygodnia Wielkiego Postu\nEst 4\,17k.l-m.r-t (doda
+ tki greckie) · Ps 138\,1-2a.2bc-3.7c-8 · Mt 7\,7-12\nKrólowa Estera\,
+  samotna i w niebezpieczeństwie\, prosi Boga o odwagę i pomoc.\n\nCzyt
+ aj i módl się: https://dailywordreflections.org/?d=2027-02-18&r=lat&l=
+ pl
 URL:https://dailywordreflections.org/?d=2027-02-18&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1302,14 +1282,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-19-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Wielki Post
-DESCRIPTION:Friday of the First Week of Lent\nEzekiel 18:21–28 · Psalm
-  130:1–2\, 3–4\, 5–6\, 7–8 · Matthew 5:20–26\nGod wants the s
- inner to turn and live\, not to die.\n\nCzytaj i módl się: https://dai
- lywordreflections.org/?d=2027-02-19&r=lat&l=pl
+DESCRIPTION:Piątek I tygodnia Wielkiego Postu\nEz 18\,21-28 · Ps 130\,1
+ -2.3-4.5-6.7-8 · Mt 5\,20-26\nBóg chce\, aby grzesznik zawrócił i ż
+ ył\, a nie umarł.\n\nCzytaj i módl się: https://dailywordreflections
+ .org/?d=2027-02-19&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-02-19&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1320,14 +1300,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-20-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Wielki Post
-DESCRIPTION:Saturday of the First Week of Lent\nDeuteronomy 26:16–19 ·
-  Psalm 119:1–2\, 4–5\, 7–8 · Matthew 5:43–48\nGod and Israel ma
- ke a covenant: you are my treasured people.\n\nCzytaj i módl się: http
- s://dailywordreflections.org/?d=2027-02-20&r=lat&l=pl
+DESCRIPTION:Sobota I tygodnia Wielkiego Postu\nPwt 26\,16-19 · Ps 119\,1
+ -2.4-5.7-8 · Mt 5\,43-48\nBóg i Izrael zawierają przymierze: jesteś 
+ moją szczególną własnością.\n\nCzytaj i módl się: https://dailyw
+ ordreflections.org/?d=2027-02-20&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-02-20&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1338,52 +1318,51 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-21-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
-SUMMARY:Second Sunday of Lent
-DESCRIPTION:Second Sunday of Lent\nGenesis 22:1–2\, 9a\, 10–13\, 15
- –18 · Psalm 116:10\, 15\, 16–17\, 18–19 · Romans 8:31b–34 · M
- ark 9:2–10\nAbraham is ready to give God his only son\, and God provid
- es a ram instead.\n\nCzytaj i módl się: https://dailywordreflections.o
- rg/?d=2027-02-21&r=lat&l=pl
+SUMMARY:II Niedziela Wielkiego Postu
+DESCRIPTION:II Niedziela Wielkiego Postu\nRdz 22\,1-2.9a.10-13.15-18 · P
+ s 116\,10.15.16-17.18-19 · Rz 8\,31b-34 · Mk 9\,2-10\nAbraham jest got
+ ów oddać Bogu jedynego syna\, a Bóg daje mu w zamian barana.\n\nCzyta
+ j i módl się: https://dailywordreflections.org/?d=2027-02-21&r=lat&l=p
+ l
 URL:https://dailywordreflections.org/?d=2027-02-21&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Słowo na jutro: Second Sunday of Lent
+DESCRIPTION:Słowo na jutro: II Niedziela Wielkiego Postu
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-22-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270223
-SUMMARY:The Chair of St Peter\, Apostle
-DESCRIPTION:The Chair of St Peter\, Apostle\n1 Peter 5:1–4 · Psalm 23:
- 1–3a\, 4\, 5\, 6 · Matthew 16:13–19\nPeter confessed Jesus as the M
- essiah\, the Son of the living God.\n\nCzytaj i módl się: https://dail
- ywordreflections.org/?d=2027-02-22&r=lat&l=pl
+SUMMARY:Katedry św. Piotra Apostoła
+DESCRIPTION:Katedry św. Piotra Apostoła\n1 P 5\,1-4 · Ps 23\,1-3a.4.5.
+ 6 · Mt 16\,13-19\nPiotr wyznał\, że Jezus jest Mesjaszem\, Synem Boga
+  żywego.\n\nCzytaj i módl się: https://dailywordreflections.org/?d=20
+ 27-02-22&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-02-22&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Słowo na jutro: The Chair of St Peter\, Apostle
+DESCRIPTION:Słowo na jutro: Katedry św. Piotra Apostoła
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-23-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:Wielki Post
-DESCRIPTION:Tuesday of the Second Week of Lent\nIsaiah 1:10\, 16–20 · 
- Psalm 50:8–9\, 16–17\, 21 and 23 · Matthew 23:1–12\nGod invites s
- inners: though your sins are like scarlet\, they shall be like snow.\n\n
- Czytaj i módl się: https://dailywordreflections.org/?d=2027-02-23&r=la
- t&l=pl
+DESCRIPTION:Wtorek II tygodnia Wielkiego Postu\nIz 1\,10.16-20 · Ps 50\,
+ 8-9.16-17.21.23 · Mt 23\,1-12\nBóg zaprasza grzeszników: choćby wasz
+ e grzechy były jak szkarłat\, nad śnieg wybieleją.\n\nCzytaj i módl
+  się: https://dailywordreflections.org/?d=2027-02-23&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-02-23&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1394,14 +1373,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-24-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:Wielki Post
-DESCRIPTION:Wednesday of the Second Week of Lent\nJeremiah 18:18–20 · 
- Psalm 31:4–5\, 13\, 14–15 · Matthew 20:17–28\nJeremiah was repaid
-  with evil for the good he did\, and still prayed.\n\nCzytaj i módl si
- ę: https://dailywordreflections.org/?d=2027-02-24&r=lat&l=pl
+DESCRIPTION:Środa II tygodnia Wielkiego Postu\nJr 18\,18-20 · Ps 31\,5-
+ 6.14.15-16 · Mt 20\,17-28\nJeremiaszowi odpłacono złem za dobro\, a o
+ n nadal się modlił.\n\nCzytaj i módl się: https://dailywordreflectio
+ ns.org/?d=2027-02-24&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-02-24&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1412,14 +1391,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-25-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Wielki Post
-DESCRIPTION:Thursday of the Second Week of Lent\nJeremiah 17:5–10 · Ps
- alm 1:1–2\, 3\, 4 and 6 · Luke 16:19–31\nThose who trust in the Lor
- d are like a tree planted by water.\n\nCzytaj i módl się: https://dail
- ywordreflections.org/?d=2027-02-25&r=lat&l=pl
+DESCRIPTION:Czwartek II tygodnia Wielkiego Postu\nJr 17\,5-10 · Ps 1\,1-
+ 2.3.4.6 · Łk 16\,19-31\nCi\, którzy ufają Panu\, są jak drzewo zasa
+ dzone nad wodą.\n\nCzytaj i módl się: https://dailywordreflections.or
+ g/?d=2027-02-25&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-02-25&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1430,15 +1409,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-26-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:Wielki Post
-DESCRIPTION:Friday of the Second Week of Lent\nGenesis 37:3–4\, 12–13
- a\, 17b–28 · Psalm 105:16–17\, 18–19\, 20–21 · Matthew 21:33
- –43\, 45–46\nJoseph\, the beloved son\, was sold by his envious brot
- hers\; God turned it to good.\n\nCzytaj i módl się: https://dailywordr
- eflections.org/?d=2027-02-26&r=lat&l=pl
+DESCRIPTION:Piątek II tygodnia Wielkiego Postu\nRdz 37\,3-4.12-13a.17b-2
+ 8 · Ps 105\,16-17.18-19.20-21 · Mt 21\,33-43.45-46\nJózef\, umiłowan
+ y syn\, został sprzedany przez zazdrosnych braci\; Bóg obrócił to w 
+ dobro.\n\nCzytaj i módl się: https://dailywordreflections.org/?d=2027-
+ 02-26&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-02-26&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1449,15 +1428,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-27-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Wielki Post
-DESCRIPTION:Saturday of the Second Week of Lent\nMicah 7:14–15\, 18–2
- 0 · Psalm 103:1–2\, 3–4\, 9–10\, 11–12 · Luke 15:1–3\, 11–
- 32\nGod delights in mercy and casts our sins into the depths of the sea.
- \n\nCzytaj i módl się: https://dailywordreflections.org/?d=2027-02-27&
- r=lat&l=pl
+DESCRIPTION:Sobota II tygodnia Wielkiego Postu\nMi 7\,14-15.18-20 · Ps 1
+ 03\,1-2.3-4.9-10.11-12 · Łk 15\,1-3.11-32\nBóg raduje się miłosierd
+ ziem i wrzuca nasze grzechy w głębokości morskie.\n\nCzytaj i módl s
+ ię: https://dailywordreflections.org/?d=2027-02-27&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-02-27&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1468,33 +1446,33 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-28-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
-SUMMARY:Third Sunday of Lent
-DESCRIPTION:Third Sunday of Lent\nExodus 20:1–17 (or 20:1–3\, 7–8\,
-  12–17) · Psalm 19:7\, 8\, 9\, 10 · 1 Corinthians 1:22–25 · John 
- 2:13–25\nGod gave the Ten Commandments to a people he had set free.\n\
- nCzytaj i módl się: https://dailywordreflections.org/?d=2027-02-28&r=l
- at&l=pl
+SUMMARY:III Niedziela Wielkiego Postu
+DESCRIPTION:III Niedziela Wielkiego Postu\nWj 20\,1-17 (lub 20\,1-3.7-8.1
+ 2-17) · Ps 19\,8.9.10.11 · 1 Kor 1\,22-25 · J 2\,13-25\nBóg dał Dzi
+ esięć Przykazań ludowi\, który wyzwolił.\n\nCzytaj i módl się: ht
+ tps://dailywordreflections.org/?d=2027-02-28&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-02-28&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Słowo na jutro: Third Sunday of Lent
+DESCRIPTION:Słowo na jutro: III Niedziela Wielkiego Postu
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-01-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Wielki Post
-DESCRIPTION:Monday of the Third Week of Lent\n2 Kings 5:1–15ab · Psalm
-  42:1–2\; 43:3–4 · Luke 4:24–30\nNaaman\, a proud army commander\
- , was healed of leprosy by washing seven times in the Jordan.\n\nCzytaj 
- i módl się: https://dailywordreflections.org/?d=2027-03-01&r=lat&l=pl
+DESCRIPTION:Poniedziałek III tygodnia Wielkiego Postu\n2 Krl 5\,1-15ab 
+ · Ps 42\,2-3\; 43\,3-4 · Łk 4\,24-30\nNaaman\, pyszny dowódca wojska
+ \, został uzdrowiony z trądu\, obmywszy się siedem razy w Jordanie.\n
+ \nCzytaj i módl się: https://dailywordreflections.org/?d=2027-03-01&r=
+ lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-03-01&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1505,14 +1483,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-02-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:Wielki Post
-DESCRIPTION:Tuesday of the Third Week of Lent\nDaniel 3:25\, 34–43 · P
- salm 25:4–5ab\, 6 and 7bc\, 8–9 · Matthew 18:21–35\nIn the furnac
- e\, Azariah offered God a contrite heart and a humble spirit.\n\nCzytaj 
- i módl się: https://dailywordreflections.org/?d=2027-03-02&r=lat&l=pl
+DESCRIPTION:Wtorek III tygodnia Wielkiego Postu\nDn 3\,25.34-43 · Ps 25\
+ ,4-5ab.6 i 7bc.8-9 · Mt 18\,21-35\nW rozpalonym piecu Azariasz ofiarowa
+ ł Bogu skruszone serce i ducha uniżonego.\n\nCzytaj i módl się: http
+ s://dailywordreflections.org/?d=2027-03-02&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-03-02&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1523,15 +1501,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-03-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:Wielki Post
-DESCRIPTION:Wednesday of the Third Week of Lent\nDeuteronomy 4:1\, 5–9 
- · Psalm 147:12–13\, 15–16\, 19–20 · Matthew 5:17–19\nMoses tau
- ght Israel that God's law is for life\, and that no nation has a God so 
- near.\n\nCzytaj i módl się: https://dailywordreflections.org/?d=2027-0
- 3-03&r=lat&l=pl
+DESCRIPTION:Środa III tygodnia Wielkiego Postu\nPwt 4\,1.5-9 · Ps 147\,
+ 12-13.15-16.19-20 · Mt 5\,17-19\nMojżesz uczył Izraela\, że Prawo Bo
+ że służy życiu i że żaden naród nie ma Boga tak bliskiego.\n\nCzy
+ taj i módl się: https://dailywordreflections.org/?d=2027-03-03&r=lat&l
+ =pl
 URL:https://dailywordreflections.org/?d=2027-03-03&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1542,14 +1520,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-04-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:Wielki Post
-DESCRIPTION:Thursday of the Third Week of Lent\nJeremiah 7:23–28 · Psa
- lm 95:1–2\, 6–7\, 8–9 · Luke 11:14–23\nJeremiah lamented a peop
- le who would not listen to God's voice.\n\nCzytaj i módl się: https://
- dailywordreflections.org/?d=2027-03-04&r=lat&l=pl
+DESCRIPTION:Św. Kazimierza\, królewicza · Święto\nSyr 51\,13-20 · P
+ s 15\,1b-2.3 i 4b.4c-5 · J 15\,9-17\nMędrzec Syracydesa od młodości 
+ szukał mądrości w modlitwie\, a Psalm 15 mówi\, że u Pana zamieszka
+  człowiek prawy.\n\nCzytaj i módl się: https://dailywordreflections.o
+ rg/?d=2027-03-04&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-03-04&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1560,15 +1539,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-05-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Wielki Post
-DESCRIPTION:Friday of the Third Week of Lent\nHosea 14:1–9 · Psalm 81:
- 5c–7a\, 7bc–8\, 9–10ab\, 13 and 16 · Mark 12:28–34\nThrough Hos
- ea\, God teaches Israel the words to return and promises to love them fr
- eely.\n\nCzytaj i módl się: https://dailywordreflections.org/?d=2027-0
- 3-05&r=lat&l=pl
+DESCRIPTION:Piątek III tygodnia Wielkiego Postu\nOz 14\,2-10 · Ps 81\,6
+ c-8a.8bc-9.10-11ab.14 i 17 · Mk 12\,28-34\nPrzez Ozeasza Bóg uczy Izra
+ ela słów powrotu i obiecuje miłować go z serca.\n\nCzytaj i módl si
+ ę: https://dailywordreflections.org/?d=2027-03-05&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-03-05&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1579,15 +1557,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-06-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Wielki Post
-DESCRIPTION:Saturday of the Third Week of Lent\nHosea 6:1–6 · Psalm 51
- :1–2\, 16–17\, 18–19 · Luke 18:9–14\nHosea warns that our love 
- can vanish like morning dew\; God desires steadfast love\, not sacrifice
- .\n\nCzytaj i módl się: https://dailywordreflections.org/?d=2027-03-06
- &r=lat&l=pl
+DESCRIPTION:Sobota III tygodnia Wielkiego Postu\nOz 6\,1-6 · Ps 51\,3-4.
+ 18-19.20-21 · Łk 18\,9-14\nOzeasz ostrzega\, że nasza miłość może
+  zniknąć jak poranna rosa\; Bóg pragnie wiernej miłości\, a nie ofi
+ ary.\n\nCzytaj i módl się: https://dailywordreflections.org/?d=2027-03
+ -06&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-03-06&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1598,33 +1576,32 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-07-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
-SUMMARY:Fourth Sunday of Lent (Laetare)
-DESCRIPTION:Fourth Sunday of Lent (Laetare)\n2 Chronicles 36:14–16\, 19
- –23 · Psalm 137:1–2\, 3\, 4–5\, 6 · Ephesians 2:4–10 · John 3
- :14–21\nGod sent his people home from exile because he had compassion 
- on them.\n\nCzytaj i módl się: https://dailywordreflections.org/?d=202
- 7-03-07&r=lat&l=pl
+SUMMARY:IV Niedziela Wielkiego Postu (Laetare)
+DESCRIPTION:IV Niedziela Wielkiego Postu (Laetare)\n2 Krn 36\,14-16.19-23
+  · Ps 137\,1-2.3.4-5.6 · Ef 2\,4-10 · J 3\,14-21\nBóg sprowadził sw
+ ój lud z wygnania\, bo litował się nad nim.\n\nCzytaj i módl się: h
+ ttps://dailywordreflections.org/?d=2027-03-07&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-03-07&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Słowo na jutro: Fourth Sunday of Lent (Laetare)
+DESCRIPTION:Słowo na jutro: IV Niedziela Wielkiego Postu (Laetare)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-08-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270309
 SUMMARY:Wielki Post
-DESCRIPTION:Monday of the Fourth Week of Lent\nIsaiah 65:17–21 · Psalm
-  30:1\, 3\, 4–5\, 10–12 · John 4:43–54\nGod promises new heavens 
- and a new earth\, a world without weeping.\n\nCzytaj i módl się: https
- ://dailywordreflections.org/?d=2027-03-08&r=lat&l=pl
+DESCRIPTION:Poniedziałek IV tygodnia Wielkiego Postu\nIz 65\,17-21 · Ps
+  30\,2.4.5-6.11-13 · J 4\,43-54\nBóg obiecuje nowe niebiosa i nową zi
+ emię\, świat bez płaczu.\n\nCzytaj i módl się: https://dailywordref
+ lections.org/?d=2027-03-08&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-03-08&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1635,14 +1612,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-09-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 SUMMARY:Wielki Post
-DESCRIPTION:Tuesday of the Fourth Week of Lent\nEzekiel 47:1–9\, 12 · 
- Psalm 46:1–2\, 4–5\, 7–8 · John 5:1–16\nEzekiel sees a river fl
- owing from the Temple that brings life wherever it goes.\n\nCzytaj i mó
- dl się: https://dailywordreflections.org/?d=2027-03-09&r=lat&l=pl
+DESCRIPTION:Wtorek IV tygodnia Wielkiego Postu\nEz 47\,1-9.12 · Ps 46\,2
+ -3.5-6.8-9 · J 5\,1-16\nEzechiel widzi rzekę wypływającą ze świąt
+ yni\, która przynosi życie wszędzie\, dokąd dotrze.\n\nCzytaj i mód
+ l się: https://dailywordreflections.org/?d=2027-03-09&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-03-09&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1653,14 +1630,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-10-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:Wielki Post
-DESCRIPTION:Wednesday of the Fourth Week of Lent\nIsaiah 49:8–15 · Psa
- lm 145:8–9\, 13c–14\, 17–18 · John 5:17–30\nGod says: even if a
-  mother forgets her child\, I will not forget you.\n\nCzytaj i módl si
- ę: https://dailywordreflections.org/?d=2027-03-10&r=lat&l=pl
+DESCRIPTION:Środa IV tygodnia Wielkiego Postu\nIz 49\,8-15 · Ps 145\,8-
+ 9.13c-14.17-18 · J 5\,17-30\nBóg mówi: nawet gdyby matka zapomniała 
+ o swoim dziecku\, Ja nie zapomnę o tobie.\n\nCzytaj i módl się: https
+ ://dailywordreflections.org/?d=2027-03-10&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-03-10&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1671,14 +1648,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-11-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:Wielki Post
-DESCRIPTION:Thursday of the Fourth Week of Lent\nExodus 32:7–14 · Psal
- m 106:19–20\, 21–22\, 23 · John 5:31–47\nIsrael made a golden cal
- f\; Moses interceded and God spared them.\n\nCzytaj i módl się: https:
- //dailywordreflections.org/?d=2027-03-11&r=lat&l=pl
+DESCRIPTION:Czwartek IV tygodnia Wielkiego Postu\nWj 32\,7-14 · Ps 106\,
+ 19-20.21-22.23 · J 5\,31-47\nIzrael uczynił złotego cielca\; Mojżesz
+  wstawił się za ludem i Bóg go oszczędził.\n\nCzytaj i módl się: 
+ https://dailywordreflections.org/?d=2027-03-11&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-03-11&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1689,15 +1666,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-12-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:Wielki Post
-DESCRIPTION:Friday of the Fourth Week of Lent\nWisdom 2:1a\, 12–22 · P
- salm 34:16–20\, 22 · John 7:1–2\, 10\, 25–30\nThe Book of Wisdom 
- foretells the plot against the righteous man who calls God his Father.\n
- \nCzytaj i módl się: https://dailywordreflections.org/?d=2027-03-12&r=
- lat&l=pl
+DESCRIPTION:Piątek IV tygodnia Wielkiego Postu\nMdr 2\,1a.12-22 · Ps 34
+ \,17-21.23 · J 7\,1-2.10.25-30\nKsięga Mądrości zapowiada spisek prz
+ eciw sprawiedliwemu\, który nazywa Boga swoim Ojcem.\n\nCzytaj i módl 
+ się: https://dailywordreflections.org/?d=2027-03-12&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-03-12&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1708,15 +1684,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-13-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Wielki Post
-DESCRIPTION:Saturday of the Fourth Week of Lent\nJeremiah 11:18–20 · P
- salm 7:1–2\, 8b–11 · John 7:40–53\nJeremiah\, plotted against\, i
- s like a gentle lamb led to the slaughter\, a figure of Christ.\n\nCzyta
- j i módl się: https://dailywordreflections.org/?d=2027-03-13&r=lat&l=p
- l
+DESCRIPTION:Sobota IV tygodnia Wielkiego Postu\nJr 11\,18-20 · Ps 7\,2-3
+ .9bc-12 · J 7\,40-53\nJeremiasz\, przeciw któremu spiskowano\, jest ja
+ k potulny baranek prowadzony na rzeź\, figura Chrystusa.\n\nCzytaj i m
+ ódl się: https://dailywordreflections.org/?d=2027-03-13&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-03-13&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1727,33 +1702,33 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-14-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
-SUMMARY:Fifth Sunday of Lent
-DESCRIPTION:Fifth Sunday of Lent\nJeremiah 31:31–34 · Psalm 51:1–2\,
-  10–13 · Hebrews 5:7–9 · John 12:20–33\nGod promises a new coven
- ant written on our hearts\, with sins forgiven.\n\nCzytaj i módl się: 
- https://dailywordreflections.org/?d=2027-03-14&r=lat&l=pl
+SUMMARY:V Niedziela Wielkiego Postu
+DESCRIPTION:V Niedziela Wielkiego Postu\nJr 31\,31-34 · Ps 51\,3-4.12-15
+  · Hbr 5\,7-9 · J 12\,20-33\nBóg obiecuje nowe przymierze wypisane w 
+ naszych sercach i przebaczenie grzechów.\n\nCzytaj i módl się: https:
+ //dailywordreflections.org/?d=2027-03-14&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-03-14&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Słowo na jutro: Fifth Sunday of Lent
+DESCRIPTION:Słowo na jutro: V Niedziela Wielkiego Postu
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-15-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Wielki Post
-DESCRIPTION:Monday of the Fifth Week of Lent\nDaniel 13:1–9\, 15–17\,
-  19–30\, 33–62 (or 13:41c–62) · Psalm 23:1–3a\, 3b–4\, 5\, 6 
- · John 8:1–11\nSusanna chose to fall into the hands of the wicked rat
- her than sin before the Lord.\n\nCzytaj i módl się: https://dailywordr
- eflections.org/?d=2027-03-15&r=lat&l=pl
+DESCRIPTION:Poniedziałek V tygodnia Wielkiego Postu\nDn 13\,1-9.15-17.19
+ -30.33-62 (lub 13\,41c-62) · Ps 23\,1-3a.3b-4.5.6 · J 8\,1-11\nZuzanna
+  wolała wpaść w ręce niegodziwców\, niż zgrzeszyć wobec Pana.\n\n
+ Czytaj i módl się: https://dailywordreflections.org/?d=2027-03-15&r=la
+ t&l=pl
 URL:https://dailywordreflections.org/?d=2027-03-15&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1764,14 +1739,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-16-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 SUMMARY:Wielki Post
-DESCRIPTION:Tuesday of the Fifth Week of Lent\nNumbers 21:4–9 · Psalm 
- 102:1–2\, 15–17\, 18–20 · John 8:21–30\nIsrael grew impatient a
- nd complained against God and the manna.\n\nCzytaj i módl się: https:/
- /dailywordreflections.org/?d=2027-03-16&r=lat&l=pl
+DESCRIPTION:Wtorek V tygodnia Wielkiego Postu\nLb 21\,4-9 · Ps 102\,2-3.
+ 16-18.19-21 · J 8\,21-30\nIzrael stracił cierpliwość i szemrał prze
+ ciw Bogu i przeciw mannie.\n\nCzytaj i módl się: https://dailywordrefl
+ ections.org/?d=2027-03-16&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-03-16&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1782,15 +1757,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-17-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:Wielki Post
-DESCRIPTION:Wednesday of the Fifth Week of Lent\nDaniel 3:14–20\, 91–
- 92\, 95 · Daniel 3:52\, 53\, 54\, 55\, 56 · John 8:31–42\nThree youn
- g men refused to worship the golden statue\, even if God did not rescue 
- them.\n\nCzytaj i módl się: https://dailywordreflections.org/?d=2027-0
- 3-17&r=lat&l=pl
+DESCRIPTION:Środa V tygodnia Wielkiego Postu\nDn 3\,14-20.91-92.95 · Dn
+  3\,52.53.54.55.56 · J 8\,31-42\nTrzej młodzieńcy odmówili oddania c
+ zci złotemu posągowi\, nawet gdyby Bóg ich nie ocalił.\n\nCzytaj i m
+ ódl się: https://dailywordreflections.org/?d=2027-03-17&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-03-17&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1801,14 +1775,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-18-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:Wielki Post
-DESCRIPTION:Thursday of the Fifth Week of Lent\nGenesis 17:3–9 · Psalm
-  105:4–5\, 6–7\, 8–9 · John 8:51–59\nGod made an everlasting co
- venant with Abraham and gave him a new name.\n\nCzytaj i módl się: htt
- ps://dailywordreflections.org/?d=2027-03-18&r=lat&l=pl
+DESCRIPTION:Czwartek V tygodnia Wielkiego Postu\nRdz 17\,3-9 · Ps 105\,4
+ -5.6-7.8-9 · J 8\,51-59\nBóg zawarł z Abrahamem wieczne przymierze i 
+ nadał mu nowe imię.\n\nCzytaj i módl się: https://dailywordreflectio
+ ns.org/?d=2027-03-18&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-03-18&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1819,36 +1793,36 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-19-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
-SUMMARY:St Joseph\, Spouse of the Blessed Virgin Mary
-DESCRIPTION:St Joseph\, Spouse of the Blessed Virgin Mary\n2 Samuel 7:4
- –5a\, 12–14a\, 16 · Psalm 89:1–2\, 3–4\, 26 and 28 · Romans 4:
- 13\, 16–18\, 22 · Matthew 1:16\, 18–21\, 24a (or Luke 2:41–51a)\n
- God's promise to David was fulfilled through Joseph\, who gave Jesus his
-  name and his place in David's line.\n\nCzytaj i módl się: https://dai
- lywordreflections.org/?d=2027-03-19&r=lat&l=pl
+SUMMARY:Uroczystość św. Józefa\, Oblubieńca Najświętszej Maryi Pan
+ ny
+DESCRIPTION:Uroczystość św. Józefa\, Oblubieńca Najświętszej Maryi
+  Panny\n2 Sm 7\,4-5a.12-14a.16 · Ps 89\,2-3.4-5.27 i 29 · Rz 4\,13.16-
+ 18.22 · Mt 1\,16.18-21.24a (lub Łk 2\,41-51a)\nObietnica Boga dana Daw
+ idowi wypełniła się przez Józefa\, który nadał Jezusowi imię i mi
+ ejsce w rodzie Dawida.\n\nCzytaj i módl się: https://dailywordreflecti
+ ons.org/?d=2027-03-19&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-03-19&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Słowo na jutro: St Joseph\, Spouse of the Blessed Virgin Mar
- y
+DESCRIPTION:Słowo na jutro: Uroczystość św. Józefa\, Oblubieńca Naj
+ świętszej Maryi Panny
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-20-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Wielki Post
-DESCRIPTION:Saturday of the Fifth Week of Lent\nEzekiel 37:21–28 · Jer
- emiah 31:10\, 11–12ab\, 13 · John 11:45–56\nEzekiel promises that G
- od will make his scattered people one nation with one shepherd.\n\nCzyta
- j i módl się: https://dailywordreflections.org/?d=2027-03-20&r=lat&l=p
- l
+DESCRIPTION:Sobota V tygodnia Wielkiego Postu\nEz 37\,21-28 · Jr 31\,10.
+ 11-12ab.13 · J 11\,45-56\nEzechiel obiecuje\, że Bóg uczyni swój roz
+ proszony lud jednym narodem z jednym pasterzem.\n\nCzytaj i módl się: 
+ https://dailywordreflections.org/?d=2027-03-20&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-03-20&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1859,34 +1833,33 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-21-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
-SUMMARY:Palm Sunday of the Passion of the Lord
-DESCRIPTION:Palm Sunday of the Passion of the Lord\nMark 11:1–10 (or Jo
- hn 12:12–16) · Isaiah 50:4–7 · Psalm 22:7–8\, 16–17\, 18–19\
- , 22–23 · Philippians 2:6–11 · Mark 14:1–15:47 (shorter form: 15
- :1–39)\nJesus enters Jerusalem as a humble King on a colt\, greeted wi
- th Hosanna.\n\nCzytaj i módl się: https://dailywordreflections.org/?d=
- 2027-03-21&r=lat&l=pl
+SUMMARY:Niedziela Palmowa\, czyli Męki Pańskiej
+DESCRIPTION:Niedziela Palmowa\, czyli Męki Pańskiej\nMk 11\,1-10 (lub J
+  12\,12-16) · Iz 50\,4-7 · Ps 22\,8-9.17-18a.19-20.23-24 · Flp 2\,6-1
+ 1 · Mk 14\,1-15\,47 (krótsza: 15\,1-39)\nJezus wkracza do Jerozolimy j
+ ako pokorny Król na oślęciu\, witany okrzykiem Hosanna.\n\nCzytaj i m
+ ódl się: https://dailywordreflections.org/?d=2027-03-21&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-03-21&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Słowo na jutro: Palm Sunday of the Passion of the Lord
+DESCRIPTION:Słowo na jutro: Niedziela Palmowa\, czyli Męki Pańskiej
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-22-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270323
 SUMMARY:Wielki Tydzień
-DESCRIPTION:Monday of Holy Week\nIsaiah 42:1–7 · Psalm 27:1\, 2\, 3\, 
- 13–14 · John 12:1–11\nThe Servant of the Lord is gentle: he does no
- t break the bruised reed.\n\nCzytaj i módl się: https://dailywordrefle
- ctions.org/?d=2027-03-22&r=lat&l=pl
+DESCRIPTION:Poniedziałek Wielkiego Tygodnia\nIz 42\,1-7 · Ps 27\,1.2.3.
+ 13-14 · J 12\,1-11\nSługa Pański jest łagodny: nie łamie zgniecione
+ j trzciny.\n\nCzytaj i módl się: https://dailywordreflections.org/?d=2
+ 027-03-22&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-03-22&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1897,14 +1870,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-23-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:Wielki Tydzień
-DESCRIPTION:Tuesday of Holy Week\nIsaiah 49:1–6 · Psalm 71:1–2\, 3
- –4a\, 5–6ab\, 15 and 17 · John 13:21–33\, 36–38\nThe Servant is
-  called from the womb and made a light to the nations.\n\nCzytaj i módl
-  się: https://dailywordreflections.org/?d=2027-03-23&r=lat&l=pl
+DESCRIPTION:Wtorek Wielkiego Tygodnia\nIz 49\,1-6 · Ps 71\,1-2.3-4a.5-6a
+ b.15 i 17 · J 13\,21-33.36-38\nSługa jest powołany z łona matki i us
+ tanowiony światłością dla narodów.\n\nCzytaj i módl się: https://
+ dailywordreflections.org/?d=2027-03-23&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-03-23&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1915,14 +1888,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-24-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:Wielki Tydzień
-DESCRIPTION:Wednesday of Holy Week\nIsaiah 50:4–9a · Psalm 69:7–9\, 
- 20–21\, 30 and 32–33 · Matthew 26:14–25\nThe Servant listens to G
- od every morning and does not turn back from suffering.\n\nCzytaj i mód
- l się: https://dailywordreflections.org/?d=2027-03-24&r=lat&l=pl
+DESCRIPTION:Środa Wielkiego Tygodnia\nIz 50\,4-9a · Ps 69\,8-10.21-22.3
+ 1 i 33-34 · Mt 26\,14-25\nSługa każdego ranka słucha Boga i nie cofa
+  się przed cierpieniem.\n\nCzytaj i módl się: https://dailywordreflec
+ tions.org/?d=2027-03-24&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-03-24&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1933,15 +1906,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-25-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:Wielki Tydzień
-DESCRIPTION:Holy Thursday: Evening Mass of the Lord's Supper\nExodus 12:1
- –8\, 11–14 · Psalm 116:12–13\, 15–16bc\, 17–18 · 1 Corinthia
- ns 11:23–26 · John 13:1–15\nJesus\, our Passover Lamb\, gives his B
- ody and Blood in the Eucharist.\n\nCzytaj i módl się: https://dailywor
- dreflections.org/?d=2027-03-25&r=lat&l=pl
+DESCRIPTION:Wielki Czwartek: Msza Wieczerzy Pańskiej\nWj 12\,1-8.11-14 
+ · Ps 116\,12-13.15-16bc.17-18 · 1 Kor 11\,23-26 · J 13\,1-15\nJezus\,
+  nasz Baranek paschalny\, daje swoje Ciało i Krew w Eucharystii.\n\nCzy
+ taj i módl się: https://dailywordreflections.org/?d=2027-03-25&r=lat&l
+ =pl
 URL:https://dailywordreflections.org/?d=2027-03-25&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1952,15 +1925,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-26-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Wielki Tydzień
-DESCRIPTION:Friday of the Passion of the Lord (Good Friday)\nIsaiah 52:13
- –53:12 · Psalm 31:1\, 5\, 11–12\, 14–15\, 16\, 24 · Hebrews 4:14
- –16\; 5:7–9 · John 18:1–19:42\nThe Suffering Servant was wounded 
- for our sins\; by his bruises we are healed.\n\nCzytaj i módl się: htt
- ps://dailywordreflections.org/?d=2027-03-26&r=lat&l=pl
+DESCRIPTION:Wielki Piątek Męki Pańskiej\nIz 52\,13-53\,12 · Ps 31\,2.
+ 6.12-13.15-16.17.25 · Hbr 4\,14-16\; 5\,7-9 · J 18\,1-19\,42\nCierpią
+ cy Sługa został przebity za nasze grzechy\; w Jego ranach jest nasze z
+ drowie.\n\nCzytaj i módl się: https://dailywordreflections.org/?d=2027
+ -03-26&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-03-26&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1971,61 +1944,56 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-27-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
-SUMMARY:The Easter Vigil in the Holy Night
-DESCRIPTION:Holy Saturday · The Easter Vigil in the Holy Night\nGenesis 
- 1:1–2:2 (or 1:1\, 26–31a)\; Psalm 104 (or Psalm 33) · Genesis 22:1
- –18 (or 22:1–2\, 9a\, 10–13\, 15–18)\; Psalm 16 · Exodus 14:15
- –15:1\; Canticle Exodus 15:1–6\, 17–18 · Isaiah 54:5–14\; Psalm
-  30 · Isaiah 55:1–11\; Canticle Isaiah 12:2–6 · Baruch 3:9–15\, 
- 32–4:4\; Psalm 19:7–10 · Ezekiel 36:16–17a\, 18–28\; Psalms 42:
- 2\, 4 and 43:3–4 (or Isaiah 12\, or Psalm 51) · Romans 6:3–11 · Ps
- alm 118:1–2\, 16–17\, 22–23 · Mark 16:1–7\nHoly Saturday: Chris
- t lies in the tomb and descends among the dead\; the Church waits in sil
- ence.\n\nCzytaj i módl się: https://dailywordreflections.org/?d=2027-0
- 3-27&r=lat&l=pl
+SUMMARY:Wigilia Paschalna w Świętą Noc
+DESCRIPTION:Wielka Sobota · Wigilia Paschalna w Świętą Noc\nRdz 1\,1-
+ 2\,2 (lub 1\,1.26-31a)\; Ps 104 (lub Ps 33) · Rdz 22\,1-18 (lub 22\,1-2
+ .9a.10-13.15-18)\; Ps 16 · Wj 14\,15-15\,1\; Kantyk Wj 15\,1-6.17-18 ·
+  Iz 54\,5-14\; Ps 30 · Iz 55\,1-11\; Kantyk Iz 12\,2-6 · Ba 3\,9-15.32
+ -4\,4\; Ps 19\,8-11 · Ez 36\,16-17a.18-28\; Ps 42\,3.5\; 43\,3-4 (lub I
+ z 12\, lub Ps 51) · Rz 6\,3-11 · Ps 118\,1-2.16-17.22-23 · Mk 16\,1-7
+ \nWielka Sobota: Chrystus spoczywa w grobie i zstępuje do umarłych\; K
+ ościół czeka w ciszy.\n\nCzytaj i módl się: https://dailywordreflec
+ tions.org/?d=2027-03-27&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-03-27&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Słowo na jutro: The Easter Vigil in the Holy Night
+DESCRIPTION:Słowo na jutro: Wigilia Paschalna w Świętą Noc
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-28-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
-SUMMARY:Easter Sunday of the Resurrection of the Lord
-DESCRIPTION:Easter Sunday of the Resurrection of the Lord\nActs 10:34a\, 
- 37–43 · Psalm 118:1–2\, 16–17\, 22–23 · Colossians 3:1–4 (or
-  1 Corinthians 5:6b–8) · Victimae paschali laudes · John 20:1–9\nP
- eter: God raised Jesus on the third day\, and we ate and drank with him.
- \n\nCzytaj i módl się: https://dailywordreflections.org/?d=2027-03-28&
- r=lat&l=pl
+SUMMARY:Niedziela Zmartwychwstania Pańskiego
+DESCRIPTION:Niedziela Zmartwychwstania Pańskiego\nDz 10\,34a.37-43 · Ps
+  118\,1-2.16-17.22-23 · Kol 3\,1-4 (lub 1 Kor 5\,6b-8) · Victimae pasc
+ hali laudes · J 20\,1-9\nPiotr: Bóg wskrzesił Jezusa trzeciego dnia\,
+  a my jedliśmy i piliśmy z Nim.\n\nCzytaj i módl się: https://dailyw
+ ordreflections.org/?d=2027-03-28&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-03-28&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Słowo na jutro: Easter Sunday of the Resurrection of the Lor
- d
+DESCRIPTION:Słowo na jutro: Niedziela Zmartwychwstania Pańskiego
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-29-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270329
 DTEND;VALUE=DATE:20270330
 SUMMARY:Okres wielkanocny
-DESCRIPTION:Monday within the Octave of Easter\nActs 2:14\, 22–33 · Ps
- alm 16:1–2a\, 5\, 7–8\, 9–10\, 11 · Matthew 28:8–15\nPeter: God
-  raised Jesus up\; death could not hold him\; we are all witnesses.\n\nC
- zytaj i módl się: https://dailywordreflections.org/?d=2027-03-29&r=lat
- &l=pl
+DESCRIPTION:Poniedziałek w oktawie Wielkanocy\nDz 2\,14.22-33 · Ps 16\,
+ 1-2a.5.7-8.9-10.11 · Mt 28\,8-15\nPiotr: Bóg wskrzesił Jezusa\; śmie
+ rć nie mogła Go zatrzymać\; wszyscy jesteśmy świadkami.\n\nCzytaj i
+  módl się: https://dailywordreflections.org/?d=2027-03-29&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-03-29&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2036,15 +2004,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-30-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270330
 DTEND;VALUE=DATE:20270331
 SUMMARY:Okres wielkanocny
-DESCRIPTION:Tuesday within the Octave of Easter\nActs 2:36–41 · Psalm 
- 33:4–5\, 18–19\, 20 and 22 · John 20:11–18\nCut to the heart\, th
- e crowd asked: What should we do? Peter: repent and be baptized.\n\nCzyt
- aj i módl się: https://dailywordreflections.org/?d=2027-03-30&r=lat&l=
- pl
+DESCRIPTION:Wtorek w oktawie Wielkanocy\nDz 2\,36-41 · Ps 33\,4-5.18-19.
+ 20 i 22 · J 20\,11-18\nPoruszony do głębi serca tłum pytał: cóż m
+ amy czynić? Piotr: nawróćcie się i przyjmijcie chrzest.\n\nCzytaj i 
+ módl się: https://dailywordreflections.org/?d=2027-03-30&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-03-30&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2055,15 +2022,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-31-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Okres wielkanocny
-DESCRIPTION:Wednesday within the Octave of Easter\nActs 3:1–10 · Psalm
-  105:1–2\, 3–4\, 6–7\, 8–9 · Luke 24:13–35\nPeter healed the 
- lame man: what I have I give you\; in the name of Jesus\, walk.\n\nCzyta
- j i módl się: https://dailywordreflections.org/?d=2027-03-31&r=lat&l=p
- l
+DESCRIPTION:Środa w oktawie Wielkanocy\nDz 3\,1-10 · Ps 105\,1-2.3-4.6-
+ 7.8-9 · Łk 24\,13-35\nPiotr uzdrowił chromego: co mam\, to ci daję\;
+  w imię Jezusa\, chodź.\n\nCzytaj i módl się: https://dailywordrefle
+ ctions.org/?d=2027-03-31&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-03-31&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2074,15 +2040,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-01-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Okres wielkanocny
-DESCRIPTION:Thursday within the Octave of Easter\nActs 3:11–26 · Psalm
-  8:1ab\, 4\, 5–6\, 7–8 · Luke 24:35–48\nPeter: not by our power\,
-  but the God of our ancestors has glorified his servant Jesus\, the Auth
- or of life.\n\nCzytaj i módl się: https://dailywordreflections.org/?d=
- 2027-04-01&r=lat&l=pl
+DESCRIPTION:Czwartek w oktawie Wielkanocy\nDz 3\,11-26 · Ps 8\,2ab.5.6-7
+ .8-9 · Łk 24\,35-48\nPiotr: nie naszą mocą\, to Bóg naszych ojców 
+ otoczył chwałą swego Sługę Jezusa\, Dawcę życia.\n\nCzytaj i mód
+ l się: https://dailywordreflections.org/?d=2027-04-01&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-04-01&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2093,15 +2058,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-02-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:Okres wielkanocny
-DESCRIPTION:Friday within the Octave of Easter\nActs 4:1–12 · Psalm 11
- 8:1–2\, 4\, 22–24\, 25–27a · John 21:1–14\nPeter before the cou
- ncil: the healed man stands here by the name of Jesus\, the rejected sto
- ne made cornerstone.\n\nCzytaj i módl się: https://dailywordreflection
- s.org/?d=2027-04-02&r=lat&l=pl
+DESCRIPTION:Piątek w oktawie Wielkanocy\nDz 4\,1-12 · Ps 118\,1-2.4.22-
+ 24.25-27a · J 21\,1-14\nPiotr przed Sanhedrynem: uzdrowiony stoi tu w i
+ mię Jezusa\, kamienia odrzuconego\, który stał się węgielnym.\n\nCz
+ ytaj i módl się: https://dailywordreflections.org/?d=2027-04-02&r=lat&
+ l=pl
 URL:https://dailywordreflections.org/?d=2027-04-02&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2112,15 +2077,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-03-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Okres wielkanocny
-DESCRIPTION:Saturday within the Octave of Easter\nActs 4:13–21 · Psalm
-  118:1\, 14–15ab\, 16–18\, 19–21 · Mark 16:9–15\nThe council sa
- w the boldness of Peter and John and knew they had been with Jesus.\n\nC
- zytaj i módl się: https://dailywordreflections.org/?d=2027-04-03&r=lat
- &l=pl
+DESCRIPTION:Sobota w oktawie Wielkanocy\nDz 4\,13-21 · Ps 118\,1.14-15ab
+ .16-18.19-21 · Mk 16\,9-15\nSanhedryn zobaczył odwagę Piotra i Jana i
+  poznał\, że byli z Jezusem.\n\nCzytaj i módl się: https://dailyword
+ reflections.org/?d=2027-04-03&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-04-03&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2131,55 +2095,55 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-04-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
-SUMMARY:Second Sunday of Easter (Sunday of Divine Mercy)
-DESCRIPTION:Second Sunday of Easter (Sunday of Divine Mercy)\nActs 4:32
- –35 · Psalm 118:2–4\, 13–15\, 22–24 · 1 John 5:1–6 · Victim
- ae paschali laudes · John 20:19–31\nThe first Christians were of one 
- heart and soul\, and there was no needy person among them.\n\nCzytaj i m
- ódl się: https://dailywordreflections.org/?d=2027-04-04&r=lat&l=pl
+SUMMARY:II Niedziela Wielkanocna (Niedziela Miłosierdzia Bożego)
+DESCRIPTION:II Niedziela Wielkanocna (Niedziela Miłosierdzia Bożego)\nD
+ z 4\,32-35 · Ps 118\,2-4.13-15.22-24 · 1 J 5\,1-6 · Victimae paschali
+  laudes · J 20\,19-31\nPierwszych chrześcijan ożywiał jeden duch i j
+ edno serce\, i nikt z nich nie cierpiał niedostatku.\n\nCzytaj i módl 
+ się: https://dailywordreflections.org/?d=2027-04-04&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-04-04&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Słowo na jutro: Second Sunday of Easter (Sunday of Divine Me
- rcy)
+DESCRIPTION:Słowo na jutro: II Niedziela Wielkanocna (Niedziela Miłosie
+ rdzia Bożego)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-05-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270406
-SUMMARY:The Annunciation of the Lord (transferred from 25 March)
-DESCRIPTION:The Annunciation of the Lord (transferred from 25 March)\nIsa
- iah 7:10–14\; 8:10 · Psalm 40:7–8a\, 8b–9\, 10\, 11 (NRSV 40:6–
- 10) · Hebrews 10:4–10 · Luke 1:26–38\nThe Annunciation is moved to
-  today because 25 March was Holy Thursday.\n\nCzytaj i módl się: https
- ://dailywordreflections.org/?d=2027-04-05&r=lat&l=pl
+SUMMARY:Zwiastowanie Pańskie (przeniesione z 25 marca)
+DESCRIPTION:Zwiastowanie Pańskie (przeniesione z 25 marca)\nIz 7\,10-14\
+ ; 8\,10 · Ps 40\,7-8a.8b-9.10.11 · Hbr 10\,4-10 · Łk 1\,26-38\nZwias
+ towanie zostało przeniesione na dziś\, ponieważ 25 marca był Wielki 
+ Czwartek.\n\nCzytaj i módl się: https://dailywordreflections.org/?d=20
+ 27-04-05&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-04-05&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Słowo na jutro: The Annunciation of the Lord (transferred fr
- om 25 March)
+DESCRIPTION:Słowo na jutro: Zwiastowanie Pańskie (przeniesione z 25 mar
+ ca)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-06-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:Okres wielkanocny
-DESCRIPTION:Tuesday of the Second Week of Easter\nActs 4:32–37 · Psalm
-  93:1ab\, 1cd–2\, 5 · John 3:7b–15\nThe first Christians were of on
- e heart and soul and shared what they had\, so that no one was in need.\
- n\nCzytaj i módl się: https://dailywordreflections.org/?d=2027-04-06&r
- =lat&l=pl
+DESCRIPTION:Wtorek II tygodnia wielkanocnego\nDz 4\,32-37 · Ps 93\,1ab.1
+ cd-2.5 · J 3\,7b-15\nPierwszych chrześcijan ożywiało jedno serce i j
+ eden duch\; dzielili się tym\, co mieli\, tak że nikt nie cierpiał ni
+ edostatku.\n\nCzytaj i módl się: https://dailywordreflections.org/?d=2
+ 027-04-06&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-04-06&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2190,35 +2154,35 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-07-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
-SUMMARY:St John Baptist de la Salle\, priest (memorial)
-DESCRIPTION:St John Baptist de la Salle\, priest (memorial)\nActs 5:17–
- 26 · Psalm 34:2–3\, 4–5\, 6–7\, 8–9 (NRSV 34:1–8) · John 3:1
- 6–21\nAn angel opened the prison doors at night and sent the apostles 
- back to preach in the Temple.\n\nCzytaj i módl się: https://dailywordr
- eflections.org/?d=2027-04-07&r=lat&l=pl
+SUMMARY:Św. Jana Chrzciciela de la Salle\, prezbitera (wspomnienie obowi
+ ązkowe)
+DESCRIPTION:Św. Jana Chrzciciela de la Salle\, prezbitera (wspomnienie o
+ bowiązkowe)\nDz 5\,17-26 · Ps 34\,2-3.4-5.6-7.8-9 · J 3\,16-21\nAnio
+ ł otworzył nocą bramy więzienia i posłał Apostołów z powrotem\, 
+ by nauczali w świątyni.\n\nCzytaj i módl się: https://dailywordrefle
+ ctions.org/?d=2027-04-07&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-04-07&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Słowo na jutro: St John Baptist de la Salle\, priest (memori
- al)
+DESCRIPTION:Słowo na jutro: Św. Jana Chrzciciela de la Salle\, prezbite
+ ra (wspomnienie obowiązkowe)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-08-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:Okres wielkanocny
-DESCRIPTION:Thursday of the Second Week of Easter\nActs 5:27–33 · Psal
- m 34:2 and 9\, 17–18\, 19–20 (NRSV 34:1\, 8\, 16–19) · John 3:31
- –36\nBefore the council the apostles said: we must obey God rather tha
- n any human authority.\n\nCzytaj i módl się: https://dailywordreflecti
- ons.org/?d=2027-04-08&r=lat&l=pl
+DESCRIPTION:Czwartek II tygodnia wielkanocnego\nDz 5\,27-33 · Ps 34\,2.9
+ .17-18.19-20 · J 3\,31-36\nPrzed Sanhedrynem Apostołowie powiedzieli: 
+ trzeba bardziej słuchać Boga niż ludzi.\n\nCzytaj i módl się: https
+ ://dailywordreflections.org/?d=2027-04-08&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-04-08&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2229,14 +2193,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-09-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
 SUMMARY:Okres wielkanocny
-DESCRIPTION:Friday of the Second Week of Easter\nActs 5:34–42 · Psalm 
- 27:1\, 4\, 13–14 · John 6:1–15\nGamaliel told the council: if this 
- work is of God\, you cannot overthrow it.\n\nCzytaj i módl się: https:
- //dailywordreflections.org/?d=2027-04-09&r=lat&l=pl
+DESCRIPTION:Piątek II tygodnia wielkanocnego\nDz 5\,34-42 · Ps 27\,1.4.
+ 13-14 · J 6\,1-15\nGamaliel powiedział Sanhedrynowi: jeżeli to dzieł
+ o pochodzi od Boga\, nie zdołacie go zniszczyć.\n\nCzytaj i módl się
+ : https://dailywordreflections.org/?d=2027-04-09&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-04-09&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2247,15 +2211,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-10-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Okres wielkanocny
-DESCRIPTION:Saturday of the Second Week of Easter\nActs 6:1–7 · Psalm 
- 33:1–2\, 4–5\, 18–19 · John 6:16–21\nThe Greek-speaking widows 
- were being neglected\, and the apostles listened to the complaint.\n\nCz
- ytaj i módl się: https://dailywordreflections.org/?d=2027-04-10&r=lat&
- l=pl
+DESCRIPTION:Sobota II tygodnia wielkanocnego\nDz 6\,1-7 · Ps 33\,1-2.4-5
+ .18-19 · J 6\,16-21\nGreckojęzyczne wdowy były zaniedbywane\, a Apost
+ ołowie wysłuchali skargi.\n\nCzytaj i módl się: https://dailywordref
+ lections.org/?d=2027-04-10&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-04-10&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2266,35 +2229,34 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-11-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
-SUMMARY:Third Sunday of Easter
-DESCRIPTION:Third Sunday of Easter\nActs 3:13–15\, 17–19 · Psalm 4:2
- \, 4\, 7–8\, 9 (NRSV 4:1\, 3\, 6–7\, 8) · 1 John 2:1–5a · Luke 2
- 4:35–48\nPeter told the crowd that God raised Jesus\, the Author of li
- fe\, and called them to repent so that their sins might be wiped out.\n\
- nCzytaj i módl się: https://dailywordreflections.org/?d=2027-04-11&r=l
- at&l=pl
+SUMMARY:III Niedziela Wielkanocna
+DESCRIPTION:III Niedziela Wielkanocna\nDz 3\,13-15.17-19 · Ps 4\,2.4.7-8
+ .9 · 1 J 2\,1-5a · Łk 24\,35-48\nPiotr powiedział tłumowi\, że Bó
+ g wskrzesił Jezusa\, Dawcę życia\, i wezwał ich do nawrócenia\, aby
+  ich grzechy zostały zgładzone.\n\nCzytaj i módl się: https://dailyw
+ ordreflections.org/?d=2027-04-11&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-04-11&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Słowo na jutro: Third Sunday of Easter
+DESCRIPTION:Słowo na jutro: III Niedziela Wielkanocna
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-12-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270412
 DTEND;VALUE=DATE:20270413
 SUMMARY:Okres wielkanocny
-DESCRIPTION:Monday of the Third Week of Easter\nActs 6:8–15 · Psalm 11
- 9:23–24\, 26–27\, 29–30 · John 6:22–29\nStephen\, full of grace
-  and the Spirit\, was falsely accused\, and his face shone like an angel
- 's.\n\nCzytaj i módl się: https://dailywordreflections.org/?d=2027-04-
- 12&r=lat&l=pl
+DESCRIPTION:Poniedziałek III tygodnia wielkanocnego\nDz 6\,8-15 · Ps 11
+ 9\,23-24.26-27.29-30 · J 6\,22-29\nSzczepan\, pełen łaski i Ducha\, z
+ ostał fałszywie oskarżony\, a jego twarz jaśniała jak oblicze anio
+ ła.\n\nCzytaj i módl się: https://dailywordreflections.org/?d=2027-04
+ -12&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-04-12&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2305,15 +2267,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-13-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270414
 SUMMARY:Okres wielkanocny
-DESCRIPTION:Tuesday of the Third Week of Easter\nActs 7:51–8:1a · Psal
- m 31:3cd–4\, 6 + 7b + 8a\, 17 + 21ab · John 6:30–35\nStephen saw he
- aven opened and Jesus standing at God's right hand\; he died praying for
-  his killers.\n\nCzytaj i módl się: https://dailywordreflections.org/?
- d=2027-04-13&r=lat&l=pl
+DESCRIPTION:Wtorek III tygodnia wielkanocnego\nDz 7\,51-8\,1a · Ps 31\,3
+ cd-4.6.7b.8a.17.21ab · J 6\,30-35\nSzczepan ujrzał otwarte niebo i Jez
+ usa stojącego po prawicy Boga\; umarł\, modląc się za swoich zabójc
+ ów.\n\nCzytaj i módl się: https://dailywordreflections.org/?d=2027-04
+ -13&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-04-13&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2324,15 +2286,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-14-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
 SUMMARY:Okres wielkanocny
-DESCRIPTION:Wednesday of the Third Week of Easter\nActs 8:1b–8 · Psalm
-  66:1–3a\, 4–5\, 6–7a · John 6:35–40\nAfter Stephen's death the
-  believers were scattered\, and wherever they went they proclaimed the w
- ord.\n\nCzytaj i módl się: https://dailywordreflections.org/?d=2027-04
- -14&r=lat&l=pl
+DESCRIPTION:Środa III tygodnia wielkanocnego\nDz 8\,1b-8 · Ps 66\,1-3a.
+ 4-5.6-7a · J 6\,35-40\nPo śmierci Szczepana wierzący zostali rozprosz
+ eni\, a dokądkolwiek szli\, głosili słowo.\n\nCzytaj i módl się: ht
+ tps://dailywordreflections.org/?d=2027-04-14&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-04-14&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2343,14 +2304,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-15-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:Okres wielkanocny
-DESCRIPTION:Thursday of the Third Week of Easter\nActs 8:26–40 · Psalm
-  66:8–9\, 16–17\, 20 · John 6:44–51\nAn angel sent Philip to a de
- sert road\, where an Ethiopian official was reading Isaiah.\n\nCzytaj i 
- módl się: https://dailywordreflections.org/?d=2027-04-15&r=lat&l=pl
+DESCRIPTION:Czwartek III tygodnia wielkanocnego\nDz 8\,26-40 · Ps 66\,8-
+ 9.16-17.20 · J 6\,44-51\nAnioł posłał Filipa na pustynną drogę\, g
+ dzie etiopski dworzanin czytał Izajasza.\n\nCzytaj i módl się: https:
+ //dailywordreflections.org/?d=2027-04-15&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-04-15&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2361,14 +2322,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-16-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:Okres wielkanocny
-DESCRIPTION:Friday of the Third Week of Easter\nActs 9:1–20 · Psalm 11
- 7:1\, 2 · John 6:52–59\nOn the road to Damascus the risen Jesus stopp
- ed Saul: I am Jesus\, whom you are persecuting.\n\nCzytaj i módl się: 
- https://dailywordreflections.org/?d=2027-04-16&r=lat&l=pl
+DESCRIPTION:Piątek III tygodnia wielkanocnego\nDz 9\,1-20 · Ps 117\,1.2
+  · J 6\,52-59\nW drodze do Damaszku zmartwychwstały Jezus zatrzymał S
+ zawła: Ja jestem Jezus\, którego ty prześladujesz.\n\nCzytaj i módl 
+ się: https://dailywordreflections.org/?d=2027-04-16&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-04-16&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2379,15 +2340,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-17-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Okres wielkanocny
-DESCRIPTION:Saturday of the Third Week of Easter\nActs 9:31–42 · Psalm
-  116:12–13\, 14–15\, 16–17 · John 6:60–69\nThe Church had peace
-  and grew\; Peter healed the paralyzed Aeneas in the name of Jesus Chris
- t.\n\nCzytaj i módl się: https://dailywordreflections.org/?d=2027-04-1
- 7&r=lat&l=pl
+DESCRIPTION:Sobota III tygodnia wielkanocnego\nDz 9\,31-42 · Ps 116\,12-
+ 13.14-15.16-17 · J 6\,60-69\nKościół cieszył się pokojem i wzrasta
+ ł\; Piotr uzdrowił sparaliżowanego Eneasza w imię Jezusa Chrystusa.\
+ n\nCzytaj i módl się: https://dailywordreflections.org/?d=2027-04-17&r
+ =lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-04-17&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2398,34 +2359,34 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-18-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
-SUMMARY:Fourth Sunday of Easter (Good Shepherd Sunday)
-DESCRIPTION:Fourth Sunday of Easter (Good Shepherd Sunday)\nActs 4:8–12
-  · Psalm 118:1 + 8–9\, 21–23\, 26 + 28 + 29 · 1 John 3:1–2 · Jo
- hn 10:11–18\nPeter\, filled with the Holy Spirit\, told the council: t
- here is salvation in no other name than Jesus.\n\nCzytaj i módl się: h
- ttps://dailywordreflections.org/?d=2027-04-18&r=lat&l=pl
+SUMMARY:IV Niedziela Wielkanocna (Niedziela Dobrego Pasterza)
+DESCRIPTION:IV Niedziela Wielkanocna (Niedziela Dobrego Pasterza)\nDz 4\,
+ 8-12 · Ps 118\,1.8-9.21-23.26.28.29 · 1 J 3\,1-2 · J 10\,11-18\nPiotr
+ \, napełniony Duchem Świętym\, powiedział Sanhedrynowi: nie ma zbawi
+ enia w żadnym innym imieniu niż Jezus.\n\nCzytaj i módl się: https:/
+ /dailywordreflections.org/?d=2027-04-18&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-04-18&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Słowo na jutro: Fourth Sunday of Easter (Good Shepherd Sunda
- y)
+DESCRIPTION:Słowo na jutro: IV Niedziela Wielkanocna (Niedziela Dobrego 
+ Pasterza)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-19-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270419
 DTEND;VALUE=DATE:20270420
 SUMMARY:Okres wielkanocny
-DESCRIPTION:Monday of the Fourth Week of Easter\nActs 11:1–18 · Psalm 
- 42:1–2\; 43:3\, 4 · John 10:1–10\nPeter explained step by step how 
- God gave the Holy Spirit to the Gentiles.\n\nCzytaj i módl się: https:
- //dailywordreflections.org/?d=2027-04-19&r=lat&l=pl
+DESCRIPTION:Poniedziałek IV tygodnia wielkanocnego\nDz 11\,1-18 · Ps 42
+ \,2-3\; 43\,3.4 · J 10\,1-10\nPiotr wyjaśnił po kolei\, jak Bóg dał
+  Ducha Świętego poganom.\n\nCzytaj i módl się: https://dailywordrefl
+ ections.org/?d=2027-04-19&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-04-19&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2436,14 +2397,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-20-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270421
 SUMMARY:Okres wielkanocny
-DESCRIPTION:Tuesday of the Fourth Week of Easter\nActs 11:19–26 · Psal
- m 87:1–3\, 4–5\, 6–7 · John 10:22–30\nThe scattered believers p
- roclaimed Jesus to the Gentiles of Antioch.\n\nCzytaj i módl się: http
- s://dailywordreflections.org/?d=2027-04-20&r=lat&l=pl
+DESCRIPTION:Wtorek IV tygodnia wielkanocnego\nDz 11\,19-26 · Ps 87\,1-3.
+ 4-5.6-7 · J 10\,22-30\nRozproszeni wierzący głosili Jezusa poganom w 
+ Antiochii.\n\nCzytaj i módl się: https://dailywordreflections.org/?d=2
+ 027-04-20&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-04-20&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2454,34 +2415,33 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-21-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
-SUMMARY:St Anselm
-DESCRIPTION:Wednesday of the Fourth Week of Easter · St Anselm\nActs 12:
- 24–13:5a · Psalm 67:1–2\, 4\, 5\, 7 · John 12:44–50\nAt Antioch\
- , during worship and fasting\, the Holy Spirit set apart Barnabas and Sa
- ul for mission.\n\nCzytaj i módl się: https://dailywordreflections.org
- /?d=2027-04-21&r=lat&l=pl
+SUMMARY:św. Anzelm
+DESCRIPTION:Środa IV tygodnia wielkanocnego · św. Anzelm\nDz 12\,24-13
+ \,5a · Ps 67\,2-3.5.6.8 · J 12\,44-50\nW Antiochii\, podczas nabożeń
+ stwa i postu\, Duch Święty wyznaczył Barnabę i Szawła do misji.\n\n
+ Czytaj i módl się: https://dailywordreflections.org/?d=2027-04-21&r=la
+ t&l=pl
 URL:https://dailywordreflections.org/?d=2027-04-21&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Słowo na jutro: St Anselm
+DESCRIPTION:Słowo na jutro: św. Anzelm
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-22-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
 SUMMARY:Okres wielkanocny
-DESCRIPTION:Thursday of the Fourth Week of Easter\nActs 13:13–25 · Psa
- lm 89:1–2\, 20–21\, 24\, 26 · John 13:16–20\nJohn Mark turned bac
- k\, but later Paul called him useful: God gives second chances.\n\nCzyta
- j i módl się: https://dailywordreflections.org/?d=2027-04-22&r=lat&l=p
- l
+DESCRIPTION:Czwartek IV tygodnia wielkanocnego\nDz 13\,13-25 · Ps 89\,2-
+ 3.21-22.25.27 · J 13\,16-20\nJan Marek zawrócił\, ale później Pawe
+ ł nazwał go przydatnym: Bóg daje drugą szansę.\n\nCzytaj i módl si
+ ę: https://dailywordreflections.org/?d=2027-04-22&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-04-22&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2492,72 +2452,72 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-23-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
-SUMMARY:St George\; St Adalbert
-DESCRIPTION:Friday of the Fourth Week of Easter · St George\; St Adalber
- t\nActs 13:26–33 · Psalm 2:6–7\, 8–9\, 10–11 · John 14:1–6\n
- Paul preached: God raised Jesus from the dead and fulfilled his promise\
- ; you are my Son.\n\nCzytaj i módl się: https://dailywordreflections.o
- rg/?d=2027-04-23&r=lat&l=pl
+SUMMARY:Uroczystość
+DESCRIPTION:Św. Wojciecha\, biskupa i męczennika\, głównego patrona P
+ olski · Uroczystość\nDz 1\,3-8 · Ps 126\,1b-2b.2c-3.4-5.6 · J 12\,2
+ 4-26\nZmartwychwstały obiecuje Apostołom moc Ducha Świętego i posył
+ a ich jako świadków aż po krańce ziemi.\n\nCzytaj i módl się: http
+ s://dailywordreflections.org/?d=2027-04-23&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-04-23&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Słowo na jutro: St George\; St Adalbert
+DESCRIPTION:Słowo na jutro: Uroczystość
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-24-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
-SUMMARY:St Fidelis of Sigmaringen
-DESCRIPTION:Saturday of the Fourth Week of Easter · St Fidelis of Sigmar
- ingen\nActs 13:44–52 · Psalm 98:1\, 2–3\, 3–4 · John 14:7–14\n
- Paul and Barnabas\, rejected by some\, turned to the Gentiles: a light f
- or the nations.\n\nCzytaj i módl się: https://dailywordreflections.org
- /?d=2027-04-24&r=lat&l=pl
+SUMMARY:św. Fidelis z Sigmaringen\; św. Jerzy
+DESCRIPTION:Sobota IV tygodnia wielkanocnego · św. Fidelis z Sigmaringe
+ n\; św. Jerzy\nDz 13\,44-52 · Ps 98\,1.2-3.3-4 · J 14\,7-14\nPaweł i
+  Barnaba\, odrzuceni przez niektórych\, zwrócili się do pogan: świat
+ łość dla narodów.\n\nCzytaj i módl się: https://dailywordreflectio
+ ns.org/?d=2027-04-24&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-04-24&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Słowo na jutro: St Fidelis of Sigmaringen
+DESCRIPTION:Słowo na jutro: św. Fidelis z Sigmaringen\; św. Jerzy
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-25-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
-SUMMARY:Fifth Sunday of Easter
-DESCRIPTION:Fifth Sunday of Easter\nActs 9:26–31 · Psalm 22:25–26\, 
- 27 and 29\, 30–31 · 1 John 3:18–24 · John 15:1–8\nBarnabas broug
- ht Saul\, whom all feared\, to the apostles\; the Church grew in peace a
- nd in the comfort of the Holy Spirit.\n\nCzytaj i módl się: https://da
- ilywordreflections.org/?d=2027-04-25&r=lat&l=pl
+SUMMARY:V Niedziela Wielkanocna
+DESCRIPTION:V Niedziela Wielkanocna\nDz 9\,26-31 · Ps 22\,26-27.28.30.31
+ -32 · 1 J 3\,18-24 · J 15\,1-8\nBarnaba przyprowadził do Apostołów 
+ Szawła\, którego wszyscy się bali\; Kościół wzrastał w pokoju i w
+  pociesze Ducha Świętego.\n\nCzytaj i módl się: https://dailywordref
+ lections.org/?d=2027-04-25&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-04-25&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Słowo na jutro: Fifth Sunday of Easter
+DESCRIPTION:Słowo na jutro: V Niedziela Wielkanocna
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-26-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270427
 SUMMARY:Okres wielkanocny
-DESCRIPTION:Monday of the Fifth Week of Easter\nActs 14:5–18 · Psalm 1
- 15:1–2\, 3–4\, 15–16 · John 14:21–26\nAt Lystra Paul healed a m
- an crippled from birth\, and the crowd tried to worship Paul and Barnaba
- s as gods.\n\nCzytaj i módl się: https://dailywordreflections.org/?d=2
- 027-04-26&r=lat&l=pl
+DESCRIPTION:Poniedziałek V tygodnia wielkanocnego\nDz 14\,5-18 · Ps 115
+ \,1-2.3-4.15-16 · J 14\,21-26\nW Listrze Paweł uzdrowił człowieka ch
+ romego od urodzenia\, a tłum chciał czcić Pawła i Barnabę jako bog
+ ów.\n\nCzytaj i módl się: https://dailywordreflections.org/?d=2027-04
+ -26&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-04-26&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2568,15 +2528,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-27-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270428
 SUMMARY:Okres wielkanocny
-DESCRIPTION:Tuesday of the Fifth Week of Easter\nActs 14:19–28 · Psalm
-  145:10–11\, 12–13ab\, 21 · John 14:27–31a\nAt Lystra Paul was st
- oned and left for dead\, but he got up and went back into the city.\n\nC
- zytaj i módl się: https://dailywordreflections.org/?d=2027-04-27&r=lat
- &l=pl
+DESCRIPTION:Wtorek V tygodnia wielkanocnego\nDz 14\,19-28 · Ps 145\,10-1
+ 1.12-13ab.21 · J 14\,27-31a\nW Listrze Paweł został ukamienowany i po
+ zostawiony jako martwy\, ale podniósł się i wrócił do miasta.\n\nCz
+ ytaj i módl się: https://dailywordreflections.org/?d=2027-04-27&r=lat&
+ l=pl
 URL:https://dailywordreflections.org/?d=2027-04-27&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2587,67 +2547,68 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-28-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
-SUMMARY:St Peter Chanel\; St Louis Grignion de Montfort
-DESCRIPTION:Wednesday of the Fifth Week of Easter · St Peter Chanel\; St
-  Louis Grignion de Montfort\nActs 15:1–6 · Psalm 122:1–2\, 3–4ab\
- , 4cd–5 · John 15:1–8\nIn Antioch some believers taught that Gentil
- e converts must be circumcised to be saved\, and a sharp debate began.\n
- \nCzytaj i módl się: https://dailywordreflections.org/?d=2027-04-28&r=
- lat&l=pl
+SUMMARY:św. Piotr Chanel\; św. Ludwik Maria Grignion de Montfort
+DESCRIPTION:Środa V tygodnia wielkanocnego · św. Piotr Chanel\; św. L
+ udwik Maria Grignion de Montfort\nDz 15\,1-6 · Ps 122\,1-2.3-4ab.4cd-5 
+ · J 15\,1-8\nW Antiochii niektórzy wierzący nauczali\, że nawróceni
+  poganie muszą zostać obrzezani\, aby być zbawieni\, i wybuchł ostry
+  spór.\n\nCzytaj i módl się: https://dailywordreflections.org/?d=2027
+ -04-28&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-04-28&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Słowo na jutro: St Peter Chanel\; St Louis Grignion de Montf
- ort
+DESCRIPTION:Słowo na jutro: św. Piotr Chanel\; św. Ludwik Maria Grigni
+ on de Montfort
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-29-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
-SUMMARY:Saint Catherine of Siena\, Virgin and Doctor of the Church
-DESCRIPTION:Saint Catherine of Siena\, Virgin and Doctor of the Church\nA
- cts 15:7–21 · Psalm 96:1–2a\, 2b–3\, 10 · John 15:9–11\nAt the
-  council in Jerusalem Peter declared that Jews and Gentiles alike are sa
- ved through the grace of the Lord Jesus.\n\nCzytaj i módl się: https:/
- /dailywordreflections.org/?d=2027-04-29&r=lat&l=pl
+SUMMARY:Św. Katarzyny Sieneńskiej\, dziewicy i doktora Kościoła\, pat
+ ronki Europy · Święto
+DESCRIPTION:Św. Katarzyny Sieneńskiej\, dziewicy i doktora Kościoła\,
+  patronki Europy · Święto\n1 J 1\,5-2\,2 · Ps 103\,1b-2.3-4.8-9.13-1
+ 4.17-18 · Mt 11\,25-30\nŚw. Jan pisze\, że Bóg jest światłością\
+ , a krew Jezusa oczyszcza nas z wszelkiego grzechu.\n\nCzytaj i módl si
+ ę: https://dailywordreflections.org/?d=2027-04-29&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-04-29&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Słowo na jutro: Saint Catherine of Siena\, Virgin and Doctor
-  of the Church
+DESCRIPTION:Słowo na jutro: Św. Katarzyny Sieneńskiej\, dziewicy i dok
+ tora Kościoła\, patronki Europy · Święto
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-30-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
-SUMMARY:St Pius V
-DESCRIPTION:Friday of the Fifth Week of Easter · St Pius V\nActs 15:22
- –31 · Psalm 57:7–8\, 9\, 11 · John 15:12–17\nThe apostles and el
- ders sent a letter to Antioch: it has seemed good to the Holy Spirit and
-  to us to lay no further burden on you than the essentials.\n\nCzytaj i 
- módl się: https://dailywordreflections.org/?d=2027-04-30&r=lat&l=pl
+SUMMARY:św. Pius V
+DESCRIPTION:Piątek V tygodnia wielkanocnego · św. Pius V\nDz 15\,22-31
+  · Ps 57\,8-9.10.12 · J 15\,12-17\nApostołowie i starsi wysłali list
+  do Antiochii: postanowiliśmy\, Duch Święty i my\, nie nakładać na 
+ was żadnego ciężaru oprócz tego\, co konieczne.\n\nCzytaj i módl si
+ ę: https://dailywordreflections.org/?d=2027-04-30&r=lat&l=pl
 URL:https://dailywordreflections.org/?d=2027-04-30&r=lat&l=pl
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Słowo na jutro: St Pius V
+DESCRIPTION:Słowo na jutro: św. Pius V
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-01-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Okres wielkanocny
@@ -2666,7 +2627,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-02-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Sixth Sunday of Easter
@@ -2686,7 +2647,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-03-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270504
 SUMMARY:Saints Philip and James\, Apostles
@@ -2706,7 +2667,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-04-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
 SUMMARY:Okres wielkanocny
@@ -2725,7 +2686,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-05-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270506
 SUMMARY:Okres wielkanocny
@@ -2745,7 +2706,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-06-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:Okres wielkanocny
@@ -2764,7 +2725,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-07-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270507
 DTEND;VALUE=DATE:20270508
 SUMMARY:Okres wielkanocny
@@ -2783,7 +2744,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-08-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Okres wielkanocny
@@ -2801,7 +2762,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-09-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:The Ascension of the Lord
@@ -2821,7 +2782,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-10-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270510
 DTEND;VALUE=DATE:20270511
 SUMMARY:Okres wielkanocny
@@ -2841,7 +2802,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-11-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270512
 SUMMARY:Okres wielkanocny
@@ -2860,7 +2821,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-12-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270512
 DTEND;VALUE=DATE:20270513
 SUMMARY:Sts Nereus and Achilleus\; St Pancras
@@ -2879,7 +2840,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-13-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:Our Lady of Fatima
@@ -2899,7 +2860,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-14-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270515
 SUMMARY:Saint Matthias\, Apostle
@@ -2918,7 +2879,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-15-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Okres wielkanocny
@@ -2937,7 +2898,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-16-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:Pentecost Sunday
@@ -2957,7 +2918,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-17-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270517
 DTEND;VALUE=DATE:20270518
 SUMMARY:The Blessed Virgin Mary\, Mother of the Church
@@ -2977,7 +2938,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-18-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:St John I
@@ -2996,7 +2957,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-19-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270519
 DTEND;VALUE=DATE:20270520
 SUMMARY:Okres zwykły
@@ -3015,7 +2976,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-20-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270521
 SUMMARY:St Bernardine of Siena
@@ -3034,7 +2995,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-21-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270521
 DTEND;VALUE=DATE:20270522
 SUMMARY:St Christopher Magallanes and Companions
@@ -3054,7 +3015,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-22-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:St Rita of Cascia
@@ -3074,7 +3035,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-23-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:The Most Holy Trinity
@@ -3093,7 +3054,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-24-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270524
 DTEND;VALUE=DATE:20270525
 SUMMARY:Okres zwykły
@@ -3112,7 +3073,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-25-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270526
 SUMMARY:St Bede the Venerable\; St Gregory VII\; St Mary Magdalene de' Pa
@@ -3134,7 +3095,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-26-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270527
 SUMMARY:Saint Philip Neri\, Priest
@@ -3154,7 +3115,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-27-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270528
 SUMMARY:St Augustine of Canterbury
@@ -3174,7 +3135,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-28-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:Okres zwykły
@@ -3193,7 +3154,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-29-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 SUMMARY:St Paul VI\, Pope
@@ -3213,7 +3174,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-30-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 SUMMARY:The Most Holy Body and Blood of Christ (Corpus Christi)
@@ -3234,7 +3195,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-31-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:The Visitation of the Blessed Virgin Mary
@@ -3253,7 +3214,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-01-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 SUMMARY:Saint Justin\, Martyr
@@ -3272,7 +3233,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-02-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270602
 DTEND;VALUE=DATE:20270603
 SUMMARY:Sts Marcellinus and Peter
@@ -3292,7 +3253,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-03-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270603
 DTEND;VALUE=DATE:20270604
 SUMMARY:Saints Charles Lwanga and Companions\, Martyrs
@@ -3313,7 +3274,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-04-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:The Most Sacred Heart of Jesus
@@ -3333,7 +3294,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-05-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270605
 DTEND;VALUE=DATE:20270606
 SUMMARY:The Immaculate Heart of the Blessed Virgin Mary · St Boniface
@@ -3354,7 +3315,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-06-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270607
 SUMMARY:Tenth Sunday in Ordinary Time
@@ -3374,7 +3335,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-07-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270607
 DTEND;VALUE=DATE:20270608
 SUMMARY:Okres zwykły
@@ -3394,7 +3355,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-08-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270608
 DTEND;VALUE=DATE:20270609
 SUMMARY:Okres zwykły
@@ -3414,7 +3375,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-09-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270609
 DTEND;VALUE=DATE:20270610
 SUMMARY:St Ephrem\, Deacon and Doctor of the Church
@@ -3434,7 +3395,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-10-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270611
 SUMMARY:Okres zwykły
@@ -3454,7 +3415,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-11-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270611
 DTEND;VALUE=DATE:20270612
 SUMMARY:Saint Barnabas\, Apostle
@@ -3473,7 +3434,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-12-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270613
 SUMMARY:Okres zwykły
@@ -3492,7 +3453,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-13-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270613
 DTEND;VALUE=DATE:20270614
 SUMMARY:Eleventh Sunday in Ordinary Time
@@ -3513,7 +3474,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-14-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270615
 SUMMARY:Okres zwykły
@@ -3532,7 +3493,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-15-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:Okres zwykły
@@ -3552,7 +3513,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-16-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270617
 SUMMARY:Okres zwykły
@@ -3571,7 +3532,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-17-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270617
 DTEND;VALUE=DATE:20270618
 SUMMARY:Okres zwykły
@@ -3591,7 +3552,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-18-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270618
 DTEND;VALUE=DATE:20270619
 SUMMARY:Okres zwykły
@@ -3611,7 +3572,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-19-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270619
 DTEND;VALUE=DATE:20270620
 SUMMARY:St Romuald
@@ -3631,7 +3592,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-20-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270620
 DTEND;VALUE=DATE:20270621
 SUMMARY:Twelfth Sunday in Ordinary Time
@@ -3651,7 +3612,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-21-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270621
 DTEND;VALUE=DATE:20270622
 SUMMARY:Saint Aloysius Gonzaga\, Religious
@@ -3670,7 +3631,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-22-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270622
 DTEND;VALUE=DATE:20270623
 SUMMARY:St Paulinus of Nola\; Sts John Fisher and Thomas More
@@ -3691,7 +3652,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-23-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270623
 DTEND;VALUE=DATE:20270624
 SUMMARY:Okres zwykły
@@ -3711,7 +3672,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-24-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270624
 DTEND;VALUE=DATE:20270625
 SUMMARY:The Nativity of Saint John the Baptist
@@ -3731,7 +3692,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-25-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270625
 DTEND;VALUE=DATE:20270626
 SUMMARY:Okres zwykły
@@ -3750,7 +3711,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-26-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270626
 DTEND;VALUE=DATE:20270627
 SUMMARY:Okres zwykły
@@ -3769,7 +3730,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-27-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270627
 DTEND;VALUE=DATE:20270628
 SUMMARY:Thirteenth Sunday in Ordinary Time
@@ -3790,7 +3751,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-28-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270628
 DTEND;VALUE=DATE:20270629
 SUMMARY:Saint Irenaeus\, Bishop\, Martyr and Doctor of the Church
@@ -3810,7 +3771,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-29-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270629
 DTEND;VALUE=DATE:20270630
 SUMMARY:Saints Peter and Paul\, Apostles
@@ -3830,7 +3791,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-30-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:The First Martyrs of the Holy Roman Church
@@ -3851,7 +3812,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-01-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 SUMMARY:Okres zwykły
@@ -3870,7 +3831,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-02-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270702
 DTEND;VALUE=DATE:20270703
 SUMMARY:Okres zwykły
@@ -3889,7 +3850,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-03-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270703
 DTEND;VALUE=DATE:20270704
 SUMMARY:Saint Thomas\, Apostle
@@ -3908,7 +3869,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-04-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270704
 DTEND;VALUE=DATE:20270705
 SUMMARY:Fourteenth Sunday in Ordinary Time
@@ -3928,7 +3889,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-05-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270705
 DTEND;VALUE=DATE:20270706
 SUMMARY:Okres zwykły
@@ -3947,7 +3908,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-06-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270706
 DTEND;VALUE=DATE:20270707
 SUMMARY:Okres zwykły
@@ -3967,7 +3928,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-07-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270707
 DTEND;VALUE=DATE:20270708
 SUMMARY:Okres zwykły
@@ -3987,7 +3948,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-08-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270708
 DTEND;VALUE=DATE:20270709
 SUMMARY:Okres zwykły
@@ -4007,7 +3968,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-09-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270709
 DTEND;VALUE=DATE:20270710
 SUMMARY:St Augustine Zhao Rong and Companions\, Martyrs
@@ -4029,7 +3990,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-10-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270710
 DTEND;VALUE=DATE:20270711
 SUMMARY:Okres zwykły
@@ -4049,7 +4010,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-11-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270711
 DTEND;VALUE=DATE:20270712
 SUMMARY:Fifteenth Sunday in Ordinary Time
@@ -4070,7 +4031,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-12-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270712
 DTEND;VALUE=DATE:20270713
 SUMMARY:Okres zwykły
@@ -4091,7 +4052,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-13-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270713
 DTEND;VALUE=DATE:20270714
 SUMMARY:St Henry
@@ -4111,7 +4072,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-14-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270714
 DTEND;VALUE=DATE:20270715
 SUMMARY:St Camillus de Lellis
@@ -4131,7 +4092,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-15-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270715
 DTEND;VALUE=DATE:20270716
 SUMMARY:Saint Bonaventure\, Bishop and Doctor of the Church
@@ -4151,7 +4112,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-16-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270716
 DTEND;VALUE=DATE:20270717
 SUMMARY:Our Lady of Mount Carmel
@@ -4172,7 +4133,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-17-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270717
 DTEND;VALUE=DATE:20270718
 SUMMARY:Okres zwykły
@@ -4192,7 +4153,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-18-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270718
 DTEND;VALUE=DATE:20270719
 SUMMARY:Sixteenth Sunday in Ordinary Time
@@ -4212,7 +4173,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-19-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270719
 DTEND;VALUE=DATE:20270720
 SUMMARY:Okres zwykły
@@ -4232,7 +4193,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-20-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270720
 DTEND;VALUE=DATE:20270721
 SUMMARY:St Apollinaris
@@ -4252,7 +4213,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-21-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270721
 DTEND;VALUE=DATE:20270722
 SUMMARY:St Lawrence of Brindisi
@@ -4272,7 +4233,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-22-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270722
 DTEND;VALUE=DATE:20270723
 SUMMARY:Saint Mary Magdalene
@@ -4292,7 +4253,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-23-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270723
 DTEND;VALUE=DATE:20270724
 SUMMARY:St Bridget of Sweden
@@ -4312,7 +4273,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-24-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270724
 DTEND;VALUE=DATE:20270725
 SUMMARY:St Sharbel Makhluf
@@ -4333,7 +4294,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-25-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270725
 DTEND;VALUE=DATE:20270726
 SUMMARY:Seventeenth Sunday in Ordinary Time
@@ -4352,7 +4313,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-26-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270726
 DTEND;VALUE=DATE:20270727
 SUMMARY:Saints Joachim and Anne\, Parents of the Blessed Virgin Mary
@@ -4373,7 +4334,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-27-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270727
 DTEND;VALUE=DATE:20270728
 SUMMARY:Okres zwykły
@@ -4393,7 +4354,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-28-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270728
 DTEND;VALUE=DATE:20270729
 SUMMARY:Saint Alphonsa of the Immaculate Conception\, Virgin
@@ -4413,7 +4374,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-29-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270729
 DTEND;VALUE=DATE:20270730
 SUMMARY:Saints Martha\, Mary and Lazarus
@@ -4433,7 +4394,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-30-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270730
 DTEND;VALUE=DATE:20270731
 SUMMARY:St Peter Chrysologus
@@ -4454,7 +4415,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-31-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270731
 DTEND;VALUE=DATE:20270801
 SUMMARY:Saint Ignatius of Loyola\, Priest
@@ -4473,7 +4434,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-01-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270801
 DTEND;VALUE=DATE:20270802
 SUMMARY:Eighteenth Sunday in Ordinary Time
@@ -4493,7 +4454,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-02-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270802
 DTEND;VALUE=DATE:20270803
 SUMMARY:Okres zwykły
@@ -4513,7 +4474,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-03-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270803
 DTEND;VALUE=DATE:20270804
 SUMMARY:Okres zwykły
@@ -4533,7 +4494,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-04-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270804
 DTEND;VALUE=DATE:20270805
 SUMMARY:Saint John Mary Vianney\, Priest
@@ -4553,7 +4514,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-05-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270805
 DTEND;VALUE=DATE:20270806
 SUMMARY:Dedication of the Basilica of St Mary Major
@@ -4574,7 +4535,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-06-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270806
 DTEND;VALUE=DATE:20270807
 SUMMARY:The Transfiguration of the Lord
@@ -4593,7 +4554,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-07-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270807
 DTEND;VALUE=DATE:20270808
 SUMMARY:St Sixtus II and Companions\; St Cajetan
@@ -4613,7 +4574,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-08-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270808
 DTEND;VALUE=DATE:20270809
 SUMMARY:Nineteenth Sunday in Ordinary Time
@@ -4633,7 +4594,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-09-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270809
 DTEND;VALUE=DATE:20270810
 SUMMARY:St Teresa Benedicta of the Cross
@@ -4653,7 +4614,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-10-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270810
 DTEND;VALUE=DATE:20270811
 SUMMARY:Saint Lawrence\, Deacon and Martyr
@@ -4672,7 +4633,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-11-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270811
 DTEND;VALUE=DATE:20270812
 SUMMARY:Saint Clare\, Virgin
@@ -4691,7 +4652,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-12-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270812
 DTEND;VALUE=DATE:20270813
 SUMMARY:St Jane Frances de Chantal
@@ -4711,7 +4672,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-13-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270813
 DTEND;VALUE=DATE:20270814
 SUMMARY:Sts Pontian and Hippolytus
@@ -4731,7 +4692,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-14-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270814
 DTEND;VALUE=DATE:20270815
 SUMMARY:Saint Maximilian Mary Kolbe\, Priest and Martyr
@@ -4752,7 +4713,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-15-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270815
 DTEND;VALUE=DATE:20270816
 SUMMARY:The Assumption of the Blessed Virgin Mary
@@ -4773,7 +4734,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-16-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270816
 DTEND;VALUE=DATE:20270817
 SUMMARY:St Stephen of Hungary
@@ -4793,7 +4754,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-17-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270817
 DTEND;VALUE=DATE:20270818
 SUMMARY:Okres zwykły
@@ -4814,7 +4775,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-18-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270818
 DTEND;VALUE=DATE:20270819
 SUMMARY:Okres zwykły
@@ -4834,7 +4795,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-19-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270819
 DTEND;VALUE=DATE:20270820
 SUMMARY:St John Eudes
@@ -4855,7 +4816,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-20-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270820
 DTEND;VALUE=DATE:20270821
 SUMMARY:Saint Bernard\, Abbot and Doctor of the Church
@@ -4877,7 +4838,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-21-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270821
 DTEND;VALUE=DATE:20270822
 SUMMARY:Saint Pius X\, Pope
@@ -4897,7 +4858,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-22-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270822
 DTEND;VALUE=DATE:20270823
 SUMMARY:Twenty-first Sunday in Ordinary Time
@@ -4919,7 +4880,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-23-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270823
 DTEND;VALUE=DATE:20270824
 SUMMARY:St Rose of Lima
@@ -4940,7 +4901,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-24-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270824
 DTEND;VALUE=DATE:20270825
 SUMMARY:Saint Bartholomew\, Apostle
@@ -4960,7 +4921,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-25-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270825
 DTEND;VALUE=DATE:20270826
 SUMMARY:St Louis · St Joseph Calasanz
@@ -4981,7 +4942,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-26-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270826
 DTEND;VALUE=DATE:20270827
 SUMMARY:Okres zwykły
@@ -5001,7 +4962,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-27-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270827
 DTEND;VALUE=DATE:20270828
 SUMMARY:Saint Monica
@@ -5020,7 +4981,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-28-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270828
 DTEND;VALUE=DATE:20270829
 SUMMARY:Saint Augustine\, Bishop and Doctor of the Church
@@ -5041,7 +5002,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-29-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270829
 DTEND;VALUE=DATE:20270830
 SUMMARY:Twenty-second Sunday in Ordinary Time
@@ -5061,7 +5022,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-30-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270830
 DTEND;VALUE=DATE:20270831
 SUMMARY:Okres zwykły
@@ -5081,7 +5042,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-31-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270831
 DTEND;VALUE=DATE:20270901
 SUMMARY:Okres zwykły
@@ -5101,7 +5062,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-01-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
 SUMMARY:Okres zwykły
@@ -5121,7 +5082,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-02-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270902
 DTEND;VALUE=DATE:20270903
 SUMMARY:Okres zwykły
@@ -5141,7 +5102,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-03-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270903
 DTEND;VALUE=DATE:20270904
 SUMMARY:Saint Gregory the Great\, Pope and Doctor of the Church
@@ -5163,7 +5124,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-04-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270904
 DTEND;VALUE=DATE:20270905
 SUMMARY:Okres zwykły
@@ -5184,7 +5145,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-05-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270905
 DTEND;VALUE=DATE:20270906
 SUMMARY:Twenty-third Sunday in Ordinary Time
@@ -5204,7 +5165,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-06-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270906
 DTEND;VALUE=DATE:20270907
 SUMMARY:Okres zwykły
@@ -5225,7 +5186,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-07-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270907
 DTEND;VALUE=DATE:20270908
 SUMMARY:Okres zwykły
@@ -5246,7 +5207,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-08-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270908
 DTEND;VALUE=DATE:20270909
 SUMMARY:The Nativity of the Blessed Virgin Mary
@@ -5266,7 +5227,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-09-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270909
 DTEND;VALUE=DATE:20270910
 SUMMARY:Okres zwykły
@@ -5287,7 +5248,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-10-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270910
 DTEND;VALUE=DATE:20270911
 SUMMARY:Okres zwykły
@@ -5308,7 +5269,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-11-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270911
 DTEND;VALUE=DATE:20270912
 SUMMARY:Okres zwykły
@@ -5329,7 +5290,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-12-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270912
 DTEND;VALUE=DATE:20270913
 SUMMARY:Twenty-fourth Sunday in Ordinary Time
@@ -5349,7 +5310,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-13-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270913
 DTEND;VALUE=DATE:20270914
 SUMMARY:Saint John Chrysostom\, Bishop and Doctor of the Church
@@ -5370,7 +5331,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-14-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270914
 DTEND;VALUE=DATE:20270915
 SUMMARY:The Exaltation of the Holy Cross
@@ -5390,7 +5351,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-15-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
 SUMMARY:Our Lady of Sorrows
@@ -5410,7 +5371,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-16-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270916
 DTEND;VALUE=DATE:20270917
 SUMMARY:Saints Cornelius\, Pope\, and Cyprian\, Bishop\, Martyrs
@@ -5432,7 +5393,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-17-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270917
 DTEND;VALUE=DATE:20270918
 SUMMARY:St Robert Bellarmine · St Hildegard of Bingen
@@ -5455,7 +5416,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-18-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270918
 DTEND;VALUE=DATE:20270919
 SUMMARY:Okres zwykły
@@ -5476,7 +5437,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-19-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270919
 DTEND;VALUE=DATE:20270920
 SUMMARY:Twenty-fifth Sunday in Ordinary Time
@@ -5496,7 +5457,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-20-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270920
 DTEND;VALUE=DATE:20270921
 SUMMARY:Saints Andrew Kim Tae-gon\, Priest\, Paul Chong Ha-sang\, and Com
@@ -5518,7 +5479,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-21-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270921
 DTEND;VALUE=DATE:20270922
 SUMMARY:Saint Matthew\, Apostle and Evangelist
@@ -5537,7 +5498,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-22-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270922
 DTEND;VALUE=DATE:20270923
 SUMMARY:Okres zwykły
@@ -5557,7 +5518,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-23-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270923
 DTEND;VALUE=DATE:20270924
 SUMMARY:Saint Pius of Pietrelcina (Padre Pio)\, Priest
@@ -5578,7 +5539,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-24-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270924
 DTEND;VALUE=DATE:20270925
 SUMMARY:Okres zwykły
@@ -5599,7 +5560,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-25-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270925
 DTEND;VALUE=DATE:20270926
 SUMMARY:Okres zwykły
@@ -5620,7 +5581,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-26-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270926
 DTEND;VALUE=DATE:20270927
 SUMMARY:Twenty-sixth Sunday in Ordinary Time
@@ -5640,7 +5601,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-27-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270927
 DTEND;VALUE=DATE:20270928
 SUMMARY:Saint Vincent de Paul\, Priest
@@ -5661,7 +5622,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-28-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270928
 DTEND;VALUE=DATE:20270929
 SUMMARY:St Wenceslaus\; St Lorenzo Ruiz and Companions
@@ -5684,7 +5645,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-29-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270929
 DTEND;VALUE=DATE:20270930
 SUMMARY:Saints Michael\, Gabriel and Raphael\, Archangels
@@ -5706,7 +5667,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-30-lat-pl@dailywordreflections.org
-DTSTAMP:20261218T150132Z
+DTSTAMP:20261219T043902Z
 DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20271001
 SUMMARY:Saint Jerome\, Priest and Doctor of the Church
