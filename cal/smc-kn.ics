@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:2026-12-16-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Annunciation (Suvara)
@@ -28,7 +28,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Annunciation (Suvara)
@@ -46,7 +46,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:The Miraculous Cross at Mylapore
@@ -66,7 +66,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Annunciation (Suvara)
@@ -84,7 +84,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Fourth Sunday of Annunciation
@@ -103,7 +103,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Annunciation (Suvara)
@@ -121,7 +121,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Annunciation (Suvara)
@@ -139,7 +139,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Annunciation (Suvara)
@@ -157,7 +157,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-24-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:ಕ್ರಿಸ್ತಜಯಂತಿಯ ಮುನ್ನಾದಿ
@@ -178,7 +178,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-25-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:ಕ್ರಿಸ್ತಜಯಂತಿ · ನಮ್ಮ ಕರ್ತ
@@ -200,7 +200,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:ಪ್ರಥಮ ಹುತಾತ್ಮ ಸಂತ ಸ್ತೇಫ
@@ -226,7 +226,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:ಜನನಕಾಲದ ಮೊದಲ ಭಾನುವಾರ · ಪ
@@ -249,7 +249,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-28-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:ಪವಿತ್ರ ಬಾಲ್ಯದ ದಿನ (ಮುಗ್ಧ 
@@ -271,7 +271,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Nativity (Yalda)
@@ -289,7 +289,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Nativity (Yalda)
@@ -307,7 +307,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:ವರ್ಷದ ಕೊನೆಯ ದಿನ
@@ -328,7 +328,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-01-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:ಯೇಸುವಿನ ಪವಿತ್ರ ನಾಮ (ನಮ್ಮ 
@@ -352,7 +352,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-02-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:ಸಂತ ಕುರಿಯಾಕೋಸ್ ಏಲಿಯಾಸ್ 
@@ -375,7 +375,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-03-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:ಜನನಕಾಲದ ಎರಡನೆಯ ಭಾನುವಾರ
@@ -395,7 +395,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-04-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Nativity (Yalda)
@@ -413,7 +413,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-05-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:ದೆನ್ಹಾ ಹಬ್ಬದ ಮುನ್ನಾದಿನ
@@ -433,7 +433,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-06-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:ದೆನ್ಹಾ · ನಮ್ಮ ಕರ್ತರ ಪ್ರಕ
@@ -456,7 +456,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-07-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Epiphany (Denha)
@@ -474,7 +474,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-08-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:ಸ್ನಾನಿಕ ಸಂತ ಯೊವಾನ್ನರ ಸ್
@@ -497,7 +497,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-09-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Epiphany (Denha)
@@ -515,7 +515,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-10-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:ದೆನ್ಹಾ ಕಾಲದ ಎರಡನೆಯ ಭಾನು
@@ -536,7 +536,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-11-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Epiphany (Denha)
@@ -554,7 +554,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-12-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Epiphany (Denha)
@@ -572,7 +572,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-13-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Epiphany (Denha)
@@ -590,7 +590,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-14-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:ಸಂತ ದೇವಸಹಾಯಂ
@@ -609,7 +609,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-15-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:ಪ್ರೇಷಿತರಾದ ಸಂತ ಪೇತ್ರ ಮತ
@@ -633,7 +633,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-16-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Epiphany (Denha)
@@ -651,7 +651,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-17-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:ದೆನ್ಹಾ ಕಾಲದ ಮೂರನೆಯ ಭಾನು
@@ -672,7 +672,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-18-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:ಮೂರು ದಿನಗಳ ಉಪವಾಸದ ಮೊದಲ ದ
@@ -694,7 +694,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-19-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:ಮೂರು ದಿನಗಳ ಉಪವಾಸದ ಎರಡನೆ
@@ -716,7 +716,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-20-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:ಮೂರು ದಿನಗಳ ಉಪವಾಸದ ಮೂರನೆ
@@ -739,7 +739,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-21-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:ಮೂರು ದಿನಗಳ ಉಪವಾಸದ ನಂತರದ 
@@ -761,7 +761,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-22-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:ಸುವಾರ್ತಾಬೋಧಕರ ಸ್ಮರಣೆ
@@ -783,7 +783,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-23-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:ಸಂತ ಫ್ರಾನ್ಸಿಸ್ ಡಿ ಸೇಲ್ಸ
@@ -805,7 +805,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-24-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:ದೆನ್ಹಾ ಕಾಲದ ನಾಲ್ಕನೆಯ ಭಾ
@@ -827,7 +827,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-25-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:ಸಂತ ಪೌಲರ ಮನಃಪರಿವರ್ತನೆ
@@ -849,7 +849,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-26-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:ಭಾರತದ ಗಣರಾಜ್ಯೋತ್ಸವ
@@ -869,7 +869,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-27-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Epiphany (Denha)
@@ -887,7 +887,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-28-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:ಸಂತ ತೋಮಸ್ ಅಕ್ವಿನಾಸ್
@@ -907,7 +907,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-29-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:ಪ್ರಥಮ ಹುತಾತ್ಮ ಸಂತ ಸ್ತೇಫ
@@ -934,7 +934,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-30-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:ವಿಶ್ವ ಶಾಂತಿ ದಿನ · ಸಂತ ಜಾನ
@@ -958,7 +958,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-31-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:ದೆನ್ಹಾ ಕಾಲದ ಐದನೆಯ ಭಾನುವ
@@ -979,7 +979,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-01-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Epiphany (Denha)
@@ -997,7 +997,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-02-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:ದೇವಾಲಯದಲ್ಲಿ ಕರ್ತರ ಸಮರ್ಪ
@@ -1019,7 +1019,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-03-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:Epiphany (Denha)
@@ -1037,7 +1037,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-04-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:ಸಂತ ಜಾನ್ ಡಿ ಬ್ರಿಟ್ಟೊ
@@ -1057,7 +1057,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-05-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:ಎಲ್ಲ ಮೃತ ವಿಶ್ವಾಸಿಗಳ ಸ್ಮ
@@ -1080,7 +1080,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-06-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Epiphany (Denha)
@@ -1098,7 +1098,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-07-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:ಮಹಾ ಉಪವಾಸದ ಮೊದಲ ಭಾನುವಾರ
@@ -1118,33 +1118,36 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-08-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
-SUMMARY:Vibhoodi (Ash Monday)
-DESCRIPTION:First Monday of the Great Fast · Vibhoodi (Ash Monday)\nGene
- sis 1:1–19 · Joshua 1:1–15 · Romans 1:16–25 · Matthew 5:17–26
- \nThe Great Fast begins: we are dust\, and God is our life.\n\nಓದಿ
- \, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2
- 027-02-08&r=smc&l=kn
+SUMMARY:ವಿಭೂತಿ (ಬೂದಿ ಸೋಮವಾರ)
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ಮೊದಲ ಸೋಮವಾರ 
+ · ವಿಭೂತಿ (ಬೂದಿ ಸೋಮವಾರ)\nಆದಿಕಾ
+ ಂಡ 1:1–19 · ಯೆಹೋಶುವ 1:1–15 · ರೋಮನರಿ
+ ಗೆ 1:16–25 · ಮತ್ತಾಯ 5:17–26\n\nಓದಿ\, ಪ್
+ ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-02-08
+ &r=smc&l=kn
 URL:https://dailywordreflections.org/?d=2027-02-08&r=smc&l=kn
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: Vibhoodi (Ash Monday)
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ವಿಭೂತಿ (ಬೂ
+ ದಿ ಸೋಮವಾರ)
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-09-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:The Great Fast (Sauma Ramba\, Valiya Nombu)
-DESCRIPTION:First Tuesday of the Great Fast\nGenesis 1:20–2:7 · Joshua
-  1:16–18 · Romans 2:1–6 · Matthew 5:38–42\nGod made us from dust
-  and breathed his life into us.\n\nಓದಿ\, ಪ್ರಾರ್ಥಿ
- ಸಿ: https://dailywordreflections.org/?d=2027-02-09&r=smc&l=kn
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ಮೊದಲ ಮಂಗಳವಾ
+ ರ\nಆದಿಕಾಂಡ 1:20–2:7 · ಯೆಹೋಶುವ 1:16–18
+  · ರೋಮನರಿಗೆ 2:1–6 · ಮತ್ತಾಯ 5:38–42\n\n
+ ಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections
+ .org/?d=2027-02-09&r=smc&l=kn
 URL:https://dailywordreflections.org/?d=2027-02-09&r=smc&l=kn
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1156,14 +1159,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-10-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:The Great Fast (Sauma Ramba\, Valiya Nombu)
-DESCRIPTION:First Wednesday of the Great Fast\nGenesis 2:18–25 · Joshu
- a 2:8–24 · Romans 2:12–24 · Matthew 6:5–8\nIt is not good to be 
- alone: we keep the fast as families.\n\nಓದಿ\, ಪ್ರಾರ್
- ಥಿಸಿ: https://dailywordreflections.org/?d=2027-02-10&r=smc&l=kn
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ಮೊದಲ ಬುಧವಾರ\
+ nಆದಿಕಾಂಡ 2:18–25 · ಯೆಹೋಶುವ 2:8–24 · 
+ ರೋಮನರಿಗೆ 2:12–24 · ಮತ್ತಾಯ 6:5–8\n\nಓ
+ ದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.or
+ g/?d=2027-02-10&r=smc&l=kn
 URL:https://dailywordreflections.org/?d=2027-02-10&r=smc&l=kn
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1175,34 +1179,36 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-11-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
-SUMMARY:Our Lady of Lourdes
-DESCRIPTION:First Thursday of the Great Fast · Our Lady of Lourdes\nGene
- sis 3:1–13 · Joshua 3:1–13 · Romans 3:9–20 · Matthew 6:25–34 
- · Revelation 12:1–6 · John 2:1–11\nSin began with suspicion\; God 
- still asks: where are you?\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ
- : https://dailywordreflections.org/?d=2027-02-11&r=smc&l=kn
+SUMMARY:ಲೂರ್ದ್ ಮಾತೆ
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ಮೊದಲ ಗುರುವಾ
+ ರ · ಲೂರ್ದ್ ಮಾತೆ\nಆದಿಕಾಂಡ 3:1–13 
+ · ಯೆಹೋಶುವ 3:1–13 · ರೋಮನರಿಗೆ 3:9–20 
+ · ಮತ್ತಾಯ 6:25–34 · Revelation 12:1–6 · ಯೊವಾ
+ ನ್ನ 2:1–11\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https:
+ //dailywordreflections.org/?d=2027-02-11&r=smc&l=kn
 URL:https://dailywordreflections.org/?d=2027-02-11&r=smc&l=kn
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: Our Lady of Lourdes
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಲೂರ್ದ್ ಮಾತ
+ ೆ
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-12-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:The Great Fast (Sauma Ramba\, Valiya Nombu)
-DESCRIPTION:First Friday of the Great Fast\nGenesis 4:1–16 · Joshua 3:
- 14–4:9 · Romans 4:13–25 · Matthew 7:1–6\nGod asks: where is your
-  brother? We are our brothers' keepers.\n\nಓದಿ\, ಪ್ರಾರ
- ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-02-12&r=smc&l=
- kn
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ಮೊದಲ ಶುಕ್ರವ
+ ಾರ\nಆದಿಕಾಂಡ 4:1–16 · ಯೆಹೋಶುವ 3:14–4
+ :9 · ರೋಮನರಿಗೆ 4:13–25 · ಮತ್ತಾಯ 7:1–6\n
+ \nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflectio
+ ns.org/?d=2027-02-12&r=smc&l=kn
 URL:https://dailywordreflections.org/?d=2027-02-12&r=smc&l=kn
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1214,14 +1220,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-13-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:The Great Fast (Sauma Ramba\, Valiya Nombu)
-DESCRIPTION:First Saturday of the Great Fast\nRomans 3:21–26 · Matthew
-  6:9–15\nAll have sinned\; we are justified by grace as a gift.\n\nಓ
- ದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.or
- g/?d=2027-02-13&r=smc&l=kn
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ಮೊದಲ ಶನಿವಾರ\
+ nರೋಮನರಿಗೆ 3:21–26 · ಮತ್ತಾಯ 6:9–15\n\n
+ ಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections
+ .org/?d=2027-02-13&r=smc&l=kn
 URL:https://dailywordreflections.org/?d=2027-02-13&r=smc&l=kn
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1233,32 +1239,33 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-14-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
-SUMMARY:Second Sunday of the Great Fast
-DESCRIPTION:Second Sunday of the Great Fast\nGenesis 5:19–31 · Joshua 
- 4:15–24 · Romans 6:15–23 · Matthew 7:21–27\nEnoch walked with Go
- d in an ordinary home: that is the goal of the fast.\n\nಓದಿ\, ಪ
- ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-02
- -14&r=smc&l=kn
+SUMMARY:ಮಹಾ ಉಪವಾಸದ ಎರಡನೆಯ ಭಾನುವ
+ ಾರ
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ಎರಡನೆಯ ಭಾನು
+ ವಾರ\nಆದಿಕಾಂಡ 5:19–31 · ಯೆಹೋಶುವ 4:15
+ –24 · ರೋಮನರಿಗೆ 6:15–23 · ಮತ್ತಾಯ 7:21
+ –27\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordre
+ flections.org/?d=2027-02-14&r=smc&l=kn
 URL:https://dailywordreflections.org/?d=2027-02-14&r=smc&l=kn
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: Second Sunday of the Great F
- ast
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಮಹಾ ಉಪವಾಸದ
+  ಎರಡನೆಯ ಭಾನುವಾರ
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-15-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:The Great Fast (Sauma Ramba\, Valiya Nombu)
-DESCRIPTION:Second Monday of the Great Fast\nTitus 3:1–7 · Mark 7:14
- –23\nWe fast from clean food so that the heart may become clean.\n\n
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ಎರಡನೆಯ ಸೋಮವ
+ ಾರ\nತೀತನಿಗೆ 3:1–7 · ಮಾರ್ಕ 7:14–23\n\n
  ಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections
  .org/?d=2027-02-15&r=smc&l=kn
 URL:https://dailywordreflections.org/?d=2027-02-15&r=smc&l=kn
@@ -1272,14 +1279,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-16-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:The Great Fast (Sauma Ramba\, Valiya Nombu)
-DESCRIPTION:Second Tuesday of the Great Fast\nRomans 8:18–25 · Matthew
-  7:7–12\nCreation groans like a mother in labour\; glory is coming.\n\
- nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflection
- s.org/?d=2027-02-16&r=smc&l=kn
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ಎರಡನೆಯ ಮಂಗಳ
+ ವಾರ\nರೋಮನರಿಗೆ 8:18–25 · ಮತ್ತಾಯ 7:7
+ –12\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordre
+ flections.org/?d=2027-02-16&r=smc&l=kn
 URL:https://dailywordreflections.org/?d=2027-02-16&r=smc&l=kn
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1291,14 +1298,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-17-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:The Great Fast (Sauma Ramba\, Valiya Nombu)
-DESCRIPTION:Second Wednesday of the Great Fast\nRomans 6:15–23 · Matth
- ew 9:1–8\nJesus saw the faith of those who carried the paralysed man.\
- n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflecti
- ons.org/?d=2027-02-17&r=smc&l=kn
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ಎರಡನೆಯ ಬುಧವ
+ ಾರ\nರೋಮನರಿಗೆ 6:15–23 · ಮತ್ತಾಯ 9:1–8
+ \n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflect
+ ions.org/?d=2027-02-17&r=smc&l=kn
 URL:https://dailywordreflections.org/?d=2027-02-17&r=smc&l=kn
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1310,14 +1317,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-18-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:The Great Fast (Sauma Ramba\, Valiya Nombu)
-DESCRIPTION:Second Thursday of the Great Fast\nRomans 3:1–8 · Matthew 
- 5:33–37\nOur faithlessness does not cancel God's faithfulness.\n\nಓ
- ದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.or
- g/?d=2027-02-18&r=smc&l=kn
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ಎರಡನೆಯ ಗುರು
+ ವಾರ\nರೋಮನರಿಗೆ 3:1–8 · ಮತ್ತಾಯ 5:33
+ –37\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordre
+ flections.org/?d=2027-02-18&r=smc&l=kn
 URL:https://dailywordreflections.org/?d=2027-02-18&r=smc&l=kn
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1329,14 +1336,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-19-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:The Great Fast (Sauma Ramba\, Valiya Nombu)
-DESCRIPTION:Second Friday of the Great Fast\nGenesis 6:5–12 · Joshua 5
- :1–12 · Romans 7:7–12 · Mark 11:27–33\nSin grieves the heart of 
- God\; the Cross shows how deeply.\n\nಓದಿ\, ಪ್ರಾರ್ಥ
- ಿಸಿ: https://dailywordreflections.org/?d=2027-02-19&r=smc&l=kn
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ಎರಡನೆಯ ಶುಕ್
+ ರವಾರ\nಆದಿಕಾಂಡ 6:5–12 · ಯೆಹೋಶುವ 5:
+ 1–12 · ರೋಮನರಿಗೆ 7:7–12 · ಮಾರ್ಕ 11:27–3
+ 3\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflec
+ tions.org/?d=2027-02-19&r=smc&l=kn
 URL:https://dailywordreflections.org/?d=2027-02-19&r=smc&l=kn
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1348,14 +1356,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-20-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:The Great Fast (Sauma Ramba\, Valiya Nombu)
-DESCRIPTION:Second Saturday of the Great Fast\n1 Corinthians 5:9–13 · 
- Matthew 11:16–19\nSome would neither dance nor mourn: the problem was 
- the heart\, not the music.\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ
- : https://dailywordreflections.org/?d=2027-02-20&r=smc&l=kn
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ಎರಡನೆಯ ಶನಿವ
+ ಾರ\n1 ಕೊರಿಂಥಿಯರಿಗೆ 5:9–13 · ಮತ್ತ
+ ಾಯ 11:16–19\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https:/
+ /dailywordreflections.org/?d=2027-02-20&r=smc&l=kn
 URL:https://dailywordreflections.org/?d=2027-02-20&r=smc&l=kn
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1367,34 +1375,35 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-21-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
-SUMMARY:Third Sunday of the Great Fast
-DESCRIPTION:Third Sunday of the Great Fast\nGenesis 7:6–24 · Joshua 5:
- 13–6:5 · Romans 7:14–25 · Matthew 20:17–28\nThe Lord shut Noah i
- n: we are saved inside the ark of the Church.\n\nಓದಿ\, ಪ್ರ
- ಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-02-21&r=
- smc&l=kn
+SUMMARY:ಮಹಾ ಉಪವಾಸದ ಮೂರನೆಯ ಭಾನುವ
+ ಾರ
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ಮೂರನೆಯ ಭಾನು
+ ವಾರ\nಆದಿಕಾಂಡ 7:6–24 · ಯೆಹೋಶುವ 5:13
+ –6:5 · ರೋಮನರಿಗೆ 7:14–25 · ಮತ್ತಾಯ 20:17
+ –28\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordre
+ flections.org/?d=2027-02-21&r=smc&l=kn
 URL:https://dailywordreflections.org/?d=2027-02-21&r=smc&l=kn
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: Third Sunday of the Great Fa
- st
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಮಹಾ ಉಪವಾಸದ
+  ಮೂರನೆಯ ಭಾನುವಾರ
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-22-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270223
 SUMMARY:The Great Fast (Sauma Ramba\, Valiya Nombu)
-DESCRIPTION:Third Monday of the Great Fast\nRomans 7:1–6 · Mark 12:28
- –34\nPaul: we serve in the new life of the Spirit\, not under the old 
- written code.\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dai
- lywordreflections.org/?d=2027-02-22&r=smc&l=kn
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ಮೂರನೆಯ ಸೋಮವ
+ ಾರ\nರೋಮನರಿಗೆ 7:1–6 · ಮಾರ್ಕ 12:28–34\n
+ \nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflectio
+ ns.org/?d=2027-02-22&r=smc&l=kn
 URL:https://dailywordreflections.org/?d=2027-02-22&r=smc&l=kn
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1406,33 +1415,36 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-23-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
-SUMMARY:St Polycarp
-DESCRIPTION:Third Tuesday of the Great Fast · St Polycarp\n1 Corinthians
-  10:1–13 · Luke 21:29–36 · Exodus 3:1–6 · Daniel 3:19–26 · 2
-  Corinthians 6:3–10 · Luke 11:43–52\nIsrael's story in the desert w
- as written down to instruct us.\n\nಓದಿ\, ಪ್ರಾರ್ಥಿ
- ಸಿ: https://dailywordreflections.org/?d=2027-02-23&r=smc&l=kn
+SUMMARY:ಸಂತ ಪೊಲಿಕಾರ್ಪ್
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ಮೂರನೆಯ ಮಂಗಳ
+ ವಾರ · ಸಂತ ಪೊಲಿಕಾರ್ಪ್\n1 ಕೊರಿಂ
+ ಥಿಯರಿಗೆ 10:1–13 · ಲೂಕ 21:29–36 · ವಿಮೋ
+ ಚನಕಾಂಡ 3:1–6 · Daniel 3:19–26 · 2 ಕೊರಿಂಥ
+ ಿಯರಿಗೆ 6:3–10 · ಲೂಕ 11:43–52\n\nಓದಿ\, ಪ
+ ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-02
+ -23&r=smc&l=kn
 URL:https://dailywordreflections.org/?d=2027-02-23&r=smc&l=kn
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: St Polycarp
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸಂತ ಪೊಲಿಕಾ
+ ರ್ಪ್
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-24-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:The Great Fast (Sauma Ramba\, Valiya Nombu)
-DESCRIPTION:Third Wednesday of the Great Fast\n1 Peter 3:8–12 · Matthe
- w 5:43–48\nPeter: do not repay evil for evil\, but repay with a blessi
- ng.\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordrefl
- ections.org/?d=2027-02-24&r=smc&l=kn
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ಮೂರನೆಯ ಬುಧವ
+ ಾರ\n1 ಪೇತ್ರ 3:8–12 · ಮತ್ತಾಯ 5:43–48\n\n
+ ಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections
+ .org/?d=2027-02-24&r=smc&l=kn
 URL:https://dailywordreflections.org/?d=2027-02-24&r=smc&l=kn
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1444,33 +1456,35 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-25-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
-SUMMARY:Blessed Rani Maria
-DESCRIPTION:Third Thursday of the Great Fast · Blessed Rani Maria\nEphes
- ians 6:1–9 · Mark 12:35–40\nPaul: serve as to the Lord\, for we all
-  have one Master in heaven.\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸ
- ಿ: https://dailywordreflections.org/?d=2027-02-25&r=smc&l=kn
+SUMMARY:ಧನ್ಯ ರಾಣಿ ಮರಿಯ
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ಮೂರನೆಯ ಗುರು
+ ವಾರ · ಧನ್ಯ ರಾಣಿ ಮರಿಯ\nಎಫೆಸಿಯ
+ ರಿಗೆ 6:1–9 · ಮಾರ್ಕ 12:35–40\n\nಓದಿ\, ಪ್
+ ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-02-25
+ &r=smc&l=kn
 URL:https://dailywordreflections.org/?d=2027-02-25&r=smc&l=kn
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: Blessed Rani Maria
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಧನ್ಯ ರಾಣಿ 
+ ಮರಿಯ
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-26-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:The Great Fast (Sauma Ramba\, Valiya Nombu)
-DESCRIPTION:Third Friday of the Great Fast\nGenesis 9:8–17 · Joshua 6:
- 8–27 · Romans 8:1–6 · Mark 12:18–27\nGod hangs his bow in the cl
- ouds and promises to remember his covenant.\n\nಓದಿ\, ಪ್ರಾ
- ರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-02-26&r=smc
- &l=kn
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ಮೂರನೆಯ ಶುಕ್
+ ರವಾರ\nಆದಿಕಾಂಡ 9:8–17 · ಯೆಹೋಶುವ 6:
+ 8–27 · ರೋಮನರಿಗೆ 8:1–6 · ಮಾರ್ಕ 12:18–27
+ \n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflect
+ ions.org/?d=2027-02-26&r=smc&l=kn
 URL:https://dailywordreflections.org/?d=2027-02-26&r=smc&l=kn
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1482,14 +1496,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-27-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:The Great Fast (Sauma Ramba\, Valiya Nombu)
-DESCRIPTION:Third Saturday of the Great Fast\nEphesians 4:25–32 · Matt
- hew 21:28–32\nPaul: do not let the sun go down on your anger.\n\nಓ
- ದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.or
- g/?d=2027-02-27&r=smc&l=kn
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ಮೂರನೆಯ ಶನಿವ
+ ಾರ\nಎಫೆಸಿಯರಿಗೆ 4:25–32 · ಮತ್ತಾಯ 2
+ 1:28–32\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywo
+ rdreflections.org/?d=2027-02-27&r=smc&l=kn
 URL:https://dailywordreflections.org/?d=2027-02-27&r=smc&l=kn
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1501,27 +1515,28 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-28-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
-SUMMARY:Fourth Sunday of the Great Fast
-DESCRIPTION:Fourth Sunday of the Great Fast\nGenesis 11:1–9 · Joshua 7
- :10–15 · Romans 8:12–17 · Matthew 21:33–44\nBabel builds a name 
- for itself and ends in confusion\; Pentecost gathers the languages in Ch
- rist.\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordre
- flections.org/?d=2027-02-28&r=smc&l=kn
+SUMMARY:ಮಹಾ ಉಪವಾಸದ ನಾಲ್ಕನೆಯ ಭಾನ
+ ುವಾರ
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ನಾಲ್ಕನೆಯ ಭಾ
+ ನುವಾರ\nಆದಿಕಾಂಡ 11:1–9 · ಯೆಹೋಶುವ
+  7:10–15 · ರೋಮನರಿಗೆ 8:12–17 · ಮತ್ತಾಯ 2
+ 1:33–44\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywo
+ rdreflections.org/?d=2027-02-28&r=smc&l=kn
 URL:https://dailywordreflections.org/?d=2027-02-28&r=smc&l=kn
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: Fourth Sunday of the Great F
- ast
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಮಹಾ ಉಪವಾಸದ
+  ನಾಲ್ಕನೆಯ ಭಾನುವಾರ
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-01-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:The Great Fast (Sauma Ramba\, Valiya Nombu)
@@ -1541,7 +1556,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-02-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:The Great Fast (Sauma Ramba\, Valiya Nombu)
@@ -1561,7 +1576,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-03-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:Mid-Fast
@@ -1580,7 +1595,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-04-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:The Great Fast (Sauma Ramba\, Valiya Nombu)
@@ -1600,7 +1615,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-05-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:First Friday
@@ -1619,7 +1634,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-06-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:The Great Fast (Sauma Ramba\, Valiya Nombu)
@@ -1639,7 +1654,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-07-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Fifth Sunday of the Great Fast
@@ -1659,7 +1674,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-08-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270309
 SUMMARY:The Great Fast (Sauma Ramba\, Valiya Nombu)
@@ -1678,7 +1693,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-09-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 SUMMARY:The Great Fast (Sauma Ramba\, Valiya Nombu)
@@ -1697,7 +1712,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-10-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:The Great Fast (Sauma Ramba\, Valiya Nombu)
@@ -1716,7 +1731,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-11-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:The Great Fast (Sauma Ramba\, Valiya Nombu)
@@ -1735,7 +1750,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-12-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:The Great Fast (Sauma Ramba\, Valiya Nombu)
@@ -1755,7 +1770,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-13-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:The Great Fast (Sauma Ramba\, Valiya Nombu)
@@ -1774,7 +1789,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-14-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Sixth Sunday of the Great Fast
@@ -1794,7 +1809,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-15-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:The Great Fast (Sauma Ramba\, Valiya Nombu)
@@ -1813,7 +1828,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-16-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 SUMMARY:The Great Fast (Sauma Ramba\, Valiya Nombu)
@@ -1832,7 +1847,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-17-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:The Great Fast (Sauma Ramba\, Valiya Nombu)
@@ -1851,7 +1866,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-18-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:St Cyril of Jerusalem
@@ -1871,7 +1886,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-19-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:St Joseph\, Spouse of the Blessed Virgin Mary
@@ -1891,7 +1906,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-20-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:The Great Fast (Sauma Ramba\, Valiya Nombu)
@@ -1910,7 +1925,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-21-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Hosanna Sunday · Seventh Sunday of the Great Fast
@@ -1931,7 +1946,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-22-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270323
 SUMMARY:Monday of Hasha Week
@@ -1950,7 +1965,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-23-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:Tuesday of Hasha Week
@@ -1970,7 +1985,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-24-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:Wednesday of Hasha Week
@@ -1990,7 +2005,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-25-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:Holy Qurbana of the Lord's Supper
@@ -2011,7 +2026,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-26-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Hasha
@@ -2031,7 +2046,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-27-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:Hasha
@@ -2049,7 +2064,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-28-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:Easter Sunday: the Resurrection of our Lord (Uyirppu)
@@ -2069,7 +2084,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-29-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270329
 DTEND;VALUE=DATE:20270330
 SUMMARY:Resurrection (Qyamtha)
@@ -2088,7 +2103,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-30-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270330
 DTEND;VALUE=DATE:20270331
 SUMMARY:Resurrection (Qyamtha)
@@ -2107,7 +2122,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-31-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Resurrection (Qyamtha)
@@ -2126,7 +2141,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-01-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Resurrection (Qyamtha)
@@ -2145,7 +2160,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-02-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:Resurrection (Qyamtha)
@@ -2164,7 +2179,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-03-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Resurrection (Qyamtha)
@@ -2182,7 +2197,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-04-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Second Sunday of Resurrection: New Sunday (Puthu Njayar)
@@ -2202,7 +2217,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-05-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270406
 SUMMARY:The Annunciation of Our Lord
@@ -2221,7 +2236,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-06-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:Resurrection (Qyamtha)
@@ -2239,7 +2254,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-07-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:Resurrection (Qyamtha)
@@ -2257,7 +2272,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-08-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:Resurrection (Qyamtha)
@@ -2275,7 +2290,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-09-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
 SUMMARY:Resurrection (Qyamtha)
@@ -2294,7 +2309,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-10-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Resurrection (Qyamtha)
@@ -2312,7 +2327,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-11-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Third Sunday of Resurrection
@@ -2331,7 +2346,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-12-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270412
 DTEND;VALUE=DATE:20270413
 SUMMARY:Resurrection (Qyamtha)
@@ -2349,7 +2364,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-13-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270414
 SUMMARY:Resurrection (Qyamtha)
@@ -2367,7 +2382,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-14-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
 SUMMARY:Resurrection (Qyamtha)
@@ -2385,7 +2400,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-15-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:Resurrection (Qyamtha)
@@ -2404,7 +2419,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-16-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:Resurrection (Qyamtha)
@@ -2422,7 +2437,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-17-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Resurrection (Qyamtha)
@@ -2440,7 +2455,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-18-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:Fourth Sunday of Resurrection · World Prayer Day for Vocations
@@ -2460,7 +2475,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-19-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270419
 DTEND;VALUE=DATE:20270420
 SUMMARY:Resurrection (Qyamtha)
@@ -2479,7 +2494,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-20-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270421
 SUMMARY:Resurrection (Qyamtha)
@@ -2498,7 +2513,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-21-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:Resurrection (Qyamtha)
@@ -2517,7 +2532,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-22-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
 SUMMARY:Resurrection (Qyamtha)
@@ -2535,7 +2550,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-23-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:Resurrection (Qyamtha)
@@ -2553,7 +2568,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-24-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:St George\, Martyr (Geevarghese Sahada) · St Mark the Evangelist
@@ -2575,7 +2590,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-25-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Fifth Sunday of Resurrection (Mar Addai)
@@ -2595,7 +2610,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-26-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270427
 SUMMARY:Resurrection (Qyamtha)
@@ -2613,7 +2628,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-27-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270428
 SUMMARY:Resurrection (Qyamtha)
@@ -2631,7 +2646,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-28-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
 SUMMARY:Resurrection (Qyamtha)
@@ -2649,7 +2664,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-29-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
 SUMMARY:St Catherine of Siena
@@ -2668,7 +2683,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-30-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:Resurrection (Qyamtha)
@@ -2687,7 +2702,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-01-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:St Joseph\, Patron of the Working Class · St Athanasius
@@ -2709,7 +2724,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-02-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Sixth Sunday of Resurrection
@@ -2728,7 +2743,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-03-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270504
 SUMMARY:Sts Philip and James\, Apostles
@@ -2748,7 +2763,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-04-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
 SUMMARY:Resurrection (Qyamtha)
@@ -2766,7 +2781,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-05-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270506
 SUMMARY:Resurrection (Qyamtha)
@@ -2784,7 +2799,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-06-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:The Ascension of our Lord
@@ -2803,7 +2818,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-07-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270507
 DTEND;VALUE=DATE:20270508
 SUMMARY:First Friday
@@ -2821,7 +2836,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-08-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Resurrection (Qyamtha)
@@ -2839,7 +2854,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-09-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Seventh Sunday of Resurrection (the Sunday after the Ascension)
@@ -2860,7 +2875,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-10-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270510
 DTEND;VALUE=DATE:20270511
 SUMMARY:Resurrection (Qyamtha)
@@ -2878,7 +2893,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-11-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270512
 SUMMARY:Resurrection (Qyamtha)
@@ -2896,7 +2911,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-12-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270512
 DTEND;VALUE=DATE:20270513
 SUMMARY:Resurrection (Qyamtha)
@@ -2915,7 +2930,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-13-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:Resurrection (Qyamtha)
@@ -2934,7 +2949,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-14-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270515
 SUMMARY:St Matthias\, Apostle (Mar Mathias Shleeha)
@@ -2955,7 +2970,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-15-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Blessed Virgin Mary\, Protectress of Harvest
@@ -2976,7 +2991,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-16-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:First Sunday of the Apostles · The Feast of Pentecost
@@ -2996,7 +3011,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-17-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270517
 DTEND;VALUE=DATE:20270518
 SUMMARY:Mary\, Mother of the Church
@@ -3015,7 +3030,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-18-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:First Tuesday of the Apostles
@@ -3035,7 +3050,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-19-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270519
 DTEND;VALUE=DATE:20270520
 SUMMARY:First Wednesday of the Apostles
@@ -3055,7 +3070,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-20-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270521
 SUMMARY:First Thursday of the Apostles
@@ -3075,7 +3090,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-21-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270521
 DTEND;VALUE=DATE:20270522
 SUMMARY:The Friday of Gold
@@ -3094,7 +3109,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-22-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:First Saturday of the Apostles
@@ -3113,7 +3128,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-23-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:Second Sunday of the Apostles · Feast of the Most Holy Trinity
@@ -3133,7 +3148,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-24-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270524
 DTEND;VALUE=DATE:20270525
 SUMMARY:Second Monday of the Apostles
@@ -3153,7 +3168,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-25-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270526
 SUMMARY:Second Tuesday of the Apostles
@@ -3172,7 +3187,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-26-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270527
 SUMMARY:Second Wednesday of the Apostles
@@ -3191,7 +3206,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-27-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270528
 SUMMARY:Second Thursday of the Apostles: the Feast of the Body and Blood 
@@ -3213,7 +3228,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-28-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:Second Friday of the Apostles
@@ -3232,7 +3247,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-29-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 SUMMARY:Second Saturday of the Apostles
@@ -3251,7 +3266,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-30-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 SUMMARY:Third Sunday of the Apostles
@@ -3270,7 +3285,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-31-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:The Visitation of the Blessed Virgin Mary
@@ -3290,7 +3305,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-01-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 SUMMARY:St Justin\, Martyr
@@ -3309,7 +3324,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-02-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270602
 DTEND;VALUE=DATE:20270603
 SUMMARY:Third Wednesday of the Apostles
@@ -3329,7 +3344,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-03-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270603
 DTEND;VALUE=DATE:20270604
 SUMMARY:Third Thursday of the Apostles
@@ -3349,7 +3364,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-04-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:Third Friday of the Apostles: the Feast of the Sacred Heart of Je
@@ -3371,7 +3386,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-05-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270605
 DTEND;VALUE=DATE:20270606
 SUMMARY:Third Saturday of the Apostles: the Feast of the Immaculate Heart
@@ -3393,7 +3408,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-06-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270607
 SUMMARY:Fourth Sunday of the Apostles
@@ -3414,7 +3429,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-07-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270607
 DTEND;VALUE=DATE:20270608
 SUMMARY:Fourth Monday of the Apostles
@@ -3433,7 +3448,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-08-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270608
 DTEND;VALUE=DATE:20270609
 SUMMARY:St Mariam Thresia
@@ -3453,7 +3468,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-09-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270609
 DTEND;VALUE=DATE:20270610
 SUMMARY:Mar Aprem (St Ephrem the Syrian)
@@ -3474,7 +3489,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-10-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270611
 SUMMARY:Fourth Thursday of the Apostles
@@ -3493,7 +3508,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-11-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270611
 DTEND;VALUE=DATE:20270612
 SUMMARY:St Barnabas\, the Apostle (Mar Barnabas Shleeha)
@@ -3514,7 +3529,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-12-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270613
 SUMMARY:St Antony of Padua
@@ -3533,7 +3548,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-13-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270613
 DTEND;VALUE=DATE:20270614
 SUMMARY:Fifth Sunday of the Apostles
@@ -3553,7 +3568,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-14-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270615
 SUMMARY:Fifth Monday of the Apostles
@@ -3572,7 +3587,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-15-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:Fifth Tuesday of the Apostles
@@ -3592,7 +3607,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-16-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270617
 SUMMARY:Fifth Wednesday of the Apostles
@@ -3612,7 +3627,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-17-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270617
 DTEND;VALUE=DATE:20270618
 SUMMARY:Fifth Thursday of the Apostles
@@ -3632,7 +3647,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-18-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270618
 DTEND;VALUE=DATE:20270619
 SUMMARY:Fifth Friday of the Apostles
@@ -3651,7 +3666,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-19-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270619
 DTEND;VALUE=DATE:20270620
 SUMMARY:Sts Gervasius and Protasius
@@ -3670,7 +3685,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-20-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270620
 DTEND;VALUE=DATE:20270621
 SUMMARY:Sixth Sunday of the Apostles
@@ -3689,7 +3704,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-21-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270621
 DTEND;VALUE=DATE:20270622
 SUMMARY:St Aloysius Gonzaga
@@ -3708,7 +3723,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-22-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270622
 DTEND;VALUE=DATE:20270623
 SUMMARY:Sts John Fisher and Thomas More\, Martyrs
@@ -3729,7 +3744,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-23-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270623
 DTEND;VALUE=DATE:20270624
 SUMMARY:Sixth Wednesday of the Apostles
@@ -3749,7 +3764,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-24-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270624
 DTEND;VALUE=DATE:20270625
 SUMMARY:The Birth of John the Baptist
@@ -3770,7 +3785,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-25-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270625
 DTEND;VALUE=DATE:20270626
 SUMMARY:Sixth Friday of the Apostles
@@ -3788,7 +3803,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-26-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270626
 DTEND;VALUE=DATE:20270627
 SUMMARY:Sixth Saturday of the Apostles
@@ -3807,7 +3822,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-27-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270627
 DTEND;VALUE=DATE:20270628
 SUMMARY:Seventh Sunday of the Apostles
@@ -3827,7 +3842,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-28-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270628
 DTEND;VALUE=DATE:20270629
 SUMMARY:Saint Irenaeus\, Bishop and Martyr
@@ -3849,7 +3864,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-29-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270629
 DTEND;VALUE=DATE:20270630
 SUMMARY:Saint Peter and Saint Paul\, the Apostles
@@ -3870,7 +3885,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-30-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Seventh Wednesday of the Apostles
@@ -3890,7 +3905,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-01-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 SUMMARY:Seventh Thursday of the Apostles
@@ -3910,7 +3925,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-02-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270702
 DTEND;VALUE=DATE:20270703
 SUMMARY:The Seventy Disciples of Jesus · First Friday
@@ -3931,7 +3946,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-03-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270703
 DTEND;VALUE=DATE:20270704
 SUMMARY:Dukhrana of Saint Thomas the Apostle
@@ -3953,7 +3968,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-04-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270704
 DTEND;VALUE=DATE:20270705
 SUMMARY:First Sunday of Kaitha: Feast of the Twelve Apostles
@@ -3974,7 +3989,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-05-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270705
 DTEND;VALUE=DATE:20270706
 SUMMARY:First Monday of Kaitha
@@ -3993,7 +4008,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-06-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270706
 DTEND;VALUE=DATE:20270707
 SUMMARY:Saint Maria Goretti
@@ -4012,7 +4027,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-07-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270707
 DTEND;VALUE=DATE:20270708
 SUMMARY:First Wednesday of Kaitha
@@ -4031,7 +4046,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-08-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270708
 DTEND;VALUE=DATE:20270709
 SUMMARY:First Thursday of Kaitha
@@ -4050,7 +4065,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-09-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270709
 DTEND;VALUE=DATE:20270710
 SUMMARY:Saint James of Nisibis (Mar Yakob)
@@ -4071,7 +4086,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-10-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270710
 DTEND;VALUE=DATE:20270711
 SUMMARY:St Benedict
@@ -4091,7 +4106,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-11-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270711
 DTEND;VALUE=DATE:20270712
 SUMMARY:Second Sunday of Kaitha
@@ -4110,7 +4125,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-12-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270712
 DTEND;VALUE=DATE:20270713
 SUMMARY:Second Monday of Kaitha
@@ -4128,7 +4143,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-13-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270713
 DTEND;VALUE=DATE:20270714
 SUMMARY:Second Tuesday of Kaitha
@@ -4147,7 +4162,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-14-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270714
 DTEND;VALUE=DATE:20270715
 SUMMARY:Second Wednesday of Kaitha
@@ -4166,7 +4181,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-15-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270715
 DTEND;VALUE=DATE:20270716
 SUMMARY:Saint Kuriakose and Saint Julitta\, Martyrs
@@ -4187,7 +4202,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-16-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270716
 DTEND;VALUE=DATE:20270717
 SUMMARY:Our Lady of Mount Carmel · Second Friday of Kaitha · Mar Mari\,
@@ -4211,7 +4226,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-17-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270717
 DTEND;VALUE=DATE:20270718
 SUMMARY:Second Saturday of Kaitha
@@ -4230,7 +4245,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-18-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270718
 DTEND;VALUE=DATE:20270719
 SUMMARY:Third Sunday of Kaitha
@@ -4249,7 +4264,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-19-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270719
 DTEND;VALUE=DATE:20270720
 SUMMARY:Third Monday of Kaitha
@@ -4268,7 +4283,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-20-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270720
 DTEND;VALUE=DATE:20270721
 SUMMARY:Third Tuesday of Kaitha
@@ -4287,7 +4302,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-21-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270721
 DTEND;VALUE=DATE:20270722
 SUMMARY:Third Wednesday of Kaitha
@@ -4307,7 +4322,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-22-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270722
 DTEND;VALUE=DATE:20270723
 SUMMARY:Saint Mary Magdalene
@@ -4328,7 +4343,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-23-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270723
 DTEND;VALUE=DATE:20270724
 SUMMARY:Third Friday of Kaitha
@@ -4347,7 +4362,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-24-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270724
 DTEND;VALUE=DATE:20270725
 SUMMARY:St James the Apostle
@@ -4367,7 +4382,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-25-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270725
 DTEND;VALUE=DATE:20270726
 SUMMARY:Fourth Sunday of Kaitha
@@ -4386,7 +4401,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-26-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270726
 DTEND;VALUE=DATE:20270727
 SUMMARY:Saint Joachim and Saint Anne
@@ -4406,7 +4421,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-27-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270727
 DTEND;VALUE=DATE:20270728
 SUMMARY:Fourth Tuesday of Kaitha
@@ -4425,7 +4440,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-28-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270728
 DTEND;VALUE=DATE:20270729
 SUMMARY:Saint Alphonsa of the Immaculate Conception
@@ -4447,7 +4462,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-29-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270729
 DTEND;VALUE=DATE:20270730
 SUMMARY:Saint Martha
@@ -4466,7 +4481,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-30-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270730
 DTEND;VALUE=DATE:20270731
 SUMMARY:Fourth Friday of Kaitha
@@ -4485,7 +4500,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-31-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270731
 DTEND;VALUE=DATE:20270801
 SUMMARY:Saint Ignatius of Loyola · St Alphonsus Liguori
@@ -4507,7 +4522,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-01-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270801
 DTEND;VALUE=DATE:20270802
 SUMMARY:Fifth Sunday of Kaitha · The Fifteen Days' Fast begins
@@ -4528,7 +4543,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-02-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270802
 DTEND;VALUE=DATE:20270803
 SUMMARY:Fifth Monday of Kaitha
@@ -4548,7 +4563,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-03-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270803
 DTEND;VALUE=DATE:20270804
 SUMMARY:Fifth Tuesday of Kaitha
@@ -4567,7 +4582,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-04-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270804
 DTEND;VALUE=DATE:20270805
 SUMMARY:Saint John Maria Vianney
@@ -4587,7 +4602,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-05-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270805
 DTEND;VALUE=DATE:20270806
 SUMMARY:Fifth Thursday of Kaitha
@@ -4606,7 +4621,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-06-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270806
 DTEND;VALUE=DATE:20270807
 SUMMARY:The Transfiguration of Our Lord Jesus Christ · Fifth Friday of K
@@ -4631,7 +4646,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-07-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270807
 DTEND;VALUE=DATE:20270808
 SUMMARY:Saint Dominic
@@ -4651,7 +4666,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-08-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270808
 DTEND;VALUE=DATE:20270809
 SUMMARY:Sixth Sunday of Kaitha
@@ -4671,7 +4686,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-09-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270809
 DTEND;VALUE=DATE:20270810
 SUMMARY:Sixth Monday of Kaitha
@@ -4690,7 +4705,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-10-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270810
 DTEND;VALUE=DATE:20270811
 SUMMARY:Sixth Tuesday of Kaitha
@@ -4710,7 +4725,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-11-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270811
 DTEND;VALUE=DATE:20270812
 SUMMARY:Saint Clare
@@ -4731,7 +4746,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-12-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270812
 DTEND;VALUE=DATE:20270813
 SUMMARY:Sixth Thursday of Kaitha
@@ -4751,7 +4766,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-13-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270813
 DTEND;VALUE=DATE:20270814
 SUMMARY:Saint Simon Bar Sabba and Companions\, Martyrs
@@ -4772,7 +4787,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-14-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270814
 DTEND;VALUE=DATE:20270815
 SUMMARY:Saint Maximilian Kolbe\, Priest and Martyr
@@ -4793,7 +4808,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-15-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270815
 DTEND;VALUE=DATE:20270816
 SUMMARY:The Assumption of Our Lady · Seventh Sunday of Kaitha
@@ -4814,7 +4829,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-16-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270816
 DTEND;VALUE=DATE:20270817
 SUMMARY:Seventh Monday of Kaitha
@@ -4833,7 +4848,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-17-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270817
 DTEND;VALUE=DATE:20270818
 SUMMARY:Seventh Tuesday of Kaitha
@@ -4852,7 +4867,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-18-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270818
 DTEND;VALUE=DATE:20270819
 SUMMARY:Seventh Wednesday of Kaitha
@@ -4871,7 +4886,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-19-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270819
 DTEND;VALUE=DATE:20270820
 SUMMARY:Seventh Thursday of Kaitha
@@ -4890,7 +4905,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-20-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270820
 DTEND;VALUE=DATE:20270821
 SUMMARY:Seventh Friday of Kaitha
@@ -4909,7 +4924,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-21-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270821
 DTEND;VALUE=DATE:20270822
 SUMMARY:Saint Pius X\, Pope
@@ -4929,7 +4944,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-22-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270822
 DTEND;VALUE=DATE:20270823
 SUMMARY:First Sunday of Elijah-Cross-Moses (First Sunday of Elijah)
@@ -4950,7 +4965,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-23-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270823
 DTEND;VALUE=DATE:20270824
 SUMMARY:First Monday of Elijah
@@ -4969,7 +4984,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-24-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270824
 DTEND;VALUE=DATE:20270825
 SUMMARY:Saint Bartholomew the Apostle
@@ -4991,7 +5006,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-25-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270825
 DTEND;VALUE=DATE:20270826
 SUMMARY:First Wednesday of Elijah
@@ -5011,7 +5026,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-26-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270826
 DTEND;VALUE=DATE:20270827
 SUMMARY:First Thursday of Elijah
@@ -5030,7 +5045,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-27-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270827
 DTEND;VALUE=DATE:20270828
 SUMMARY:First Friday of Elijah
@@ -5049,7 +5064,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-28-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270828
 DTEND;VALUE=DATE:20270829
 SUMMARY:Saint Augustine · Saint Euphrasia
@@ -5072,7 +5087,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-29-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270829
 DTEND;VALUE=DATE:20270830
 SUMMARY:Second Sunday of Elijah-Cross-Moses (Second Sunday of Elijah)
@@ -5094,7 +5109,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-30-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270830
 DTEND;VALUE=DATE:20270831
 SUMMARY:Second Monday of Elijah
@@ -5113,7 +5128,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-31-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270831
 DTEND;VALUE=DATE:20270901
 SUMMARY:Second Tuesday of Elijah
@@ -5132,7 +5147,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-01-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
 SUMMARY:Second Wednesday of Elijah
@@ -5151,7 +5166,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-02-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270902
 DTEND;VALUE=DATE:20270903
 SUMMARY:Second Thursday of Elijah
@@ -5170,7 +5185,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-03-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270903
 DTEND;VALUE=DATE:20270904
 SUMMARY:Second Friday of Elijah
@@ -5189,7 +5204,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-04-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270904
 DTEND;VALUE=DATE:20270905
 SUMMARY:Saint Teresa of Kolkata
@@ -5208,7 +5223,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-05-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270905
 DTEND;VALUE=DATE:20270906
 SUMMARY:Third Sunday of Elijah-Cross-Moses (Third Sunday of Elijah)
@@ -5229,7 +5244,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-06-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270906
 DTEND;VALUE=DATE:20270907
 SUMMARY:Third Monday of Elijah
@@ -5248,7 +5263,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-07-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270907
 DTEND;VALUE=DATE:20270908
 SUMMARY:Third Tuesday of Elijah
@@ -5267,7 +5282,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-08-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270908
 DTEND;VALUE=DATE:20270909
 SUMMARY:The Nativity of the Blessed Virgin Mary · Third Wednesday of Eli
@@ -5289,7 +5304,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-09-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270909
 DTEND;VALUE=DATE:20270910
 SUMMARY:Third Thursday of Elijah
@@ -5308,7 +5323,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-10-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270910
 DTEND;VALUE=DATE:20270911
 SUMMARY:Third Friday of Elijah
@@ -5327,7 +5342,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-11-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270911
 DTEND;VALUE=DATE:20270912
 SUMMARY:Third Saturday of Elijah
@@ -5347,7 +5362,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-12-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270912
 DTEND;VALUE=DATE:20270913
 SUMMARY:Fourth Sunday of Elijah-Cross-Moses (First Sunday of the Cross)
@@ -5369,7 +5384,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-13-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270913
 DTEND;VALUE=DATE:20270914
 SUMMARY:Saint John Chrysostom
@@ -5389,7 +5404,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-14-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270914
 DTEND;VALUE=DATE:20270915
 SUMMARY:Feast of the Exaltation of the Holy Cross
@@ -5410,7 +5425,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-15-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
 SUMMARY:First Wednesday of the Cross
@@ -5429,7 +5444,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-16-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270916
 DTEND;VALUE=DATE:20270917
 SUMMARY:First Thursday of the Cross
@@ -5449,7 +5464,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-17-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270917
 DTEND;VALUE=DATE:20270918
 SUMMARY:First Friday of the Cross
@@ -5469,7 +5484,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-18-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270918
 DTEND;VALUE=DATE:20270919
 SUMMARY:First Saturday of the Cross
@@ -5489,7 +5504,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-19-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270919
 DTEND;VALUE=DATE:20270920
 SUMMARY:Fifth Sunday of Elijah-Cross-Moses (Second Sunday of the Cross)
@@ -5511,7 +5526,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-20-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270920
 DTEND;VALUE=DATE:20270921
 SUMMARY:Second Monday of the Cross
@@ -5531,7 +5546,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-21-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270921
 DTEND;VALUE=DATE:20270922
 SUMMARY:Saint Matthew\, Apostle and Evangelist · Second Tuesday of the C
@@ -5554,7 +5569,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-22-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270922
 DTEND;VALUE=DATE:20270923
 SUMMARY:Second Wednesday of the Cross
@@ -5575,7 +5590,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-23-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270923
 DTEND;VALUE=DATE:20270924
 SUMMARY:Second Thursday of the Cross
@@ -5595,7 +5610,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-24-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270924
 DTEND;VALUE=DATE:20270925
 SUMMARY:Second Friday of the Cross
@@ -5615,7 +5630,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-25-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270925
 DTEND;VALUE=DATE:20270926
 SUMMARY:Second Saturday of the Cross
@@ -5634,7 +5649,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-26-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270926
 DTEND;VALUE=DATE:20270927
 SUMMARY:Sixth Sunday of Elijah-Cross-Moses (Third Sunday of the Cross)
@@ -5656,7 +5671,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-27-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270927
 DTEND;VALUE=DATE:20270928
 SUMMARY:Saint Vincent de Paul
@@ -5676,7 +5691,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-28-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270928
 DTEND;VALUE=DATE:20270929
 SUMMARY:Third Tuesday of the Cross
@@ -5695,7 +5710,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-29-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270929
 DTEND;VALUE=DATE:20270930
 SUMMARY:The Archangels Michael\, Gabriel and Raphael · Third Wednesday o
@@ -5718,7 +5733,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-30-smc-kn@dailywordreflections.org
-DTSTAMP:20261223T121532Z
+DTSTAMP:20261223T131028Z
 DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20271001
 SUMMARY:Saint Jerome
