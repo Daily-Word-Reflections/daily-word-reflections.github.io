@@ -1,0 +1,6980 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Daily Word//dailywordreflections.org//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:అనుదిన వాక్యం · Syro-Malankara
+X-WR-TIMEZONE:Asia/Kolkata
+X-APPLE-CALENDAR-COLOR:#2C4677
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:2026-12-22-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:The Sundays of the Announcements (Suboro)
+DESCRIPTION:Tuesday after the Sunday before Yaldo\nGalatians 4:8–11 · 
+ John 1:6–9\nJohn came to bear witness to the light.\n\nచదివి
+  ప్రార్థించండి: https://dailywordreflections.o
+ rg/?d=2026-12-22&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2026-12-22&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: The Sundays of the Announ
+ cements (Suboro)
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-23-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:The Sundays of the Announcements (Suboro)
+DESCRIPTION:Wednesday after the Sunday before Yaldo\nColossians 2:1–5 
+ · John 1:10–13\nThe world did not know him\; his own did not accept h
+ im.\n\nచదివి ప్రార్థించండి: https://
+ dailywordreflections.org/?d=2026-12-23&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2026-12-23&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: The Sundays of the Announ
+ cements (Suboro)
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:యల్దో పండుగ ముందు రోజు
+DESCRIPTION:యల్దో ముందటి ఆదివారం త
+ రువాతి గురువారం · యల్దో పండ
+ ుగ ముందు రోజు\nరోమీయులకు 1:18–
+ 23 · యోహాను 1:14–18\n\nచదివి ప్రార్
+ థించండి: https://dailywordreflections.org/?d=2026-12-24&r=
+ smk&l=te
+URL:https://dailywordreflections.org/?d=2026-12-24&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: యల్దో పండ
+ ుగ ముందు రోజు
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:యల్దో · మన ప్రభువు జననం
+DESCRIPTION:యల్దో · మన ప్రభువు జననం\
+ nయోహాను 1:6–18 · ఆదికాండము 21:1–8 · 
+ 2 రాజులు 4:8–17 · మీకా 5:1–4 · యెషయా
+  9:1–7 · అపొస్తలుల కార్యములు 3:20
+ –26 · హెబ్రీయులకు 7:14–17 · మత్తయ
+ ి 2:1–12\n\nచదివి ప్రార్థించండి:
+  https://dailywordreflections.org/?d=2026-12-25&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2026-12-25&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: యల్దో · మన
+  ప్రభువు జననం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:దేవుని తల్లి మరియమ్మ మహ
+ ిమోత్సవం
+DESCRIPTION:దేవుని తల్లి మరియమ్మ మ
+ హిమోత్సవం\nగలతీయులకు 4:4–7 · ల
+ ూకా 2:15–19\n\nచదివి ప్రార్థించం
+ డి: https://dailywordreflections.org/?d=2026-12-26&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2026-12-26&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: దేవుని తల
+ ్లి మరియమ్మ మహిమోత్సవం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:యల్దో తరువాతి మొదటి ఆది
+ వారం
+DESCRIPTION:యల్దో తరువాతి మొదటి ఆద
+ ివారం\nమత్తయి 2:19–23 · ఆదికాండ
+ ము 21:8–14 · న్యాయాధిపతులు 13:24–14:4
+  · కీర్తన 122:1–9 · జెకర్యా 8:3–12 · 1 
+ పేతురు 5:5–11 · హెబ్రీయులకు 3:1–6
+  · లూకా 2:41–52\n\nచదివి ప్రార్థి
+ ంచండి: https://dailywordreflections.org/?d=2026-12-27&r=smk&l=
+ te
+URL:https://dailywordreflections.org/?d=2026-12-27&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: యల్దో తరు
+ వాతి మొదటి ఆదివారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-28-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:రాజు\, ప్రవక్త దావీదు
+DESCRIPTION:యల్దో తరువాతి మొదటి ఆద
+ ివారం తరువాతి సోమవారం · రాజ
+ ు\, ప్రవక్త దావీదు\nహెబ్రీయు
+ లకు 11:32–40 · మత్తయి 22:41–46\n\nచదివి
+  ప్రార్థించండి: https://dailywordreflections.o
+ rg/?d=2026-12-28&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2026-12-28&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: రాజు\, ప్ర
+ వక్త దావీదు
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Yaldo
+DESCRIPTION:యల్దో తరువాతి మొదటి ఆద
+ ివారం తరువాతి మంగళవారం\nరో
+ మీయులకు 11:25–32 · మత్తయి 15:1–9\n\nచ
+ దివి ప్రార్థించండి: https://dailywordr
+ eflections.org/?d=2026-12-29&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2026-12-29&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: Yaldo
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Yaldo
+DESCRIPTION:యల్దో తరువాతి మొదటి ఆద
+ ివారం తరువాతి బుధవారం\nరోమ
+ ీయులకు 15:7–13 · మత్తయి 2:19–23\n\nచద
+ ివి ప్రార్థించండి: https://dailywordrefl
+ ections.org/?d=2026-12-30&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2026-12-30&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: Yaldo
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:సంవత్సరపు చివరి రోజు
+DESCRIPTION:యల్దో తరువాతి మొదటి ఆద
+ ివారం తరువాతి గురువారం · సం
+ వత్సరపు చివరి రోజు\nరోమీయు
+ లకు 15:14–21 · లూకా 13:6–9\n\nచదివి ప్
+ రార్థించండి: https://dailywordreflections.org/?d=2
+ 026-12-31&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2026-12-31&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: సంవత్సరప
+ ు చివరి రోజు
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-01-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:మన ప్రభువుకు నామకరణం · న
+ ూతన సంవత్సర దినం
+DESCRIPTION:మన ప్రభువుకు నామకరణం · 
+ నూతన సంవత్సర దినం\nఎఫెసీయు
+ లకు 4:17–24 · లూకా 2:21–24\n\nచదివి ప్
+ రార్థించండి: https://dailywordreflections.org/?d=2
+ 027-01-01&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-01-01&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: మన ప్రభువ
+ ుకు నామకరణం · నూతన సంవత్సర 
+ దినం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-02-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:ఏకాంతవాసి మార్ మకారియోస
+ ్
+DESCRIPTION:నూతన సంవత్సరం తరువాతి 
+ శనివారం · ఏకాంతవాసి మార్ మక
+ ారియోస్\n2 తిమోతికి 2:21–26 · యోహ
+ ాను 3:1–14\n\nచదివి ప్రార్థించం
+ డి: https://dailywordreflections.org/?d=2027-01-02&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-01-02&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: ఏకాంతవాస
+ ి మార్ మకారియోస్
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-03-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:యల్దో తరువాతి రెండవ ఆది
+ వారం
+DESCRIPTION:యల్దో తరువాతి రెండవ ఆద
+ ివారం\nలూకా 3:7–14 · ఆదికాండము 37
+ :1–4 · 1 సమూయేలు 2:18–21 · కీర్తన 45:1
+ –17 · యెషయా 40:25–31 · 1 యోహాను 3:19–24 ·
+  హెబ్రీయులకు 11:23–31 · యోహాను 1:29
+ –34\n\nచదివి ప్రార్థించండి: https:
+ //dailywordreflections.org/?d=2027-01-03&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-01-03&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: యల్దో తరు
+ వాతి రెండవ ఆదివారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-04-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Yaldo
+DESCRIPTION:యల్దో తరువాతి రెండవ ఆద
+ ివారం తరువాతి సోమవారం\nహెబ
+ ్రీయులకు 11:4–7 · మత్తయి 5:1–12\n\nచ
+ దివి ప్రార్థించండి: https://dailywordr
+ eflections.org/?d=2027-01-04&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-01-04&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: Yaldo
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-05-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:దెన్హో పండుగ ముందు రోజు
+DESCRIPTION:యల్దో తరువాతి రెండవ ఆద
+ ివారం తరువాతి మంగళవారం · దె
+ న్హో పండుగ ముందు రోజు\nఎఫెస
+ ీయులకు 4:7–16 · లూకా 12:22–28\n\nచదివ
+ ి ప్రార్థించండి: https://dailywordreflection
+ s.org/?d=2027-01-05&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-01-05&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: దెన్హో పం
+ డుగ ముందు రోజు
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-06-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:దెన్హో · మన ప్రభువు జ్ఞా
+ నస్నానం
+DESCRIPTION:దెన్హో · మన ప్రభువు జ్ఞ
+ ానస్నానం\nమార్కు 1:1–11 · ఆదికా
+ ండము 24:10–20 · 2 రాజులు 3:21–27 · యెహ
+ ెజ్కేలు 47:1–12 · యెషయా 12:1–6 · అపొ
+ స్తలుల కార్యములు 19:1–7 · తీతు 
+ 2:11–3:9 · మత్తయి 3:13–17\n\nచదివి ప్ర
+ ార్థించండి: https://dailywordreflections.org/?d=2027
+ -01-06&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-01-06&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: దెన్హో · మ
+ న ప్రభువు జ్ఞానస్నానం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-07-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:బప్తిస్త పునీత యోహాను స
+ ్తుతి
+DESCRIPTION:దెన్హో తరువాతి గురువా
+ రం · బప్తిస్త పునీత యోహాను 
+ స్తుతి\nఎఫెసీయులకు 3:1–7 · లూక
+ ా 7:24–29\n\nచదివి ప్రార్థించండి
+ : https://dailywordreflections.org/?d=2027-01-07&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-01-07&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: బప్తిస్త 
+ పునీత యోహాను స్తుతి
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-08-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:ప్రథమ హతసాక్షి మార్ స్త
+ ెఫానోస్
+DESCRIPTION:దెన్హో తరువాతి శుక్రవ
+ ారం · ప్రథమ హతసాక్షి మార్ స
+ ్తెఫానోస్\nఅపొస్తలుల కార్య
+ ములు 7:54–60 · 1 కొరింథీయులకు 16:15
+ –18 · మత్తయి 23:34–36\n\nచదివి ప్రా
+ ర్థించండి: https://dailywordreflections.org/?d=2027-01
+ -08&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-01-08&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: ప్రథమ హతస
+ ాక్షి మార్ స్తెఫానోస్
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-09-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Denho and the Sundays after Denho
+DESCRIPTION:దెన్హో తరువాతి శనివార
+ ం\nరోమీయులకు 3:1–8 · మార్కు 7:1–8\n
+ \nచదివి ప్రార్థించండి: https://daily
+ wordreflections.org/?d=2027-01-09&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-01-09&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: Denho and the Sundays aft
+ er Denho
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-10-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:దెన్హో తరువాతి మొదటి ఆద
+ ివారం
+DESCRIPTION:దెన్హో తరువాతి మొదటి ఆ
+ దివారం\nమార్కు 1:14–20 · ఆదికాం
+ డము 30:25–43 · నిర్గమకాండము 3:1–15 ·
+  కీర్తన 147:1–11 · యెషయా 49:7–13 · అపొ
+ స్తలుల కార్యములు 2:37–47 · ఎఫెస
+ ీయులకు 1:3–14 · మత్తయి 4:12–22\n\nచది
+ వి ప్రార్థించండి: https://dailywordreflect
+ ions.org/?d=2027-01-10&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-01-10&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: దెన్హో తర
+ ువాతి మొదటి ఆదివారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-11-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:మఠాధిపతి మార్ తెవోదోసియ
+ ోస్
+DESCRIPTION:దెన్హో తరువాతి మొదటి ఆ
+ దివారం తరువాతి సోమవారం · మఠ
+ ాధిపతి మార్ తెవోదోసియోస్\n2 
+ కొరింథీయులకు 1:3–11 · యోహాను 3:31
+ –36\n\nచదివి ప్రార్థించండి: https:
+ //dailywordreflections.org/?d=2027-01-11&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-01-11&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: మఠాధిపతి 
+ మార్ తెవోదోసియోస్
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-12-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Denho and the Sundays after Denho
+DESCRIPTION:దెన్హో తరువాతి మొదటి ఆ
+ దివారం తరువాతి మంగళవారం\n2 క
+ ొరింథీయులకు 4:1–6 · మత్తయి 12:9–1
+ 4\n\nచదివి ప్రార్థించండి: https://da
+ ilywordreflections.org/?d=2027-01-12&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-01-12&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: Denho and the Sundays aft
+ er Denho
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-13-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Denho and the Sundays after Denho
+DESCRIPTION:దెన్హో తరువాతి మొదటి ఆ
+ దివారం తరువాతి బుధవారం\n1 తి
+ మోతికి 2:1–7 · మత్తయి 7:1–6\n\nచదివ
+ ి ప్రార్థించండి: https://dailywordreflection
+ s.org/?d=2027-01-13&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-01-13&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: Denho and the Sundays aft
+ er Denho
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-14-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:సీనాయి నలుగురు హతసాక్షు
+ లు\; పునీత దేవసహాయం
+DESCRIPTION:దెన్హో తరువాతి మొదటి ఆ
+ దివారం తరువాతి గురువారం · స
+ ీనాయి నలుగురు హతసాక్షులు\; 
+ పునీత దేవసహాయం\nరోమీయులకు 3:
+ 21–26 · లూకా 12:4–7\n\nచదివి ప్రార్
+ థించండి: https://dailywordreflections.org/?d=2027-01-14&r=
+ smk&l=te
+URL:https://dailywordreflections.org/?d=2027-01-14&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: సీనాయి నల
+ ుగురు హతసాక్షులు\; పునీత దే
+ వసహాయం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-15-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:విత్తనాల కొరకు దేవుని త
+ ల్లి మరియమ్మ స్మరణ
+DESCRIPTION:దెన్హో తరువాతి మొదటి ఆ
+ దివారం తరువాతి శుక్రవారం · 
+ విత్తనాల కొరకు దేవుని తల్ల
+ ి మరియమ్మ స్మరణ\n2 కొరింథీయు
+ లకు 9:6–11 · లూకా 2:15–19\n\nచదివి ప్
+ రార్థించండి: https://dailywordreflections.org/?d=2
+ 027-01-15&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-01-15&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: విత్తనాల 
+ కొరకు దేవుని తల్లి మరియమ్మ
+  స్మరణ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-16-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:పునీత పేతురు సంకెళ్ళు
+DESCRIPTION:దెన్హో తరువాతి మొదటి ఆ
+ దివారం తరువాతి శనివారం · పు
+ నీత పేతురు సంకెళ్ళు\nహెబ్ర
+ ీయులకు 13:7–16 · మత్తయి 24:45–51\n\nచద
+ ివి ప్రార్థించండి: https://dailywordrefl
+ ections.org/?d=2027-01-16&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-01-16&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పునీత పేత
+ ురు సంకెళ్ళు
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-17-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:దెన్హో తరువాతి రెండవ ఆద
+ ివారం
+DESCRIPTION:దెన్హో తరువాతి రెండవ ఆ
+ దివారం\nలూకా 4:14–15 · లేవీయకాం
+ డము 22:26–33 · సామెతలు 8:22–36 · మీకా 
+ 5:1–8 · యెషయా 51:1–8 · 1 పేతురు 1:13–25 ·
+  రోమీయులకు 3:1–8 · యోహాను 1:43–51\n\n
+ చదివి ప్రార్థించండి: https://dailywo
+ rdreflections.org/?d=2027-01-17&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-01-17&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: దెన్హో తర
+ ువాతి రెండవ ఆదివారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-18-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:నీనెవె ఉపవాసం మొదటి రోజ
+ ు
+DESCRIPTION:దెన్హో తరువాతి రెండవ ఆ
+ దివారం తరువాతి సోమవారం · నీ
+ నెవె ఉపవాసం మొదటి రోజు\nJonah 1:1
+ –7 · ఫిలిప్పీయులు 2:1–11 · మత్తయ
+ ి 12:38–42\n\nచదివి ప్రార్థించండ
+ ి: https://dailywordreflections.org/?d=2027-01-18&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-01-18&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: నీనెవె ఉప
+ వాసం మొదటి రోజు
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-19-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:నీనెవె ఉపవాసం రెండవ రోజ
+ ు · మార్ మకారియోస్
+DESCRIPTION:దెన్హో తరువాతి రెండవ ఆ
+ దివారం తరువాతి మంగళవారం · న
+ ీనెవె ఉపవాసం రెండవ రోజు · మ
+ ార్ మకారియోస్\nJonah 3:1–10 · రోమీయ
+ ులకు 12:9–15 · మత్తయి 24:37–44\n\nచదివ
+ ి ప్రార్థించండి: https://dailywordreflection
+ s.org/?d=2027-01-19&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-01-19&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: నీనెవె ఉప
+ వాసం రెండవ రోజు · మార్ మకార
+ ియోస్
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-20-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:నీనెవె ఉపవాసం మూడవ రోజు 
+ · పునీత సెబాస్టియన్
+DESCRIPTION:దెన్హో తరువాతి రెండవ ఆ
+ దివారం తరువాతి బుధవారం · నీ
+ నెవె ఉపవాసం మూడవ రోజు · పున
+ ీత సెబాస్టియన్\nJonah 2:1–10 · 1 Thessaloni
+ ans 5:1–11 · లూకా 13:1–5\n\nచదివి ప్రార
+ ్థించండి: https://dailywordreflections.org/?d=2027-01-20
+ &r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-01-20&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: నీనెవె ఉప
+ వాసం మూడవ రోజు · పునీత సెబా
+ స్టియన్
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-21-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:నీనెవె ఉపవాస ముగింపు · ప
+ ునీత ఆగ్నెస్
+DESCRIPTION:దెన్హో తరువాతి రెండవ ఆ
+ దివారం తరువాతి గురువారం · న
+ ీనెవె ఉపవాస ముగింపు · పునీత
+  ఆగ్నెస్\nలూకా 12:54–59 · ఆదికాండ
+ ము 18:22–33\; Joshua 7:6–13 · Jonah 4:1–11 · కీర్త
+ న 13 · అపొస్తలుల కార్యములు 9:1–
+ 9 · గలతీయులకు 1:13–24 · లూకా 11:29–32\n\
+ nచదివి ప్రార్థించండి: https://dailyw
+ ordreflections.org/?d=2027-01-21&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-01-21&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: నీనెవె ఉప
+ వాస ముగింపు · పునీత ఆగ్నెస్
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-22-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:అపొస్తలుడు మార్ తిమోతియ
+ ోస్
+DESCRIPTION:దెన్హో తరువాతి రెండవ ఆ
+ దివారం తరువాతి శుక్రవారం · 
+ అపొస్తలుడు మార్ తిమోతియోస
+ ్\n1 తిమోతికి 6:11–16 · మత్తయి 5:17–2
+ 0\n\nచదివి ప్రార్థించండి: https://da
+ ilywordreflections.org/?d=2027-01-22&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-01-22&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: అపొస్తలు
+ డు మార్ తిమోతియోస్
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-23-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Denho and the Sundays after Denho
+DESCRIPTION:దెన్హో తరువాతి రెండవ ఆ
+ దివారం తరువాతి శనివారం\nహె
+ బ్రీయులకు 8:1–6 · మత్తయి 9:32–34\n\n
+ చదివి ప్రార్థించండి: https://dailywo
+ rdreflections.org/?d=2027-01-23&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-01-23&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: Denho and the Sundays aft
+ er Denho
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-24-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:కోహ్నే ఆదివారం · మరణించి
+ న యాజకుల స్మరణ
+DESCRIPTION:కోహ్నే ఆదివారం · మరణిం
+ చిన యాజకుల స్మరణ\nలూకా 19:11–27 ·
+  సంఖ్యాకాండము 20:22–29 · యెహోషు
+ వ 24:29–33 · సీరాకు 45:15–22 · యెషయా 65:13
+ –16 · అపొస్తలుల కార్యములు 20:25
+ –38 · హెబ్రీయులకు 13:7–16 · మత్తయ
+ ి 24:45–51\n\nచదివి ప్రార్థించండ
+ ి: https://dailywordreflections.org/?d=2027-01-24&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-01-24&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: కోహ్నే ఆద
+ ివారం · మరణించిన యాజకుల స్మ
+ రణ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-25-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:పునీత పౌలు పరివర్తన
+DESCRIPTION:కోహ్నే ఆదివారం తరువాత
+ ి సోమవారం · పునీత పౌలు పరివ
+ ర్తన\nఅపొస్తలుల కార్యములు 9:
+ 1–9 · గలతీయులకు 1:13–24 · యోహాను 17:
+ 20–23\n\nచదివి ప్రార్థించండి: http
+ s://dailywordreflections.org/?d=2027-01-25&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-01-25&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పునీత పౌల
+ ు పరివర్తన
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-26-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:భారత గణతంత్ర దినోత్సవం
+DESCRIPTION:కోహ్నే ఆదివారం తరువాత
+ ి మంగళవారం · భారత గణతంత్ర ద
+ ినోత్సవం\n2 కొరింథీయులకు 3:1–5
+  · మత్తయి 22:15–22\n\nచదివి ప్రార్
+ థించండి: https://dailywordreflections.org/?d=2027-01-26&r=
+ smk&l=te
+URL:https://dailywordreflections.org/?d=2027-01-26&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: భారత గణతం
+ త్ర దినోత్సవం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-27-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Denho and the Sundays after Denho
+DESCRIPTION:కోహ్నే ఆదివారం తరువాత
+ ి బుధవారం\nఎఫెసీయులకు 5:22–33 · 
+ మత్తయి 5:31–32\n\nచదివి ప్రార్థి
+ ంచండి: https://dailywordreflections.org/?d=2027-01-27&r=smk&l=
+ te
+URL:https://dailywordreflections.org/?d=2027-01-27&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: Denho and the Sundays aft
+ er Denho
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-28-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:పునీత థామస్ అక్వినాస్
+DESCRIPTION:కోహ్నే ఆదివారం తరువాత
+ ి గురువారం · పునీత థామస్ అక
+ ్వినాస్\nహెబ్రీయులకు 13:7–16 · 
+ యోహాను 14:1–6\n\nచదివి ప్రార్థి
+ ంచండి: https://dailywordreflections.org/?d=2027-01-28&r=smk&l=
+ te
+URL:https://dailywordreflections.org/?d=2027-01-28&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పునీత థామ
+ స్ అక్వినాస్
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-29-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:అంతియోకయ మార్ ఇగ్నాతియో
+ స్ నూరోనో
+DESCRIPTION:కోహ్నే ఆదివారం తరువాత
+ ి శుక్రవారం · అంతియోకయ మార్
+  ఇగ్నాతియోస్ నూరోనో\nరోమీయ
+ ులకు 12:1–8 · యోహాను 12:20–26\n\nచదివ
+ ి ప్రార్థించండి: https://dailywordreflection
+ s.org/?d=2027-01-29&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-01-29&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: అంతియోకయ 
+ మార్ ఇగ్నాతియోస్ నూరోనో
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-30-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:పారశీక జ్ఞాని మార్ యాకో
+ బ్ అఫ్రహాత్
+DESCRIPTION:కోహ్నే ఆదివారం తరువాత
+ ి శనివారం · పారశీక జ్ఞాని మ
+ ార్ యాకోబ్ అఫ్రహాత్\n2 కొరిం
+ థీయులకు 13:5–8 · మత్తయి 12:33–37\n\nచ
+ దివి ప్రార్థించండి: https://dailywordr
+ eflections.org/?d=2027-01-30&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-01-30&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పారశీక జ్
+ ఞాని మార్ యాకోబ్ అఫ్రహాత్
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-31-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:అనీదే ఆదివారం · మరణించిన
+  విశ్వాసుల స్మరణ
+DESCRIPTION:అనీదే ఆదివారం · మరణించ
+ ిన విశ్వాసుల స్మరణ\nమత్తయి 2
+ 5:31–46 · ఆదికాండము 49:29–33 · 2 Maccabees 12:38
+ –45 · సీరాకు 41:1–4 · యెషయా 38:9–22 · 2 P
+ eter 3:8–13 · 1 Thessalonians 4:13–18 · యోహాను 5:19–
+ 29\n\nచదివి ప్రార్థించండి: https://d
+ ailywordreflections.org/?d=2027-01-31&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-01-31&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: అనీదే ఆది
+ వారం · మరణించిన విశ్వాసుల స
+ ్మరణ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-01-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Denho and the Sundays after Denho
+DESCRIPTION:అనీదే ఆదివారం తరువాతి 
+ సోమవారం\nకొలొస్సయులకు 1:9–14 · 
+ మత్తయి 6:9–15\n\nచదివి ప్రార్థి
+ ంచండి: https://dailywordreflections.org/?d=2027-02-01&r=smk&l=
+ te
+URL:https://dailywordreflections.org/?d=2027-02-01&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: Denho and the Sundays aft
+ er Denho
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-02-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:మయల్తో · మన ప్రభువు దేవా
+ లయ ప్రవేశం
+DESCRIPTION:మయల్తో · మన ప్రభువు దేవ
+ ాలయ ప్రవేశం\nలూకా 2:22–35 · లేవీ
+ యకాండము 12:1–8 · లేవీయకాండము 22:1
+ 7–25 · 2 Samuel 5:1–5 · యెషయా 11:1–9 · అపొస
+ ్తలుల కార్యములు 24:14–21 · హెబ్
+ రీయులకు 9:11–14 · లూకా 2:22–24\n\nచది
+ వి ప్రార్థించండి: https://dailywordreflect
+ ions.org/?d=2027-02-02&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-02-02&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: మయల్తో · మ
+ న ప్రభువు దేవాలయ ప్రవేశం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-03-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:మార్ షిమ్ఓన్\, మోర్త్ హన్
+ నా
+DESCRIPTION:అనీదే ఆదివారం తరువాతి 
+ బుధవారం · మార్ షిమ్ఓన్\, మోర
+ ్త్ హన్నా\nఎఫెసీయులకు 3:14–21 · 
+ లూకా 2:25–38\n\nచదివి ప్రార్థించ
+ ండి: https://dailywordreflections.org/?d=2027-02-03&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-02-03&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: మార్ షిమ్
+ ఓన్\, మోర్త్ హన్నా
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-04-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:పునీత జాన్ డి బ్రిట్టో
+DESCRIPTION:అనీదే ఆదివారం తరువాతి 
+ గురువారం · పునీత జాన్ డి బ్
+ రిట్టో\nరోమీయులకు 1:13–17 · మత్
+ తయి 7:13–14\n\nచదివి ప్రార్థించం
+ డి: https://dailywordreflections.org/?d=2027-02-04&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-02-04&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పునీత జాన
+ ్ డి బ్రిట్టో
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-05-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Denho and the Sundays after Denho
+DESCRIPTION:అనీదే ఆదివారం తరువాతి 
+ శుక్రవారం\n1 కొరింథీయులకు 10:1
+ –13 · యోహాను 15:18–25\n\nచదివి ప్రా
+ ర్థించండి: https://dailywordreflections.org/?d=2027-02
+ -05&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-02-05&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: Denho and the Sundays aft
+ er Denho
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-06-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Denho and the Sundays after Denho
+DESCRIPTION:అనీదే ఆదివారం తరువాతి 
+ శనివారం\n1 తిమోతికి 6:17–21 · లూక
+ ా 12:16–21\n\nచదివి ప్రార్థించండ
+ ి: https://dailywordreflections.org/?d=2027-02-06&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-02-06&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: Denho and the Sundays aft
+ er Denho
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-07-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:కోథినే ఆదివారం · మహా ఉపవ
+ ాసం మొదటి ఆదివారం
+DESCRIPTION:కోథినే ఆదివారం · మహా ఉప
+ వాసం మొదటి ఆదివారం\nయోహాను 1
+ 0:22–30 · ఆదికాండము 9:12–17 · నిర్గమ
+ కాండము 20:7–22 · Joel 2:12–20 · యెషయా 58:6
+ –14 · అపొస్తలుల కార్యములు 11:19
+ –26 · కొలొస్సయులకు 3:5–17 · యోహా
+ ను 2:1–11\n\nచదివి ప్రార్థించండ
+ ి: https://dailywordreflections.org/?d=2027-02-07&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-02-07&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: కోథినే ఆద
+ ివారం · మహా ఉపవాసం మొదటి ఆద
+ ివారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-08-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:షుబ్కోనో
+DESCRIPTION:మహా ఉపవాసం మొదటి వారం స
+ ోమవారం · షుబ్కోనో\nఆదికాండమ
+ ు 15:1–6 · ఎఫెసీయులకు 4:25–32 · మత్త
+ యి 4:1–11\n\nచదివి ప్రార్థించండ
+ ి: https://dailywordreflections.org/?d=2027-02-08&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-02-08&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: షుబ్కోనో
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-09-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:The Great Fast (Valiya Nombu)
+DESCRIPTION:మహా ఉపవాసం మొదటి వారం మ
+ ంగళవారం\nఆదికాండము 15:7–16 · రో
+ మీయులకు 8:1–11 · యోహాను 10:11–16\n\nచ
+ దివి ప్రార్థించండి: https://dailywordr
+ eflections.org/?d=2027-02-09&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-02-09&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: The Great Fast (Valiya No
+ mbu)
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-10-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:సీరో-మలంకర మేజర్ ఆర్కిఎ
+ పిస్కోపల్ శ్రీసభ వార్షికో
+ త్సవం
+DESCRIPTION:మహా ఉపవాసం మొదటి వారం బ
+ ుధవారం · సీరో-మలంకర మేజర్ ఆ
+ ర్కిఎపిస్కోపల్ శ్రీసభ వార
+ ్షికోత్సవం\nఆదికాండము 15:17–21 
+ · ఫిలిప్పీయులు 3:12–14 · లూకా 9:18
+ –20\n\nచదివి ప్రార్థించండి: https:
+ //dailywordreflections.org/?d=2027-02-10&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-02-10&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: సీరో-మలంక
+ ర మేజర్ ఆర్కిఎపిస్కోపల్ శ్
+ రీసభ వార్షికోత్సవం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-11-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:లూర్దు మాత
+DESCRIPTION:మహా ఉపవాసం మొదటి వారం గ
+ ురువారం · లూర్దు మాత\nఆదికా
+ ండము 16:1–6 · కొలొస్సయులకు 3:1–4 ·
+  లూకా 1:46–55\n\nచదివి ప్రార్థిం
+ చండి: https://dailywordreflections.org/?d=2027-02-11&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-02-11&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: లూర్దు మా
+ త
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-12-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:The Great Fast (Valiya Nombu)
+DESCRIPTION:మహా ఉపవాసం మొదటి వారం శ
+ ుక్రవారం\nఆదికాండము 16:7–16 · ర
+ ోమీయులకు 2:12–16 · లూకా 12:8–12\n\nచద
+ ివి ప్రార్థించండి: https://dailywordrefl
+ ections.org/?d=2027-02-12&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-02-12&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: The Great Fast (Valiya No
+ mbu)
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-13-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:మార్ అప్రేం\, మార్ తెయోదో
+ ర్\; ప్రవక్త హగ్గయి
+DESCRIPTION:మహా ఉపవాసం మొదటి వారం శ
+ నివారం · మార్ అప్రేం\, మార్ త
+ ెయోదోర్\; ప్రవక్త హగ్గయి\nఆద
+ ికాండము 17:1–8 · హెబ్రీయులకు 4:12
+ –14 · మత్తయి 7:21–28\n\nచదివి ప్రార
+ ్థించండి: https://dailywordreflections.org/?d=2027-02-13
+ &r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-02-13&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: మార్ అప్ర
+ ేం\, మార్ తెయోదోర్\; ప్రవక్త 
+ హగ్గయి
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-14-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:గర్బో ఆదివారం · కుష్ఠరోగ
+ ి స్వస్థత
+DESCRIPTION:గర్బో ఆదివారం · కుష్ఠర
+ ోగి స్వస్థత\nమత్తయి 8:1–4 · ఆది
+ కాండము 7:6–16 · 2 రాజులు 5:1–14 · యి
+ ర్మీయా 50:4–7 · యెషయా 33:2–9 · అపొస
+ ్తలుల కార్యములు 9:20–25 · రోమీయ
+ ులకు 3:27–4:3 · లూకా 5:12–16\n\nచదివి ప
+ ్రార్థించండి: https://dailywordreflections.org/?
+ d=2027-02-14&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-02-14&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: గర్బో ఆది
+ వారం · కుష్ఠరోగి స్వస్థత
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-15-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:The Great Fast (Valiya Nombu)
+DESCRIPTION:మహా ఉపవాసం రెండవ వారం స
+ ోమవారం\nఆదికాండము 17:9–14 · కొల
+ ొస్సయులకు 4:1–6 · మత్తయి 6:25–34\n\n
+ చదివి ప్రార్థించండి: https://dailywo
+ rdreflections.org/?d=2027-02-15&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-02-15&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: The Great Fast (Valiya No
+ mbu)
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-16-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:The Great Fast (Valiya Nombu)
+DESCRIPTION:మహా ఉపవాసం రెండవ వారం మ
+ ంగళవారం\nఆదికాండము 17:15–22 · ఎఫ
+ ెసీయులకు 2:1–10 · మత్తయి 7:15–20\n\nచ
+ దివి ప్రార్థించండి: https://dailywordr
+ eflections.org/?d=2027-02-16&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-02-16&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: The Great Fast (Valiya No
+ mbu)
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-17-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:The Great Fast (Valiya Nombu)
+DESCRIPTION:మహా ఉపవాసం రెండవ వారం బ
+ ుధవారం\nఆదికాండము 17:23–27 · కొల
+ ొస్సయులకు 2:1–5 · మత్తయి 8:18–22\n\n
+ చదివి ప్రార్థించండి: https://dailywo
+ rdreflections.org/?d=2027-02-17&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-02-17&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: The Great Fast (Valiya No
+ mbu)
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-18-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:The Great Fast (Valiya Nombu)
+DESCRIPTION:మహా ఉపవాసం రెండవ వారం గ
+ ురువారం\nఆదికాండము 18:1–8 · 2 కొ
+ రింథీయులకు 6:14–18 · మత్తయి 22:1–14
+ \n\nచదివి ప్రార్థించండి: https://dai
+ lywordreflections.org/?d=2027-02-18&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-02-18&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: The Great Fast (Valiya No
+ mbu)
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-19-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:మార్ ఇస్హాక్
+DESCRIPTION:మహా ఉపవాసం రెండవ వారం శ
+ ుక్రవారం · మార్ ఇస్హాక్\nఆద
+ ికాండము 18:9–15 · ఫిలిప్పీయులు 
+ 3:8–11 · యోహాను 10:27–30\n\nచదివి ప్ర
+ ార్థించండి: https://dailywordreflections.org/?d=2027
+ -02-19&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-02-19&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: మార్ ఇస్హ
+ ాక్
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-20-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:The Great Fast (Valiya Nombu)
+DESCRIPTION:మహా ఉపవాసం రెండవ వారం శ
+ నివారం\nఆదికాండము 18:16–21 · తీత
+ ు 3:1–7 · లూకా 12:32–34\n\nచదివి ప్రా
+ ర్థించండి: https://dailywordreflections.org/?d=2027-02
+ -20&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-02-20&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: The Great Fast (Valiya No
+ mbu)
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-21-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:మ్షారియో ఆదివారం · పక్షవ
+ ాతరోగి స్వస్థత
+DESCRIPTION:మ్షారియో ఆదివారం · పక్
+ షవాతరోగి స్వస్థత\nలూకా 5:17–26 
+ · ద్వితీయోపదేశకాండము 31:19–30 · 
+ సీరాకు 9:10–18 · యెహెజ్కేలు 33:23–3
+ 3 · యెషయా 5:18–25 · అపొస్తలుల కార
+ ్యములు 5:12–16 · రోమీయులకు 5:1–11 · 
+ మార్కు 2:1–12\n\nచదివి ప్రార్థి
+ ంచండి: https://dailywordreflections.org/?d=2027-02-21&r=smk&l=
+ te
+URL:https://dailywordreflections.org/?d=2027-02-21&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: మ్షారియో 
+ ఆదివారం · పక్షవాతరోగి స్వస
+ ్థత
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-22-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:అంతియొకయలో పునీత పేతురు
+  పీఠం
+DESCRIPTION:మహా ఉపవాసం మూడవ వారం సో
+ మవారం · అంతియొకయలో పునీత పే
+ తురు పీఠం\nఆదికాండము 18:22–33 · హ
+ ెబ్రీయులకు 13:7–16 · మత్తయి 24:45–5
+ 1\n\nచదివి ప్రార్థించండి: https://da
+ ilywordreflections.org/?d=2027-02-22&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-02-22&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: అంతియొకయ
+ లో పునీత పేతురు పీఠం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-23-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:స్మిర్నా పునీత పోలికార్
+ ప్
+DESCRIPTION:మహా ఉపవాసం మూడవ వారం మం
+ గళవారం · స్మిర్నా పునీత పోల
+ ికార్ప్\nఆదికాండము 19:1–11 · రో
+ మీయులకు 5:1–5 · మత్తయి 11:28–30\n\nచద
+ ివి ప్రార్థించండి: https://dailywordrefl
+ ections.org/?d=2027-02-23&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-02-23&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: స్మిర్నా 
+ పునీత పోలికార్ప్
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-24-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:బప్తిస్త పునీత యోహాను శ
+ ిరస్సు కనుగొనబడుట
+DESCRIPTION:మహా ఉపవాసం మూడవ వారం బు
+ ధవారం · బప్తిస్త పునీత యోహా
+ ను శిరస్సు కనుగొనబడుట\nఆది
+ కాండము 19:12–22 · రోమీయులకు 3:10–20 
+ · మత్తయి 14:1–12\n\nచదివి ప్రార్థ
+ ించండి: https://dailywordreflections.org/?d=2027-02-24&r=smk
+ &l=te
+URL:https://dailywordreflections.org/?d=2027-02-24&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: బప్తిస్త 
+ పునీత యోహాను శిరస్సు కనుగొ
+ నబడుట
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-25-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:ధన్య రాణి మరియా
+DESCRIPTION:మహా ఉపవాసం మూడవ వారం గు
+ రువారం · ధన్య రాణి మరియా\nఆద
+ ికాండము 19:23–29 · 2 కొరింథీయులక
+ ు 4:7–15 · మత్తయి 10:16–25\n\nచదివి ప్
+ రార్థించండి: https://dailywordreflections.org/?d=2
+ 027-02-25&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-02-25&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: ధన్య రాణి
+  మరియా
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-26-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:The Great Fast (Valiya Nombu)
+DESCRIPTION:మహా ఉపవాసం మూడవ వారం శు
+ క్రవారం\nఆదికాండము 19:30–38 · రో
+ మీయులకు 2:1–11 · మత్తయి 6:5–8\n\nచద
+ ివి ప్రార్థించండి: https://dailywordrefl
+ ections.org/?d=2027-02-26&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-02-26&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: The Great Fast (Valiya No
+ mbu)
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-27-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:The Great Fast (Valiya Nombu)
+DESCRIPTION:మహా ఉపవాసం మూడవ వారం శన
+ ివారం\nఆదికాండము 20:1–7 · రోమీయ
+ ులకు 2:12–16 · లూకా 12:8–12\n\nచదివి ప
+ ్రార్థించండి: https://dailywordreflections.org/?
+ d=2027-02-27&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-02-27&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: The Great Fast (Valiya No
+ mbu)
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-28-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:క్నానోయిథో ఆదివారం · కనా
+ నీయ స్త్రీ
+DESCRIPTION:క్నానోయిథో ఆదివారం · క
+ నానీయ స్త్రీ\nమార్కు 7:24–30 · న
+ ిర్గమకాండము 16:1–12 · 1 సమూయేలు 7
+ :10–17 · సీరాకు 10:6–18 · యెషయా 56:1–7 · 
+ అపొస్తలుల కార్యములు 20:22–32 · 
+ రోమీయులకు 7:13–25 · మత్తయి 15:21–28\n
+ \nచదివి ప్రార్థించండి: https://daily
+ wordreflections.org/?d=2027-02-28&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-02-28&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: క్నానోయి
+ థో ఆదివారం · కనానీయ స్త్రీ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-01-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:The Great Fast (Valiya Nombu)
+DESCRIPTION:మహా ఉపవాసం నాలుగవ వారం 
+ సోమవారం\nఆదికాండము 20:8–18 · 2 Thessa
+ lonians 3:16–18 · మత్తయి 14:22–33\n\nచదివి 
+ ప్రార్థించండి: https://dailywordreflections.or
+ g/?d=2027-03-01&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-03-01&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: The Great Fast (Valiya No
+ mbu)
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-02-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:The Great Fast (Valiya Nombu)
+DESCRIPTION:మహా ఉపవాసం నాలుగవ వారం 
+ మంగళవారం\nఆదికాండము 21:1–8 · గల
+ తీయులకు 3:26–29 · మత్తయి 11:20–24\n\nచ
+ దివి ప్రార్థించండి: https://dailywordr
+ eflections.org/?d=2027-03-02&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-03-02&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: The Great Fast (Valiya No
+ mbu)
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-03-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:ఉపవాస మధ్య దినం · మహా ఉపవ
+ ాసం నాలుగవ వారం బుధవారం · ఉ
+ పవాస మధ్యలో సిలువ మహిమోత్స
+ వం
+DESCRIPTION:ఉపవాస మధ్య దినం · మహా ఉప
+ వాసం నాలుగవ వారం బుధవారం · 
+ ఉపవాస మధ్యలో సిలువ మహిమోత్
+ సవం\nమత్తయి 17:22–27 · సంఖ్యాకాం
+ డము 21:1–9 · 1 సమూయేలు 7:5–9 · కీర్త
+ న 34:1–9 · జెకర్యా 12:6–14 · అపొస్తల
+ ుల కార్యములు 15:22–33 · 1 కొరింథీ
+ యులకు 10:1–13 · యోహాను 3:13–21\n\nచది
+ వి ప్రార్థించండి: https://dailywordreflect
+ ions.org/?d=2027-03-03&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-03-03&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: ఉపవాస మధ్
+ య దినం · మహా ఉపవాసం నాలుగవ వ
+ ారం బుధవారం · ఉపవాస మధ్యలో 
+ సిలువ మహిమోత్సవం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-04-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:The Great Fast (Valiya Nombu)
+DESCRIPTION:మహా ఉపవాసం నాలుగవ వారం 
+ గురువారం\nఆదికాండము 21:9–14 · 1 క
+ ొరింథీయులకు 8:1–6 · మత్తయి 5:43–4
+ 8\n\nచదివి ప్రార్థించండి: https://da
+ ilywordreflections.org/?d=2027-03-04&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-03-04&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: The Great Fast (Valiya No
+ mbu)
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-05-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:మా మేజర్ ఆర్కిబిషప్-కాత
+ ోలికోసు సింహాసనారోహణ వార్
+ షికోత్సవం
+DESCRIPTION:మహా ఉపవాసం నాలుగవ వారం 
+ శుక్రవారం · మా మేజర్ ఆర్కిబ
+ ిషప్-కాతోలికోసు సింహాసనార
+ ోహణ వార్షికోత్సవం\nఆదికాండ
+ ము 21:15–21 · 1 కొరింథీయులకు 16:13–24 
+ · యోహాను 10:14–16\n\nచదివి ప్రార్
+ థించండి: https://dailywordreflections.org/?d=2027-03-05&r=
+ smk&l=te
+URL:https://dailywordreflections.org/?d=2027-03-05&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: మా మేజర్ 
+ ఆర్కిబిషప్-కాతోలికోసు సిం
+ హాసనారోహణ వార్షికోత్సవం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-06-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:The Great Fast (Valiya Nombu)
+DESCRIPTION:మహా ఉపవాసం నాలుగవ వారం 
+ శనివారం\nఆదికాండము 21:22–34 · 1 త
+ ిమోతికి 4:1–5 · లూకా 4:42–44\n\nచదివ
+ ి ప్రార్థించండి: https://dailywordreflection
+ s.org/?d=2027-03-06&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-03-06&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: The Great Fast (Valiya No
+ mbu)
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-07-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:క్పిఫ్తో ఆదివారం · వంగిన
+  స్త్రీ స్వస్థత
+DESCRIPTION:క్పిఫ్తో ఆదివారం · వంగ
+ ిన స్త్రీ స్వస్థత\nలూకా 10:25–37
+  · ఆదికాండము 9:1–7 · సీరాకు 51:1–10 
+ · యిర్మీయా 51:1–9 · యెషయా 50:1–5 · 1 
+ పేతురు 3:8–17 · రోమీయులకు 12:1–15 · 
+ లూకా 13:10–17\n\nచదివి ప్రార్థిం
+ చండి: https://dailywordreflections.org/?d=2027-03-07&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-03-07&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: క్పిఫ్తో 
+ ఆదివారం · వంగిన స్త్రీ స్వస
+ ్థత
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-08-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:The Great Fast (Valiya Nombu)
+DESCRIPTION:మహా ఉపవాసం ఐదవ వారం సోమ
+ వారం\nఆదికాండము 22:1–8 · 1 కొరిం
+ థీయులకు 11:1–10 · లూకా 5:33–39\n\nచది
+ వి ప్రార్థించండి: https://dailywordreflect
+ ions.org/?d=2027-03-08&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-03-08&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: The Great Fast (Valiya No
+ mbu)
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-09-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:సెబాస్తె నలుబది మంది హత
+ సాక్షులు
+DESCRIPTION:మహా ఉపవాసం ఐదవ వారం మంగ
+ ళవారం · సెబాస్తె నలుబది మంద
+ ి హతసాక్షులు\nఆదికాండము 22:9–1
+ 9 · కొలొస్సయులకు 1:24–29 · మార్క
+ ు 8:31–38\n\nచదివి ప్రార్థించండి
+ : https://dailywordreflections.org/?d=2027-03-09&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-03-09&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: సెబాస్తె 
+ నలుబది మంది హతసాక్షులు
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-10-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:The Great Fast (Valiya Nombu)
+DESCRIPTION:మహా ఉపవాసం ఐదవ వారం బుధ
+ వారం\nఆదికాండము 22:20–24 · 1 తిమో
+ తికి 5:17–22 · మత్తయి 15:32–39\n\nచదివ
+ ి ప్రార్థించండి: https://dailywordreflection
+ s.org/?d=2027-03-10&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-03-10&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: The Great Fast (Valiya No
+ mbu)
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-11-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:The Great Fast (Valiya Nombu)
+DESCRIPTION:మహా ఉపవాసం ఐదవ వారం గుర
+ ువారం\nఆదికాండము 23:1–9 · కొలొస
+ ్సయులకు 1:3–6 · మత్తయి 16:1–4\n\nచద
+ ివి ప్రార్థించండి: https://dailywordrefl
+ ections.org/?d=2027-03-11&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-03-11&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: The Great Fast (Valiya No
+ mbu)
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-12-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:The Great Fast (Valiya Nombu)
+DESCRIPTION:మహా ఉపవాసం ఐదవ వారం శుక
+ ్రవారం\nఆదికాండము 23:10–16 · ఎఫె
+ సీయులకు 2:11–22 · మార్కు 8:14–21\n\nచ
+ దివి ప్రార్థించండి: https://dailywordr
+ eflections.org/?d=2027-03-12&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-03-12&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: The Great Fast (Valiya No
+ mbu)
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-13-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:The Great Fast (Valiya Nombu)
+DESCRIPTION:మహా ఉపవాసం ఐదవ వారం శని
+ వారం\nఆదికాండము 23:17–20 · రోమీయ
+ ులకు 3:27–31 · యోహాను 15:11–17\n\nచదివ
+ ి ప్రార్థించండి: https://dailywordreflection
+ s.org/?d=2027-03-13&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-03-13&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: The Great Fast (Valiya No
+ mbu)
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-14-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:సామియో ఆదివారం · గ్రుడ్డ
+ ివాని స్వస్థత
+DESCRIPTION:సామియో ఆదివారం · గ్రుడ
+ ్డివాని స్వస్థత\nమార్కు 10:46–
+ 52 · ద్వితీయోపదేశకాండము 25:13–19 
+ · యోబు 42:1–9 · 1 రాజులు 3:4–15 · యిర
+ ్మీయా 51:10–19 · 1 పేతురు 4:12–19 · రో
+ మీయులకు 14:10–23 · యోహాను 9:1–41\n\nచ
+ దివి ప్రార్థించండి: https://dailywordr
+ eflections.org/?d=2027-03-14&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-03-14&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: సామియో ఆద
+ ివారం · గ్రుడ్డివాని స్వస్
+ థత
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-15-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:The Great Fast (Valiya Nombu)
+DESCRIPTION:మహా ఉపవాసం ఆరవ వారం సోమ
+ వారం\nఆదికాండము 24:1–9 · ఎఫెసీయ
+ ులకు 6:18–20 · మార్కు 11:27–33\n\nచదివ
+ ి ప్రార్థించండి: https://dailywordreflection
+ s.org/?d=2027-03-15&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-03-15&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: The Great Fast (Valiya No
+ mbu)
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-16-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:The Great Fast (Valiya Nombu)
+DESCRIPTION:మహా ఉపవాసం ఆరవ వారం మంగ
+ ళవారం\nఆదికాండము 24:10–14 · కొలొ
+ స్సయులకు 1:24–29 · మార్కు 9:30–32\n\n
+ చదివి ప్రార్థించండి: https://dailywo
+ rdreflections.org/?d=2027-03-16&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-03-16&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: The Great Fast (Valiya No
+ mbu)
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-17-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:పునీత పాట్రిక్
+DESCRIPTION:మహా ఉపవాసం ఆరవ వారం బుధ
+ వారం · పునీత పాట్రిక్\nఆదిక
+ ాండము 24:15–27 · ఎఫెసీయులకు 5:1–4 · 
+ లూకా 4:16–19\n\nచదివి ప్రార్థించ
+ ండి: https://dailywordreflections.org/?d=2027-03-17&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-03-17&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పునీత పాట
+ ్రిక్
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-18-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:యెరూషలేము మార్ కూరిలోస్
+DESCRIPTION:మహా ఉపవాసం ఆరవ వారం గుర
+ ువారం · యెరూషలేము మార్ కూరి
+ లోస్\nఆదికాండము 24:28–41 · కొలొస
+ ్సయులకు 3:12–17 · మత్తయి 5:13–16\n\nచ
+ దివి ప్రార్థించండి: https://dailywordr
+ eflections.org/?d=2027-03-18&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-03-18&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: యెరూషలేమ
+ ు మార్ కూరిలోస్
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-19-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:మార్ యౌసేఫ్ (పునీత యోసేప
+ ు)
+DESCRIPTION:నలుబదవ శుక్రవారం · మార
+ ్ యౌసేఫ్ (పునీత యోసేపు)\nమత్
+ తయి 4:1–11 · ఆదికాండము 3:1–7 · 2 సమూ
+ యేలు 24:18–25 · యిర్మీయా 7:1–7 · యెష
+ యా 58:1–8 · 1 పేతురు 1:13–21 · రోమీయు
+ లకు 14:1–9 · లూకా 4:1–13 · రోమీయులక
+ ు 4:16–18 · మత్తయి 1:18–25\n\nచదివి ప్
+ రార్థించండి: https://dailywordreflections.org/?d=2
+ 027-03-19&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-03-19&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: మార్ యౌసే
+ ఫ్ (పునీత యోసేపు)
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-20-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:లాజరును లేపిన శనివారం
+DESCRIPTION:లాజరు శనివారం · లాజరున
+ ు లేపిన శనివారం\nఆదికాండము 2
+ 4:50–61 · 1 కొరింథీయులకు 15:20–28 · యో
+ హాను 11:28–44\n\nచదివి ప్రార్థిం
+ చండి: https://dailywordreflections.org/?d=2027-03-20&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-03-20&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: లాజరును ల
+ ేపిన శనివారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-21-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:హోసన్నా ఆదివారం · ప్రభువ
+ ు యెరూషలేము ప్రవేశం
+DESCRIPTION:హోసన్నా ఆదివారం · ప్రభ
+ ువు యెరూషలేము ప్రవేశం\nలూక
+ ా 19:28–40 · ఆదికాండము 49:8–15 · 2 సమూ
+ యేలు 6:1–7 · సామెతలు 16:13–25 · జెకర
+ ్యా 9:8–17 · ప్రకటన 7:9–12 · రోమీయు
+ లకు 11:17–24 · యోహాను 12:12–19\n\nచదివి
+  ప్రార్థించండి: https://dailywordreflections.o
+ rg/?d=2027-03-21&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-03-21&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: హోసన్నా ఆ
+ దివారం · ప్రభువు యెరూషలేము 
+ ప్రవేశం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-22-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:శ్రమల వారం సోమవారం
+DESCRIPTION:హాషా సోమవారం · శ్రమల వా
+ రం సోమవారం\nయెషయా 28:5–13 · హెబ్
+ రీయులకు 1:10–14 · మత్తయి 21:23–27\n\nచ
+ దివి ప్రార్థించండి: https://dailywordr
+ eflections.org/?d=2027-03-22&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-03-22&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: శ్రమల వార
+ ం సోమవారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-23-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:శ్రమల వారం మంగళవారం
+DESCRIPTION:హాషా మంగళవారం · శ్రమల వ
+ ారం మంగళవారం\nద్వితీయోపదేశ
+ కాండము 31:14–30 · హెబ్రీయులకు 4:1
+ –5 · యోహాను 12:27–36\n\nచదివి ప్రార
+ ్థించండి: https://dailywordreflections.org/?d=2027-03-23
+ &r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-03-23&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: శ్రమల వార
+ ం మంగళవారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-24-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:శ్రమల వారం బుధవారం
+DESCRIPTION:హాషా బుధవారం · శ్రమల వా
+ రం బుధవారం\nయెహెజ్కేలు 21:28–32 
+ · హెబ్రీయులకు 9:23–28 · మత్తయి 26:
+ 14–16\n\nచదివి ప్రార్థించండి: http
+ s://dailywordreflections.org/?d=2027-03-24&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-03-24&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: శ్రమల వార
+ ం బుధవారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-25-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:పెసహా · ప్రభువు రాత్రి భ
+ ోజనము
+DESCRIPTION:పెసహా · ప్రభువు రాత్రి 
+ భోజనము\nయోహాను 7:37–53 · నిర్గమ
+ కాండము 12:1–11 · లేవీయకాండము 16:3
+ –10 · సామెతలు 1:10–19 · యెషయా 24:16–23 
+ · ప్రకటన 19:5–16 · 1 కొరింథీయులక
+ ు 11:23–34 · లూకా 22:14–30\n\nచదివి ప్ర
+ ార్థించండి: https://dailywordreflections.org/?d=2027
+ -03-25&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-03-25&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పెసహా · ప్
+ రభువు రాత్రి భోజనము
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-26-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:మన ప్రభువు శ్రమలు\, మరణము
+DESCRIPTION:మంచి శుక్రవారం · మన ప్ర
+ భువు శ్రమలు\, మరణము\nమంచి శు
+ క్రవారం ఘడియల పఠనములు · మత్
+ తయి 26–27\; మార్కు 14–15\; లూకా 22–23\; 
+ యోహాను 18–19\n\nచదివి ప్రార్థి
+ ంచండి: https://dailywordreflections.org/?d=2027-03-26&r=smk&l=
+ te
+URL:https://dailywordreflections.org/?d=2027-03-26&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: మన ప్రభువ
+ ు శ్రమలు\, మరణము
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-27-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:ప్రభువు సమాధిలో విశ్రమి
+ ంచుట
+DESCRIPTION:పరిశుద్ధ శనివారం · ప్ర
+ భువు సమాధిలో విశ్రమించుట\n
+ ఆమోసు 6:10–14 · రోమీయులకు 6:1–11 · మ
+ త్తయి 27:62–66\n\nచదివి ప్రార్థి
+ ంచండి: https://dailywordreflections.org/?d=2027-03-27&r=smk&l=
+ te
+URL:https://dailywordreflections.org/?d=2027-03-27&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: ప్రభువు స
+ మాధిలో విశ్రమించుట
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-28-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:క్యోమ్తో · మన ప్రభువు పు
+ నరుత్థానము
+DESCRIPTION:క్యోమ్తో · మన ప్రభువు ప
+ ునరుత్థానము\nమత్తయి 28:1–10 · న
+ ిర్గమకాండము 40:17–23 · సీరాకు 30:21
+ –25 · దానియేలు 6:18–24 · యెషయా 57:14–2
+ 1 · అపొస్తలుల కార్యములు 2:29–36 
+ · 1 కొరింథీయులకు 15:1–11 · యోహాన
+ ు 20:1–10\n\nచదివి ప్రార్థించండి
+ : https://dailywordreflections.org/?d=2027-03-28&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-03-28&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: క్యోమ్తో 
+ · మన ప్రభువు పునరుత్థానము
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-29-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:ఈస్టర్ సోమవారం
+DESCRIPTION:హెవోరో వారం సోమవారం · ఈ
+ స్టర్ సోమవారం\nరోమీయులకు 7:1
+ –6 · మత్తయి 28:11–15\n\nచదివి ప్రార
+ ్థించండి: https://dailywordreflections.org/?d=2027-03-29
+ &r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-03-29&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: ఈస్టర్ సో
+ మవారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-30-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:ఈస్టర్ మంగళవారం
+DESCRIPTION:హెవోరో వారం మంగళవారం · 
+ ఈస్టర్ మంగళవారం\n1 కొరింథీయ
+ ులకు 5:6–8 · మార్కు 4:21–25\n\nచదివి 
+ ప్రార్థించండి: https://dailywordreflections.or
+ g/?d=2027-03-30&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-03-30&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: ఈస్టర్ మం
+ గళవారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-31-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:ఈస్టర్ బుధవారం
+DESCRIPTION:హెవోరో వారం బుధవారం · ఈ
+ స్టర్ బుధవారం\n1 తిమోతికి 1:18
+ –20 · మార్కు 10:17–27\n\nచదివి ప్రా
+ ర్థించండి: https://dailywordreflections.org/?d=2027-03
+ -31&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-03-31&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: ఈస్టర్ బు
+ ధవారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-01-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:ఈస్టర్ గురువారం
+DESCRIPTION:హెవోరో వారం గురువారం · 
+ ఈస్టర్ గురువారం\nహెబ్రీయుల
+ కు 2:5–9 · మార్కు 12:18–27\n\nచదివి ప
+ ్రార్థించండి: https://dailywordreflections.org/?
+ d=2027-04-01&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-04-01&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: ఈస్టర్ గు
+ రువారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-02-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:హెవోరో వారం శుక్రవారం
+DESCRIPTION:సకల మౌద్యానుల శుక్రవా
+ రం · హెవోరో వారం శుక్రవారం\n
+ హెబ్రీయులకు 11:32–40 · మత్తయి 10:26
+ –33\n\nచదివి ప్రార్థించండి: https:
+ //dailywordreflections.org/?d=2027-04-02&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-04-02&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: హెవోరో వా
+ రం శుక్రవారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-03-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:ఈస్టర్ శనివారం
+DESCRIPTION:హెవోరో వారం శనివారం · ఈ
+ స్టర్ శనివారం\nహెబ్రీయులకు
+  3:1–6 · లూకా 9:49–50\n\nచదివి ప్రార్
+ థించండి: https://dailywordreflections.org/?d=2027-04-03&r=
+ smk&l=te
+URL:https://dailywordreflections.org/?d=2027-04-03&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: ఈస్టర్ శన
+ ివారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-04-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:క్రొత్త ఆదివారం · ప్రభువ
+ ు తోమాకు ప్రత్యక్షమగుట
+DESCRIPTION:క్రొత్త ఆదివారం · ప్రభ
+ ువు తోమాకు ప్రత్యక్షమగుట\n
+ యోహాను 20:19–23 · ఆదికాండము 41:37–45 
+ · 2 రాజులు 2:1–12 · జ్ఞానగ్రంథము
+  3:1–9 · యెషయా 40:9–15 · 1 పేతురు 1:3–12 
+ · 2 తిమోతికి 2:1–13 · యోహాను 20:19–29\
+ n\nచదివి ప్రార్థించండి: https://dail
+ ywordreflections.org/?d=2027-04-04&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-04-04&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: క్రొత్త ఆ
+ దివారం · ప్రభువు తోమాకు ప్ర
+ త్యక్షమగుట
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-05-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:మృతులలో నుండి లేచిన యేస
+ ుక్రీస్తును జ్ఞాపకము చేసి
+ కొనుము
+DESCRIPTION:క్రొత్త ఆదివారం తరువా
+ తి సోమవారం · మృతులలో నుండి 
+ లేచిన యేసుక్రీస్తును జ్ఞా
+ పకము చేసికొనుము\n2 తిమోతికి 
+ 2:7–13 · మార్కు 12:1–12\n\nచదివి ప్రా
+ ర్థించండి: https://dailywordreflections.org/?d=2027-04
+ -05&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-04-05&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: మృతులలో న
+ ుండి లేచిన యేసుక్రీస్తును 
+ జ్ఞాపకము చేసికొనుము
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-06-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:క్రీస్తుతో కూడా బ్రదికి
+ ంపబడితిమి
+DESCRIPTION:క్రొత్త ఆదివారం తరువా
+ తి మంగళవారం · క్రీస్తుతో కూ
+ డా బ్రదికింపబడితిమి\nఎఫెసీ
+ యులకు 2:1–10 · లూకా 4:38–41\n\nచదివి 
+ ప్రార్థించండి: https://dailywordreflections.or
+ g/?d=2027-04-06&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-04-06&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: క్రీస్తు
+ తో కూడా బ్రదికింపబడితిమి
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-07-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:ఆయనే మన సమాధానము
+DESCRIPTION:క్రొత్త ఆదివారం తరువా
+ తి బుధవారం · ఆయనే మన సమాధాన
+ ము\nఎఫెసీయులకు 2:11–18 · లూకా 8:16–
+ 18\n\nచదివి ప్రార్థించండి: https://d
+ ailywordreflections.org/?d=2027-04-07&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-04-07&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: ఆయనే మన స
+ మాధానము
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-08-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:అభివందనీయ లారెన్స్ మార్
+  ఎఫ్రేము స్మరణ
+DESCRIPTION:క్రొత్త ఆదివారం తరువా
+ తి గురువారం · అభివందనీయ లార
+ ెన్స్ మార్ ఎఫ్రేము స్మరణ\nహ
+ ెబ్రీయులకు 13:7–16 · మత్తయి 24:45–5
+ 1 · యోహాను 10:11–18\n\nచదివి ప్రార్
+ థించండి: https://dailywordreflections.org/?d=2027-04-08&r=
+ smk&l=te
+URL:https://dailywordreflections.org/?d=2027-04-08&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: అభివందనీ
+ య లారెన్స్ మార్ ఎఫ్రేము స్
+ మరణ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-09-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Qyomtho
+DESCRIPTION:క్రొత్త ఆదివారం తరువా
+ తి శుక్రవారం\nగలతీయులకు 1:13–2
+ 4 · లూకా 9:46–48\n\nచదివి ప్రార్థి
+ ంచండి: https://dailywordreflections.org/?d=2027-04-09&r=smk&l=
+ te
+URL:https://dailywordreflections.org/?d=2027-04-09&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: Qyomtho
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-10-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Qyomtho
+DESCRIPTION:క్రొత్త ఆదివారం తరువా
+ తి శనివారం\nగలతీయులకు 2:1–6 · ల
+ ూకా 10:13–16\n\nచదివి ప్రార్థించ
+ ండి: https://dailywordreflections.org/?d=2027-04-10&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-04-10&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: Qyomtho
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-11-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:క్యోమ్తో తరువాతి రెండవ 
+ ఆదివారం
+DESCRIPTION:క్యోమ్తో తరువాతి రెండ
+ వ ఆదివారం\nయోహాను 21:15–19 · నిర్
+ గమకాండము 15:1–8 · జ్ఞానగ్రంథమ
+ ు 1:12–16 · యెహోషువ 6:8–14 · యెషయా 63:1
+ –6 · అపొస్తలుల కార్యములు 13:26–
+ 41 · ఎఫెసీయులకు 6:18–24 · యోహాను 21:
+ 1–14\n\nచదివి ప్రార్థించండి: https
+ ://dailywordreflections.org/?d=2027-04-11&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-04-11&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: క్యోమ్తో 
+ తరువాతి రెండవ ఆదివారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-12-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:పోపు పునీత జూలియస్
+DESCRIPTION:క్యోమ్తో తరువాతి రెండ
+ వ ఆదివారం తరువాతి సోమవారం ·
+  పోపు పునీత జూలియస్\nరోమీయు
+ లకు 5:1–5 · మత్తయి 10:40–42\n\nచదివి 
+ ప్రార్థించండి: https://dailywordreflections.or
+ g/?d=2027-04-12&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-04-12&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పోపు పునీ
+ త జూలియస్
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-13-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:మార్ సెరాఫియోన్
+DESCRIPTION:క్యోమ్తో తరువాతి రెండ
+ వ ఆదివారం తరువాతి మంగళవారం
+  · మార్ సెరాఫియోన్\nహెబ్రీయ
+ ులకు 5:5–10 · లూకా 11:1–4\n\nచదివి ప్
+ రార్థించండి: https://dailywordreflections.org/?d=2
+ 027-04-13&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-04-13&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: మార్ సెరా
+ ఫియోన్
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-14-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:మార్ షెమున్ బర్ సబ్బాయె
+DESCRIPTION:క్యోమ్తో తరువాతి రెండ
+ వ ఆదివారం తరువాతి బుధవారం ·
+  మార్ షెమున్ బర్ సబ్బాయె\nహె
+ బ్రీయులకు 6:1–8 · లూకా 11:5–13\n\nచద
+ ివి ప్రార్థించండి: https://dailywordrefl
+ ections.org/?d=2027-04-14&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-04-14&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: మార్ షెము
+ న్ బర్ సబ్బాయె
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-15-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Qyomtho
+DESCRIPTION:క్యోమ్తో తరువాతి రెండ
+ వ ఆదివారం తరువాతి గురువారం
+ \nహెబ్రీయులకు 7:11–19 · లూకా 13:22–30
+ \n\nచదివి ప్రార్థించండి: https://dai
+ lywordreflections.org/?d=2027-04-15&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-04-15&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: Qyomtho
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-16-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:Qyomtho
+DESCRIPTION:క్యోమ్తో తరువాతి రెండ
+ వ ఆదివారం తరువాతి శుక్రవార
+ ం\nహెబ్రీయులకు 9:15–22 · లూకా 14:7–
+ 14\n\nచదివి ప్రార్థించండి: https://d
+ ailywordreflections.org/?d=2027-04-16&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-04-16&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: Qyomtho
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-17-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Qyomtho
+DESCRIPTION:క్యోమ్తో తరువాతి రెండ
+ వ ఆదివారం తరువాతి శనివారం\n
+ హెబ్రీయులకు 10:11–18 · లూకా 14:15–24\
+ n\nచదివి ప్రార్థించండి: https://dail
+ ywordreflections.org/?d=2027-04-17&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-04-17&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: Qyomtho
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-18-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:క్యోమ్తో తరువాతి మూడవ ఆ
+ దివారం · ఎమ్మాయు మార్గము
+DESCRIPTION:క్యోమ్తో తరువాతి మూడవ 
+ ఆదివారం · ఎమ్మాయు మార్గము\n
+ మార్కు 16:9–13 · నిర్గమకాండము 40:
+ 1–15 · యెహోషువ 2:1–14 · ఆమోసు 4:6–13 · 
+ యెషయా 65:1–7 · అపొస్తలుల కార్య
+ ములు 4:5–22 · ఎఫెసీయులకు 2:1–10 · ల
+ ూకా 24:13–35\n\nచదివి ప్రార్థించ
+ ండి: https://dailywordreflections.org/?d=2027-04-18&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-04-18&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: క్యోమ్తో 
+ తరువాతి మూడవ ఆదివారం · ఎమ్మ
+ ాయు మార్గము
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-19-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:Qyomtho
+DESCRIPTION:క్యోమ్తో తరువాతి మూడవ 
+ ఆదివారం తరువాతి సోమవారం\nహ
+ ెబ్రీయులకు 10:19–25 · లూకా 15:1–7\n\n
+ చదివి ప్రార్థించండి: https://dailywo
+ rdreflections.org/?d=2027-04-19&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-04-19&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: Qyomtho
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-20-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Qyomtho
+DESCRIPTION:క్యోమ్తో తరువాతి మూడవ 
+ ఆదివారం తరువాతి మంగళవారం\n
+ హెబ్రీయులకు 10:26–31 · లూకా 16:11–18\
+ n\nచదివి ప్రార్థించండి: https://dail
+ ywordreflections.org/?d=2027-04-20&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-04-20&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: Qyomtho
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-21-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:Qyomtho
+DESCRIPTION:క్యోమ్తో తరువాతి మూడవ 
+ ఆదివారం తరువాతి బుధవారం\nహ
+ ెబ్రీయులకు 10:32–39 · లూకా 17:1–6\n\n
+ చదివి ప్రార్థించండి: https://dailywo
+ rdreflections.org/?d=2027-04-21&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-04-21&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: Qyomtho
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-22-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:Qyomtho
+DESCRIPTION:క్యోమ్తో తరువాతి మూడవ 
+ వారం గురువారం\nహెబ్రీయులకు
+  12:1–3 · లూకా 18:1–8\n\nచదివి ప్రార్
+ థించండి: https://dailywordreflections.org/?d=2027-04-22&r=
+ smk&l=te
+URL:https://dailywordreflections.org/?d=2027-04-22&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: Qyomtho
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-23-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:మార్ గీవర్గీస్ సహదా · మహ
+ ా హతసాక్షి పునీత జార్జి · క
+ ్యోమ్తో తరువాతి మూడవ వారం 
+ శుక్రవారం
+DESCRIPTION:మార్ గీవర్గీస్ సహదా · మ
+ హా హతసాక్షి పునీత జార్జి · 
+ క్యోమ్తో తరువాతి మూడవ వారం
+  శుక్రవారం\n2 తిమోతికి 2:1–6 · మ
+ త్తయి 10:16–25\n\nచదివి ప్రార్థి
+ ంచండి: https://dailywordreflections.org/?d=2027-04-23&r=smk&l=
+ te
+URL:https://dailywordreflections.org/?d=2027-04-23&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: మార్ గీవర
+ ్గీస్ సహదా · మహా హతసాక్షి ప
+ ునీత జార్జి · క్యోమ్తో తరువ
+ ాతి మూడవ వారం శుక్రవారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-24-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Qyomtho
+DESCRIPTION:క్యోమ్తో తరువాతి మూడవ 
+ వారం శనివారం\nహెబ్రీయులకు 12
+ :14–17 · లూకా 18:9–14\n\nచదివి ప్రార్
+ థించండి: https://dailywordreflections.org/?d=2027-04-24&r=
+ smk&l=te
+URL:https://dailywordreflections.org/?d=2027-04-24&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: Qyomtho
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-25-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:క్యోమ్తో తరువాతి నాలుగవ
+  ఆదివారం
+DESCRIPTION:క్యోమ్తో తరువాతి నాలు
+ గవ ఆదివారం\nమత్తయి 28:16–20 · నిర
+ ్గమకాండము 34:10–17 · యోబు 42:7–17 · 1 
+ రాజులు 3:4–15 · యెషయా 49:8–13 · అపొస
+ ్తలుల కార్యములు 10:34–43 · 2 కొరి
+ ంథీయులకు 5:17–21 · లూకా 24:36–49\n\nచద
+ ివి ప్రార్థించండి: https://dailywordrefl
+ ections.org/?d=2027-04-25&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-04-25&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: క్యోమ్తో 
+ తరువాతి నాలుగవ ఆదివారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-26-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:Qyomtho
+DESCRIPTION:క్యోమ్తో తరువాతి నాలు
+ గవ వారం సోమవారం\nహెబ్రీయుల
+ కు 12:18–24 · మార్కు 4:1–9\n\nచదివి ప
+ ్రార్థించండి: https://dailywordreflections.org/?
+ d=2027-04-26&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-04-26&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: Qyomtho
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-27-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:పోపు పునీత క్లేతుస్
+DESCRIPTION:క్యోమ్తో తరువాతి నాలు
+ గవ వారం మంగళవారం · పోపు పున
+ ీత క్లేతుస్\nహెబ్రీయులకు 12:25
+ –29 · లూకా 18:18–30\n\nచదివి ప్రార్
+ థించండి: https://dailywordreflections.org/?d=2027-04-27&r=
+ smk&l=te
+URL:https://dailywordreflections.org/?d=2027-04-27&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పోపు పునీ
+ త క్లేతుస్
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-28-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:అభివందనీయ ఇస్సాకు మార్ 
+ యోహానోన్ స్మరణ
+DESCRIPTION:క్యోమ్తో తరువాతి నాలు
+ గవ వారం బుధవారం · అభివందనీయ
+  ఇస్సాకు మార్ యోహానోన్ స్మ
+ రణ\nహెబ్రీయులకు 13:7–16 · మత్తయ
+ ి 24:45–51\n\nచదివి ప్రార్థించండ
+ ి: https://dailywordreflections.org/?d=2027-04-28&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-04-28&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: అభివందనీ
+ య ఇస్సాకు మార్ యోహానోన్ స్
+ మరణ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-29-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:సియెన్నా పునీత కాథరిన్
+DESCRIPTION:క్యోమ్తో తరువాతి నాలు
+ గవ వారం గురువారం · సియెన్నా
+  పునీత కాథరిన్\n1 థెస్సలొనీక
+ యులకు 5:23–26 · మత్తయి 25:1–13\n\nచది
+ వి ప్రార్థించండి: https://dailywordreflect
+ ions.org/?d=2027-04-29&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-04-29&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: సియెన్నా 
+ పునీత కాథరిన్
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-30-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:జెబెదయి కుమారుడైన మార్ 
+ యాకోబు శ్లీహా · అపొస్తలుడై
+ న పునీత యాకోబు · క్యోమ్తో త
+ రువాతి నాలుగవ వారం శుక్రవా
+ రం
+DESCRIPTION:జెబెదయి కుమారుడైన మార
+ ్ యాకోబు శ్లీహా · అపొస్తలుడ
+ ైన పునీత యాకోబు · క్యోమ్తో 
+ తరువాతి నాలుగవ వారం శుక్రవ
+ ారం\nగలతీయులకు 6:1–10 · మార్కు 10
+ :35–45\n\nచదివి ప్రార్థించండి: htt
+ ps://dailywordreflections.org/?d=2027-04-30&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-04-30&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: జెబెదయి క
+ ుమారుడైన మార్ యాకోబు శ్లీహ
+ ా · అపొస్తలుడైన పునీత యాకోబ
+ ు · క్యోమ్తో తరువాతి నాలుగవ
+  వారం శుక్రవారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-01-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:కార్మికుల పాలకుడైన మార్
+  యౌసేఫ్ · ప్రవక్తయైన యిర్మీ
+ యా · క్యోమ్తో తరువాతి నాలుగ
+ వ వారం శనివారం
+DESCRIPTION:కార్మికుల పాలకుడైన మా
+ ర్ యౌసేఫ్ · ప్రవక్తయైన యిర్
+ మీయా · క్యోమ్తో తరువాతి నాల
+ ుగవ వారం శనివారం\n2 థెస్సలొన
+ ీకయులకు 3:6–12 · మత్తయి 13:53–58\n\nచ
+ దివి ప్రార్థించండి: https://dailywordr
+ eflections.org/?d=2027-05-01&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-05-01&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: కార్మికు
+ ల పాలకుడైన మార్ యౌసేఫ్ · ప్
+ రవక్తయైన యిర్మీయా · క్యోమ్
+ తో తరువాతి నాలుగవ వారం శని
+ వారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-02-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:క్యోమ్తో తరువాతి అయిదవ 
+ ఆదివారం
+DESCRIPTION:క్యోమ్తో తరువాతి అయిద
+ వ ఆదివారం\nయోహాను 16:12–15 · ద్వి
+ తీయోపదేశకాండము 16:10–12 · 2 సమూయ
+ ేలు 5:9–12 · సామెతలు 10:1–13 · యెషయా
+  28:23–29 · అపొస్తలుల కార్యములు 1
+ 3:44–52 · కొలొస్సయులకు 3:1–11 · యోహ
+ ాను 16:16–24\n\nచదివి ప్రార్థించ
+ ండి: https://dailywordreflections.org/?d=2027-05-02&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-05-02&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: క్యోమ్తో 
+ తరువాతి అయిదవ ఆదివారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-03-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:Qyomtho
+DESCRIPTION:క్యోమ్తో తరువాతి అయిద
+ వ వారం సోమవారం\n2 కొరింథీయుల
+ కు 6:1–10 · యోహాను 8:12–20\n\nచదివి ప
+ ్రార్థించండి: https://dailywordreflections.org/?
+ d=2027-05-03&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-05-03&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: Qyomtho
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-04-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:Qyomtho
+DESCRIPTION:క్యోమ్తో తరువాతి అయిద
+ వ వారం మంగళవారం\n1 థెస్సలొనీ
+ కయులకు 2:1–12 · యోహాను 8:48–51\n\nచది
+ వి ప్రార్థించండి: https://dailywordreflect
+ ions.org/?d=2027-05-04&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-05-04&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: Qyomtho
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-05-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Qyomtho
+DESCRIPTION:క్యోమ్తో తరువాతి అయిద
+ వ వారం బుధవారం\n2 థెస్సలొనీక
+ యులకు 3:1–5 · లూకా 11:33–36\n\nచదివి 
+ ప్రార్థించండి: https://dailywordreflections.or
+ g/?d=2027-05-05&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-05-05&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: Qyomtho
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-06-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:సులోకో · మన ప్రభువు ఆరోహ
+ ణము
+DESCRIPTION:సులోకో · మన ప్రభువు ఆరో
+ హణము\nమార్కు 16:14–20 · ద్వితీయో
+ పదేశకాండము 10:1–5 · 2 రాజులు 2:9–15
+  · యిర్మీయా 31:31–34 · యెషయా 49:1–7 · 
+ అపొస్తలుల కార్యములు 1:6–11 · ఎ
+ ఫెసీయులకు 4:7–16 · లూకా 24:50–53\n\nచ
+ దివి ప్రార్థించండి: https://dailywordr
+ eflections.org/?d=2027-05-06&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-05-06&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: సులోకో · మ
+ న ప్రభువు ఆరోహణము
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-07-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:మన ప్రభువు సిలువ కనుగొన
+ బడుట · మొదటి శుక్రవారం · సుల
+ ోకో తరువాతి శుక్రవారం
+DESCRIPTION:మన ప్రభువు సిలువ కనుగొ
+ నబడుట · మొదటి శుక్రవారం · సు
+ లోకో తరువాతి శుక్రవారం\nగల
+ తీయులకు 6:11–18 · మత్తయి 13:44–52\n\nచ
+ దివి ప్రార్థించండి: https://dailywordr
+ eflections.org/?d=2027-05-07&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-05-07&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: మన ప్రభువ
+ ు సిలువ కనుగొనబడుట · మొదటి 
+ శుక్రవారం · సులోకో తరువాతి 
+ శుక్రవారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-08-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:మార్ యోహన్నాన్ శ్లీహా · 
+ అపొస్తలుడైన పునీత యోహాను · 
+ సులోకో తరువాతి శనివారం
+DESCRIPTION:మార్ యోహన్నాన్ శ్లీహా 
+ · అపొస్తలుడైన పునీత యోహాను 
+ · సులోకో తరువాతి శనివారం\nర
+ ోమీయులకు 8:35–39 · యోహాను 21:20–24\n\n
+ చదివి ప్రార్థించండి: https://dailywo
+ rdreflections.org/?d=2027-05-08&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-05-08&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: మార్ యోహన
+ ్నాన్ శ్లీహా · అపొస్తలుడైన 
+ పునీత యోహాను · సులోకో తరువా
+ తి శనివారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-09-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:క్యోమ్తో తరువాతి ఆరవ ఆద
+ ివారం
+DESCRIPTION:క్యోమ్తో తరువాతి ఆరవ ఆ
+ దివారం\nయోహాను 17:1–5 · నిర్గమక
+ ాండము 6:1–8 · యెహోషువ 1:5–9 · జ్ఞా
+ నగ్రంథము 12:1–11 · యెషయా 44:21–28 · అ
+ పొస్తలుల కార్యములు 1:12–14 · ఎఫ
+ ెసీయులకు 1:15–23 · యోహాను 16:5–11\n\n
+ చదివి ప్రార్థించండి: https://dailywo
+ rdreflections.org/?d=2027-05-09&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-05-09&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: క్యోమ్తో 
+ తరువాతి ఆరవ ఆదివారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-10-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:జెలోతే అను మార్ షెమున్ శ
+ ్లీహా · అపొస్తలుడైన పునీత స
+ ీమోను · క్యోమ్తో తరువాతి ఆర
+ వ వారం సోమవారం
+DESCRIPTION:జెలోతే అను మార్ షెమున్ 
+ శ్లీహా · అపొస్తలుడైన పునీత 
+ సీమోను · క్యోమ్తో తరువాతి ఆ
+ రవ వారం సోమవారం\n1 కొరింథీయు
+ లకు 16:5–12 · లూకా 19:1–10\n\nచదివి ప్
+ రార్థించండి: https://dailywordreflections.org/?d=2
+ 027-05-10&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-05-10&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: జెలోతే అన
+ ు మార్ షెమున్ శ్లీహా · అపొస
+ ్తలుడైన పునీత సీమోను · క్యో
+ మ్తో తరువాతి ఆరవ వారం సోమవ
+ ారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-11-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:స్లావు ప్రజల పునీత సిరి
+ ల్\, మెథోడియస్ · క్యోమ్తో తర
+ ువాతి ఆరవ వారం మంగళవారం
+DESCRIPTION:స్లావు ప్రజల పునీత సిర
+ ిల్\, మెథోడియస్ · క్యోమ్తో త
+ రువాతి ఆరవ వారం మంగళవారం\nఎ
+ ఫెసీయులకు 1:7–14 · లూకా 6:12–16\n\nచద
+ ివి ప్రార్థించండి: https://dailywordrefl
+ ections.org/?d=2027-05-11&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-05-11&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: స్లావు ప్
+ రజల పునీత సిరిల్\, మెథోడియస
+ ్ · క్యోమ్తో తరువాతి ఆరవ వా
+ రం మంగళవారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-12-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:కుప్ర మార్ ఎపిఫానియోస్ ·
+  నిసిబిస్ పీఠాధిపతి\, మల్పా
+ న్ మార్ యాకోబు · క్యోమ్తో త
+ రువాతి ఆరవ వారం బుధవారం
+DESCRIPTION:కుప్ర మార్ ఎపిఫానియోస
+ ్ · నిసిబిస్ పీఠాధిపతి\, మల్
+ పాన్ మార్ యాకోబు · క్యోమ్తో
+  తరువాతి ఆరవ వారం బుధవారం\nఫ
+ ిలిప్పీయులు 2:12–18 · లూకా 12:54–59\n
+ \nచదివి ప్రార్థించండి: https://daily
+ wordreflections.org/?d=2027-05-12&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-05-12&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: కుప్ర మార
+ ్ ఎపిఫానియోస్ · నిసిబిస్ పీ
+ ఠాధిపతి\, మల్పాన్ మార్ యాకో
+ బు · క్యోమ్తో తరువాతి ఆరవ వ
+ ారం బుధవారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-13-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:అంతియొకయ మల్పాన్ మార్ ఇ
+ స్హాకు · క్యోమ్తో తరువాతి ఆ
+ రవ వారం గురువారం
+DESCRIPTION:అంతియొకయ మల్పాన్ మార్ 
+ ఇస్హాకు · క్యోమ్తో తరువాతి 
+ ఆరవ వారం గురువారం\nహెబ్రీయ
+ ులకు 6:13–20 · యోహాను 7:37–39\n\nచదివ
+ ి ప్రార్థించండి: https://dailywordreflection
+ s.org/?d=2027-05-13&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-05-13&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: అంతియొకయ 
+ మల్పాన్ మార్ ఇస్హాకు · క్యో
+ మ్తో తరువాతి ఆరవ వారం గురు
+ వారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-14-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:మార్ అద్దాయి శ్లీహా · ఎద
+ ెస్సా అపొస్తలుడైన పునీత అద
+ ్దాయి · క్యోమ్తో తరువాతి ఆర
+ వ వారం శుక్రవారం
+DESCRIPTION:మార్ అద్దాయి శ్లీహా · ఎ
+ దెస్సా అపొస్తలుడైన పునీత అ
+ ద్దాయి · క్యోమ్తో తరువాతి ఆ
+ రవ వారం శుక్రవారం\nఫిలిప్ప
+ ీయులు 4:10–14 · లూకా 12:1–7\n\nచదివి 
+ ప్రార్థించండి: https://dailywordreflections.or
+ g/?d=2027-05-14&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-05-14&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: మార్ అద్ద
+ ాయి శ్లీహా · ఎదెస్సా అపొస్త
+ లుడైన పునీత అద్దాయి · క్యోమ
+ ్తో తరువాతి ఆరవ వారం శుక్ర
+ వారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-15-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:వెన్నుల కొరకు దేవుని పర
+ ిశుద్ధ తల్లి · మార్ పఖోమియో
+ స్ · క్యోమ్తో తరువాతి ఆరవ వ
+ ారం శనివారం
+DESCRIPTION:వెన్నుల కొరకు దేవుని ప
+ రిశుద్ధ తల్లి · మార్ పఖోమియ
+ ోస్ · క్యోమ్తో తరువాతి ఆరవ 
+ వారం శనివారం\n2 కొరింథీయులక
+ ు 9:6–10 · లూకా 11:27–28\n\nచదివి ప్రా
+ ర్థించండి: https://dailywordreflections.org/?d=2027-05
+ -15&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-05-15&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: వెన్నుల క
+ ొరకు దేవుని పరిశుద్ధ తల్లి
+  · మార్ పఖోమియోస్ · క్యోమ్తో
+  తరువాతి ఆరవ వారం శనివారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-16-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:పెంతెకోస్తు ఆదివారం
+DESCRIPTION:పెంతెకోస్తు ఆదివారం\nయ
+ ోహాను 14:25–31 · సంఖ్యాకాండము 11:16
+ –35 · యెహోషువ 18:1–7 · 1 సమూయేలు 10:9
+ –16 · యెహెజ్కేలు 36:22–38 · అపొస్త
+ లుల కార్యములు 2:1–13 · 1 కొరింథ
+ ీయులకు 12:1–11 · యోహాను 14:15–24\n\nచద
+ ివి ప్రార్థించండి: https://dailywordrefl
+ ections.org/?d=2027-05-16&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-05-16&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పెంతెకోస
+ ్తు ఆదివారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-17-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:పెంతెకోస్తు ఆదివారం తరు
+ వాతి సోమవారం
+DESCRIPTION:పెంతెకోస్తు ఆదివారం త
+ రువాతి సోమవారం\nఫిలిప్పీయు
+ లు 1:27–30 · మత్తయి 10:5–15\n\nచదివి ప
+ ్రార్థించండి: https://dailywordreflections.org/?
+ d=2027-05-17&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-05-17&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పెంతెకోస
+ ్తు ఆదివారం తరువాతి సోమవార
+ ం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-18-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:పెంతెకోస్తు ఆదివారం తరు
+ వాతి మంగళవారం
+DESCRIPTION:పెంతెకోస్తు ఆదివారం త
+ రువాతి మంగళవారం\nహెబ్రీయుల
+ కు 2:14–18 · లూకా 15:8–10\n\nచదివి ప్ర
+ ార్థించండి: https://dailywordreflections.org/?d=2027
+ -05-18&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-05-18&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పెంతెకోస
+ ్తు ఆదివారం తరువాతి మంగళవా
+ రం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-19-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:మార్ యాకోబు శ్లీహా మొదట
+ ిసారి పరిశుద్ధ కుర్బానా అర
+ ్పించిన స్మరణ · పెంతెకోస్త
+ ు ఆదివారం తరువాతి బుధవారం
+DESCRIPTION:మార్ యాకోబు శ్లీహా మొద
+ టిసారి పరిశుద్ధ కుర్బానా అ
+ ర్పించిన స్మరణ · పెంతెకోస్
+ తు ఆదివారం తరువాతి బుధవారం
+ \n1 కొరింథీయులకు 11:23–26 · లూకా 22:1
+ 4–20\n\nచదివి ప్రార్థించండి: https
+ ://dailywordreflections.org/?d=2027-05-19&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-05-19&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: మార్ యాకో
+ బు శ్లీహా మొదటిసారి పరిశుద
+ ్ధ కుర్బానా అర్పించిన స్మర
+ ణ · పెంతెకోస్తు ఆదివారం తరు
+ వాతి బుధవారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-20-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:నలుగురు సువార్తికులు · ప
+ ెంతెకోస్తు ఆదివారం తరువాత
+ ి గురువారం
+DESCRIPTION:నలుగురు సువార్తికులు ·
+  పెంతెకోస్తు ఆదివారం తరువా
+ తి గురువారం\nరోమీయులకు 10:14–20 
+ · మత్తయి 28:16–20\n\nచదివి ప్రార్
+ థించండి: https://dailywordreflections.org/?d=2027-05-20&r=
+ smk&l=te
+URL:https://dailywordreflections.org/?d=2027-05-20&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: నలుగురు స
+ ువార్తికులు · పెంతెకోస్తు 
+ ఆదివారం తరువాతి గురువారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-21-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:పెంతెకోస్తు తరువాతి మొద
+ టి శుక్రవారం · రాణి పునీత హ
+ ెలెనా
+DESCRIPTION:బంగారు శుక్రవారం · పెం
+ తెకోస్తు తరువాతి మొదటి శుక
+ ్రవారం · రాణి పునీత హెలెనా\n
+ అపొస్తలుల కార్యములు 3:1–10 · 1 
+ కొరింథీయులకు 13:1–6 · మత్తయి 19:2
+ 3–30\n\nచదివి ప్రార్థించండి: https
+ ://dailywordreflections.org/?d=2027-05-21&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-05-21&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పెంతెకోస
+ ్తు తరువాతి మొదటి శుక్రవార
+ ం · రాణి పునీత హెలెనా
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-22-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:పునీత రీటా
+DESCRIPTION:పెంతెకోస్తు ఆదివారం త
+ రువాతి శనివారం · పునీత రీటా
+ \n2 కొరింథీయులకు 3:1–11 · మత్తయి 
+ 25:1–13\n\nచదివి ప్రార్థించండి: ht
+ tps://dailywordreflections.org/?d=2027-05-22&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-05-22&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పునీత రీట
+ ా
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-23-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:పెంతెకోస్తు తరువాతి మొద
+ టి ఆదివారం
+DESCRIPTION:పెంతెకోస్తు తరువాతి మ
+ ొదటి ఆదివారం\nలూకా 8:4–15 · నిర
+ ్గమకాండము 12:31–42 · యెహోషువ 5:9–12
+  · మీకా 3:8–10 · యిర్మీయా 29:10–16 · అ
+ పొస్తలుల కార్యములు 17:10–15 · గ
+ లతీయులకు 5:16–26 · యోహాను 6:25–33\n\n
+ చదివి ప్రార్థించండి: https://dailywo
+ rdreflections.org/?d=2027-05-23&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-05-23&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పెంతెకోస
+ ్తు తరువాతి మొదటి ఆదివారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-24-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+SUMMARY:పెంతెకోస్తు తరువాతి మొద
+ టి వారం సోమవారం
+DESCRIPTION:పెంతెకోస్తు తరువాతి మ
+ ొదటి వారం సోమవారం\nఎఫెసీయు
+ లకు 2:19–22 · యోహాను 12:37–43\n\nచదివి 
+ ప్రార్థించండి: https://dailywordreflections.or
+ g/?d=2027-05-24&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-05-24&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పెంతెకోస
+ ్తు తరువాతి మొదటి వారం సోమ
+ వారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-25-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:పునీత సోఫియా
+DESCRIPTION:పెంతెకోస్తు తరువాతి మ
+ ొదటి వారం మంగళవారం · పునీత 
+ సోఫియా\n2 కొరింథీయులకు 4:16–18 · 
+ లూకా 19:11–27\n\nచదివి ప్రార్థిం
+ చండి: https://dailywordreflections.org/?d=2027-05-25&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-05-25&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పునీత సోఫ
+ ియా
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-26-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:పునీత ఫిలిప్ నేరి
+DESCRIPTION:పెంతెకోస్తు తరువాతి మ
+ ొదటి వారం బుధవారం · పునీత ఫ
+ ిలిప్ నేరి\n1 థెస్సలొనీకయుల
+ కు 2:13–16 · యోహాను 6:67–69\n\nచదివి ప
+ ్రార్థించండి: https://dailywordreflections.org/?
+ d=2027-05-26&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-05-26&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పునీత ఫిల
+ ిప్ నేరి
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-27-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:పెంతెకోస్తు తరువాతి మొద
+ టి వారం గురువారం
+DESCRIPTION:పెంతెకోస్తు తరువాతి మ
+ ొదటి వారం గురువారం\nకొలొస్
+ సయులకు 3:1–4 · లూకా 8:40–48\n\nచదివి 
+ ప్రార్థించండి: https://dailywordreflections.or
+ g/?d=2027-05-27&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-05-27&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పెంతెకోస
+ ్తు తరువాతి మొదటి వారం గుర
+ ువారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-28-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:పెంతెకోస్తు తరువాతి మొద
+ టి వారం శుక్రవారం
+DESCRIPTION:పెంతెకోస్తు తరువాతి మ
+ ొదటి వారం శుక్రవారం\n1 థెస్స
+ లొనీకయులకు 3:1–5 · మార్కు 12:41–44\
+ n\nచదివి ప్రార్థించండి: https://dail
+ ywordreflections.org/?d=2027-05-28&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-05-28&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పెంతెకోస
+ ్తు తరువాతి మొదటి వారం శుక
+ ్రవారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-29-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:పునీత థియోడోషియా
+DESCRIPTION:పెంతెకోస్తు తరువాతి మ
+ ొదటి వారం శనివారం · పునీత థ
+ ియోడోషియా\nతీతు 1:5–9 · లూకా 14:25
+ –27\n\nచదివి ప్రార్థించండి: https:
+ //dailywordreflections.org/?d=2027-05-29&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-05-29&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పునీత థియ
+ ోడోషియా
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-30-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:పెంతెకోస్తు తరువాతి రెం
+ డవ ఆదివారం
+DESCRIPTION:పెంతెకోస్తు తరువాతి ర
+ ెండవ ఆదివారం\nలూకా 6:12–23 · లేవ
+ ీయకాండము 19:1–8 · 2 సమూయేలు 5:1–10 ·
+  బారూకు 1:2–8 · దానియేలు 6:25–28 · అ
+ పొస్తలుల కార్యములు 2:14–21 · రో
+ మీయులకు 8:1–11 · మత్తయి 10:38–42\n\nచ
+ దివి ప్రార్థించండి: https://dailywordr
+ eflections.org/?d=2027-05-30&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-05-30&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పెంతెకోస
+ ్తు తరువాతి రెండవ ఆదివారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-31-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:పెంతెకోస్తు తరువాతి రెం
+ డవ వారం సోమవారం
+DESCRIPTION:పెంతెకోస్తు తరువాతి ర
+ ెండవ వారం సోమవారం\n2 థెస్సలొ
+ నీకయులకు 1:3–7 · యోహాను 17:1–5\n\nచ
+ దివి ప్రార్థించండి: https://dailywordr
+ eflections.org/?d=2027-05-31&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-05-31&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పెంతెకోస
+ ్తు తరువాతి రెండవ వారం సోమ
+ వారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-01-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:పునీత జస్టిన్
+DESCRIPTION:పెంతెకోస్తు తరువాతి ర
+ ెండవ వారం మంగళవారం · పునీత 
+ జస్టిన్\n1 తిమోతికి 3:14–16 · యోహ
+ ాను 8:25–30\n\nచదివి ప్రార్థించం
+ డి: https://dailywordreflections.org/?d=2027-06-01&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-06-01&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పునీత జస్
+ టిన్
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-02-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:పెంతెకోస్తు తరువాతి రెం
+ డవ వారం బుధవారం
+DESCRIPTION:పెంతెకోస్తు తరువాతి ర
+ ెండవ వారం బుధవారం\n1 కొరింథీ
+ యులకు 1:18–25 · లూకా 13:18–21\n\nచదివి 
+ ప్రార్థించండి: https://dailywordreflections.or
+ g/?d=2027-06-02&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-06-02&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పెంతెకోస
+ ్తు తరువాతి రెండవ వారం బుధ
+ వారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-03-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:పెంతెకోస్తు తరువాతి రెం
+ డవ వారం గురువారం
+DESCRIPTION:పెంతెకోస్తు తరువాతి ర
+ ెండవ వారం గురువారం\nగలతీయు
+ లకు 3:7–14 · లూకా 11:24–26\n\nచదివి ప్
+ రార్థించండి: https://dailywordreflections.org/?d=2
+ 027-06-03&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-06-03&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పెంతెకోస
+ ్తు తరువాతి రెండవ వారం గుర
+ ువారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-04-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:అభివందనీయ గీవర్గీస్ మార
+ ్ తిమోతియోస్ స్మరణ
+DESCRIPTION:పెంతెకోస్తు తరువాతి ర
+ ెండవ వారం శుక్రవారం · అభివం
+ దనీయ గీవర్గీస్ మార్ తిమోతి
+ యోస్ స్మరణ\nహెబ్రీయులకు 13:7–1
+ 6 · మత్తయి 24:45–51 · యోహాను 10:11–18 · 
+ యోహాను 14:1–6 · యోహాను 15:9–17\n\nచది
+ వి ప్రార్థించండి: https://dailywordreflect
+ ions.org/?d=2027-06-04&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-06-04&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: అభివందనీ
+ య గీవర్గీస్ మార్ తిమోతియోస
+ ్ స్మరణ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-05-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:పునీత బోనిఫేస్
+DESCRIPTION:పెంతెకోస్తు తరువాతి ర
+ ెండవ వారం శనివారం · పునీత బ
+ ోనిఫేస్\n2 తిమోతికి 3:10–17 · మార
+ ్కు 12:35–37\n\nచదివి ప్రార్థించ
+ ండి: https://dailywordreflections.org/?d=2027-06-05&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-06-05&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పునీత బోన
+ ిఫేస్
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-06-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:పెంతెకోస్తు తరువాతి మూడ
+ వ ఆదివారం
+DESCRIPTION:పెంతెకోస్తు తరువాతి మ
+ ూడవ ఆదివారం\nమార్కు 6:4–13 · ఆద
+ ికాండము 42:18–25 · న్యాయాధిపతుల
+ ు 1:8–11 · దానియేలు 3:1–18 · యిర్మీ
+ యా 3:1–5 · అపొస్తలుల కార్యముల
+ ు 13:26–41 · గలతీయులకు 6:10–15 · యోహా
+ ను 6:35–46\n\nచదివి ప్రార్థించండ
+ ి: https://dailywordreflections.org/?d=2027-06-06&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-06-06&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పెంతెకోస
+ ్తు తరువాతి మూడవ ఆదివారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-07-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+SUMMARY:పెంతెకోస్తు తరువాతి మూడ
+ వ వారం సోమవారం
+DESCRIPTION:పెంతెకోస్తు తరువాతి మ
+ ూడవ వారం సోమవారం\n1 తిమోతికి
+  2:8–15 · యోహాను 14:25–27\n\nచదివి ప్ర
+ ార్థించండి: https://dailywordreflections.org/?d=2027
+ -06-07&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-06-07&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పెంతెకోస
+ ్తు తరువాతి మూడవ వారం సోమవ
+ ారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-08-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:పునీత మరియం త్రేసియా
+DESCRIPTION:పెంతెకోస్తు తరువాతి మ
+ ూడవ వారం మంగళవారం · పునీత మ
+ రియం త్రేసియా\nగలతీయులకు 2:15
+ –18 · యోహాను 15:26–27\n\nచదివి ప్రా
+ ర్థించండి: https://dailywordreflections.org/?d=2027-06
+ -08&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-06-08&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పునీత మరి
+ యం త్రేసియా
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-09-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:పెంతెకోస్తు తరువాతి మూడ
+ వ వారం బుధవారం
+DESCRIPTION:పెంతెకోస్తు తరువాతి మ
+ ూడవ వారం బుధవారం\nరోమీయులక
+ ు 1:24–32 · యోహాను 11:17–27\n\nచదివి ప్
+ రార్థించండి: https://dailywordreflections.org/?d=2
+ 027-06-09&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-06-09&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పెంతెకోస
+ ్తు తరువాతి మూడవ వారం బుధవ
+ ారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-10-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:పెంతెకోస్తు తరువాతి మూడ
+ వ వారం గురువారం
+DESCRIPTION:పెంతెకోస్తు తరువాతి మ
+ ూడవ వారం గురువారం\nఫిలిప్ప
+ ీయులు 2:25–30 · యోహాను 16:12–15\n\nచది
+ వి ప్రార్థించండి: https://dailywordreflect
+ ions.org/?d=2027-06-10&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-06-10&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పెంతెకోస
+ ్తు తరువాతి మూడవ వారం గురు
+ వారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-11-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:సీరో-మలంకర కతోలిక హైరార
+ ్కీ స్థాపన దినము · పెంతెకోస
+ ్తు తరువాతి మూడవ వారం శుక్
+ రవారం
+DESCRIPTION:మార్ బర్తుల్మయి శ్లీహ
+ ా\, మార్ బర్నబా · సీరో-మలంకర 
+ కతోలిక హైరార్కీ స్థాపన దిన
+ ము · పెంతెకోస్తు తరువాతి మూ
+ డవ వారం శుక్రవారం\nరోమీయుల
+ కు 5:1–11 · యోహాను 14:15–24\n\nచదివి ప
+ ్రార్థించండి: https://dailywordreflections.org/?
+ d=2027-06-11&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-06-11&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: సీరో-మలంక
+ ర కతోలిక హైరార్కీ స్థాపన ద
+ ినము · పెంతెకోస్తు తరువాతి 
+ మూడవ వారం శుక్రవారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-12-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:పెంతెకోస్తు తరువాతి మూడ
+ వ వారం శనివారం
+DESCRIPTION:పెంతెకోస్తు తరువాతి మ
+ ూడవ వారం శనివారం\nరోమీయులక
+ ు 10:1–4 · మత్తయి 17:14–21\n\nచదివి ప్
+ రార్థించండి: https://dailywordreflections.org/?d=2
+ 027-06-12&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-06-12&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పెంతెకోస
+ ్తు తరువాతి మూడవ వారం శనివ
+ ారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-13-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:పెంతెకోస్తు తరువాతి నాల
+ ుగవ ఆదివారం
+DESCRIPTION:పెంతెకోస్తు తరువాతి న
+ ాలుగవ ఆదివారం\nలూకా 10:1–16 · ద్
+ వితీయోపదేశకాండము 33:23–29 · యెహ
+ ోషువ 6:14–18 · కీర్తన 15:1–5 · యెషయా
+  65:8–12 · అపొస్తలుల కార్యములు 6:
+ 1–7 · 1 కొరింథీయులకు 10:14–22 · లూక
+ ా 10:17–20\n\nచదివి ప్రార్థించండ
+ ి: https://dailywordreflections.org/?d=2027-06-13&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-06-13&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పెంతెకోస
+ ్తు తరువాతి నాలుగవ ఆదివారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-14-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:ప్రవక్తయైన ఎలీషా
+DESCRIPTION:పెంతెకోస్తు తరువాతి న
+ ాలుగవ వారం సోమవారం · ప్రవక్
+ తయైన ఎలీషా\nరోమీయులకు 6:12–14 · 
+ లూకా 4:25–30\n\nచదివి ప్రార్థించ
+ ండి: https://dailywordreflections.org/?d=2027-06-14&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-06-14&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: ప్రవక్తయ
+ ైన ఎలీషా
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-15-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:దేవుని తల్లి పేరిట కట్ట
+ బడిన మొదటి దేవాలయ స్మరణ · ప
+ ెంతెకోస్తు తరువాతి నాలుగవ 
+ వారం మంగళవారం
+DESCRIPTION:దేవుని తల్లి పేరిట కట్
+ టబడిన మొదటి దేవాలయ స్మరణ · 
+ పెంతెకోస్తు తరువాతి నాలుగ
+ వ వారం మంగళవారం\n1 కొరింథీయు
+ లకు 7:17–24 · యోహాను 4:21–26\n\nచదివి 
+ ప్రార్థించండి: https://dailywordreflections.or
+ g/?d=2027-06-15&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-06-15&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: దేవుని తల
+ ్లి పేరిట కట్టబడిన మొదటి ద
+ ేవాలయ స్మరణ · పెంతెకోస్తు త
+ రువాతి నాలుగవ వారం మంగళవార
+ ం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-16-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:శ్లీహా నోంబు ఆరంభము · పె
+ ంతెకోస్తు తరువాతి నాలుగవ వ
+ ారం బుధవారం
+DESCRIPTION:శ్లీహా నోంబు ఆరంభము · ప
+ ెంతెకోస్తు తరువాతి నాలుగవ 
+ వారం బుధవారం\n1 కొరింథీయులక
+ ు 4:1–5 · మత్తయి 10:1–4\n\nచదివి ప్ర
+ ార్థించండి: https://dailywordreflections.org/?d=2027
+ -06-16&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-06-16&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: శ్లీహా నో
+ ంబు ఆరంభము · పెంతెకోస్తు తర
+ ువాతి నాలుగవ వారం బుధవారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-17-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:పెంతెకోస్తు తరువాతి నాల
+ ుగవ వారం గురువారం
+DESCRIPTION:పెంతెకోస్తు తరువాతి న
+ ాలుగవ వారం గురువారం\nకొలొస
+ ్సయులకు 2:6–15 · లూకా 6:46–49\n\nచదివ
+ ి ప్రార్థించండి: https://dailywordreflection
+ s.org/?d=2027-06-17&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-06-17&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పెంతెకోస
+ ్తు తరువాతి నాలుగవ వారం గు
+ రువారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-18-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:మార్ అప్రేమ్ మల్పాన్ (సి
+ రియా పునీత ఎఫ్రేము)
+DESCRIPTION:పెంతెకోస్తు తరువాతి న
+ ాలుగవ వారం శుక్రవారం · మార్
+  అప్రేమ్ మల్పాన్ (సిరియా పు
+ నీత ఎఫ్రేము)\nహెబ్రీయులకు 10:1
+ –4 · యోహాను 15:11–17\n\nచదివి ప్రార
+ ్థించండి: https://dailywordreflections.org/?d=2027-06-18
+ &r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-06-18&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: మార్ అప్ర
+ ేమ్ మల్పాన్ (సిరియా పునీత ఎ
+ ఫ్రేము)
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-19-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:పెంతెకోస్తు తరువాతి నాల
+ ుగవ వారం శనివారం
+DESCRIPTION:మార్ యూదా తద్దాయి శ్లీ
+ హా (అపొస్తలుడైన పునీత యూదా) 
+ · పెంతెకోస్తు తరువాతి నాలు
+ గవ వారం శనివారం\nహెబ్రీయుల
+ కు 10:5–10 · మత్తయి 5:38–44\n\nచదివి ప
+ ్రార్థించండి: https://dailywordreflections.org/?
+ d=2027-06-19&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-06-19&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పెంతెకోస
+ ్తు తరువాతి నాలుగవ వారం శన
+ ివారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-20-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:పెంతెకోస్తు తరువాతి అయి
+ దవ ఆదివారం
+DESCRIPTION:పెంతెకోస్తు తరువాతి అ
+ యిదవ ఆదివారం\nమార్కు 9:30–37 · న
+ ిర్గమకాండము 23:14–19 · జెకర్యా 6:
+ 1–8 · హోషేయ 14:5–9 · యెషయా 40:27–31 · అ
+ పొస్తలుల కార్యములు 9:10–19 · 2 క
+ ొరింథీయులకు 6:14–18 · లూకా 9:10–17\n\
+ nచదివి ప్రార్థించండి: https://dailyw
+ ordreflections.org/?d=2027-06-20&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-06-20&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పెంతెకోస
+ ్తు తరువాతి అయిదవ ఆదివారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-21-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:పునీత అలోషియస్ గొంజాగా
+DESCRIPTION:పెంతెకోస్తు తరువాతి అ
+ యిదవ వారం సోమవారం · పునీత అ
+ లోషియస్ గొంజాగా\nరోమీయులకు
+  6:15–23 · మార్కు 9:33–37\n\nచదివి ప్ర
+ ార్థించండి: https://dailywordreflections.org/?d=2027
+ -06-21&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-06-21&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పునీత అలో
+ షియస్ గొంజాగా
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-22-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+SUMMARY:పెంతెకోస్తు తరువాతి అయి
+ దవ వారం మంగళవారం
+DESCRIPTION:పెంతెకోస్తు తరువాతి అ
+ యిదవ వారం మంగళవారం\n2 కొరింథ
+ ీయులకు 9:6–11 · మత్తయి 6:19–21\n\nచది
+ వి ప్రార్థించండి: https://dailywordreflect
+ ions.org/?d=2027-06-22&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-06-22&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పెంతెకోస
+ ్తు తరువాతి అయిదవ వారం మంగ
+ ళవారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-23-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+SUMMARY:పెంతెకోస్తు తరువాతి అయి
+ దవ వారం బుధవారం
+DESCRIPTION:పెంతెకోస్తు తరువాతి అ
+ యిదవ వారం బుధవారం\nఎఫెసీయు
+ లకు 6:21–24 · యోహాను 9:35–41\n\nచదివి 
+ ప్రార్థించండి: https://dailywordreflections.or
+ g/?d=2027-06-23&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-06-23&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పెంతెకోస
+ ్తు తరువాతి అయిదవ వారం బుధ
+ వారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-24-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:స్నాపక యోహాను జననము · పె
+ ంతెకోస్తు తరువాతి అయిదవ వా
+ రం గురువారం
+DESCRIPTION:స్నాపక యోహాను జననము · ప
+ ెంతెకోస్తు తరువాతి అయిదవ వ
+ ారం గురువారం\nహెబ్రీయులకు 12
+ :14–17 · లూకా 1:57–66 · హెబ్రీయులకు 
+ 13:7–16 · మత్తయి 24:45–51\n\nచదివి ప్ర
+ ార్థించండి: https://dailywordreflections.org/?d=2027
+ -06-24&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-06-24&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: స్నాపక యో
+ హాను జననము · పెంతెకోస్తు తర
+ ువాతి అయిదవ వారం గురువారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-25-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:పెంతెకోస్తు తరువాతి అయి
+ దవ వారం శుక్రవారం
+DESCRIPTION:పెంతెకోస్తు తరువాతి అ
+ యిదవ వారం శుక్రవారం\nహెబ్ర
+ ీయులకు 11:17–22 · యోహాను 7:14–24\n\nచద
+ ివి ప్రార్థించండి: https://dailywordrefl
+ ections.org/?d=2027-06-25&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-06-25&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పెంతెకోస
+ ్తు తరువాతి అయిదవ వారం శుక
+ ్రవారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-26-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:పెంతెకోస్తు తరువాతి అయి
+ దవ వారం శనివారం
+DESCRIPTION:పెంతెకోస్తు తరువాతి అ
+ యిదవ వారం శనివారం\nఫిలిప్ప
+ ీయులు 4:15–20 · యోహాను 8:42–47\n\nచది
+ వి ప్రార్థించండి: https://dailywordreflect
+ ions.org/?d=2027-06-26&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-06-26&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పెంతెకోస
+ ్తు తరువాతి అయిదవ వారం శని
+ వారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-27-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:పెంతెకోస్తు తరువాతి ఆరవ
+  ఆదివారం
+DESCRIPTION:పెంతెకోస్తు తరువాతి ఆ
+ రవ ఆదివారం\nలూకా 17:1–10 · నిర్గ
+ మకాండము 30:34–38 · 2 సమూయేలు 3:17–21 ·
+  కీర్తన 20:1–9 · యెషయా 14:22–27 · అపొ
+ స్తలుల కార్యములు 17:22–34 · 1 కొర
+ ింథీయులకు 12:12–26 · లూకా 15:1–7\n\nచ
+ దివి ప్రార్థించండి: https://dailywordr
+ eflections.org/?d=2027-06-27&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-06-27&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పెంతెకోస
+ ్తు తరువాతి ఆరవ ఆదివారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-28-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:మార్ ఇరేనియస్
+DESCRIPTION:పెంతెకోస్తు తరువాతి ఆ
+ రవ వారం సోమవారం · మార్ ఇరేన
+ ియస్\n2 తిమోతికి 2:14–16 · యోహాను
+  15:16–17\n\nచదివి ప్రార్థించండి: 
+ https://dailywordreflections.org/?d=2027-06-28&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-06-28&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: మార్ ఇరేన
+ ియస్
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-29-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+SUMMARY:అపొస్తలులైన పునీత పేతుర
+ ు పౌలులు
+DESCRIPTION:అపొస్తలులైన పునీత పేత
+ ురు పౌలులు\nమత్తయి 16:13–20 · ఆది
+ కాండము 12:1–8 · సామెతలు 13:1–9 · దా
+ నియేలు 1:1–9 · యెషయా 43:1–7 · అపొస
+ ్తలుల కార్యములు 12:6–19 · 2 తిమో
+ తికి 4:6–10 · యోహాను 21:15–19\n\nచదివ
+ ి ప్రార్థించండి: https://dailywordreflection
+ s.org/?d=2027-06-29&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-06-29&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: అపొస్తలు
+ లైన పునీత పేతురు పౌలులు
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-30-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:పన్నిద్దరు అపొస్తలులు · 
+ పెంతెకోస్తు తరువాతి ఆరవ వా
+ రం బుధవారం
+DESCRIPTION:పన్నిద్దరు అపొస్తలులు
+  · పెంతెకోస్తు తరువాతి ఆరవ 
+ వారం బుధవారం\n2 కొరింథీయులక
+ ు 6:1–10 · మార్కు 3:13–19\n\nచదివి ప్
+ రార్థించండి: https://dailywordreflections.org/?d=2
+ 027-06-30&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-06-30&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పన్నిద్ద
+ రు అపొస్తలులు · పెంతెకోస్త
+ ు తరువాతి ఆరవ వారం బుధవారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-01-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:ప్రధాన యాజకుడైన అహరోను
+DESCRIPTION:పెంతెకోస్తు తరువాతి ఆ
+ రవ వారం గురువారం · ప్రధాన య
+ ాజకుడైన అహరోను\nహెబ్రీయులక
+ ు 5:1–4 · లూకా 1:5–10\n\nచదివి ప్రార
+ ్థించండి: https://dailywordreflections.org/?d=2027-07-01
+ &r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-07-01&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: ప్రధాన యా
+ జకుడైన అహరోను
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-02-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+SUMMARY:మొదటి శుక్రవారం
+DESCRIPTION:పెంతెకోస్తు తరువాతి ఆ
+ రవ వారం శుక్రవారం · మొదటి శ
+ ుక్రవారం\n2 కొరింథీయులకు 8:1–7
+  · యోహాను 10:31–39\n\nచదివి ప్రార్
+ థించండి: https://dailywordreflections.org/?d=2027-07-02&r=
+ smk&l=te
+URL:https://dailywordreflections.org/?d=2027-07-02&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: మొదటి శుక
+ ్రవారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-03-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:అపొస్తలుడైన పునీత తోమా 
+ దుక్రోనో
+DESCRIPTION:అపొస్తలుడైన పునీత తోమ
+ ా దుక్రోనో\nయోహాను 14:1–6 · ఆది
+ కాండము 12:1–9 · సామెతలు 4:10–18 · యో
+ బు 23:1–7 · యెషయా 52:1–15 · 1 పేతురు 2:1
+ 5–17 · 1 కొరింథీయులకు 4:15–21 · యోహ
+ ాను 20:19–29\n\nచదివి ప్రార్థించ
+ ండి: https://dailywordreflections.org/?d=2027-07-03&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-07-03&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: అపొస్తలు
+ డైన పునీత తోమా దుక్రోనో
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-04-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:పెంతెకోస్తు తరువాతి ఏడవ
+  ఆదివారం
+DESCRIPTION:పెంతెకోస్తు తరువాతి ఏ
+ డవ ఆదివారం\nమత్తయి 12:30–37 · లేవ
+ ీయకాండము 16:29–34 · 1 సమూయేలు 4:18–22
+  · హోషేయ 5:1–5 · యెషయా 57:14–21 · అపొ
+ స్తలుల కార్యములు 4:23–31 · ఎఫెస
+ ీయులకు 2:11–22 · మార్కు 3:20–30\n\nచద
+ ివి ప్రార్థించండి: https://dailywordrefl
+ ections.org/?d=2027-07-04&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-07-04&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పెంతెకోస
+ ్తు తరువాతి ఏడవ ఆదివారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-05-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:డెబ్బది ఇద్దరు దూతలు · ప
+ ెంతెకోస్తు తరువాతి ఏడవ వార
+ ం సోమవారం
+DESCRIPTION:డెబ్బది ఇద్దరు దూతలు · 
+ పెంతెకోస్తు తరువాతి ఏడవ వా
+ రం సోమవారం\n2 కొరింథీయులకు 10:
+ 3–11 · లూకా 10:1–12\n\nచదివి ప్రార్
+ థించండి: https://dailywordreflections.org/?d=2027-07-05&r=
+ smk&l=te
+URL:https://dailywordreflections.org/?d=2027-07-05&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: డెబ్బది ఇ
+ ద్దరు దూతలు · పెంతెకోస్తు త
+ రువాతి ఏడవ వారం సోమవారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-06-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+SUMMARY:పులిక్కోట్టిల్ జోసెఫ్ ర
+ ంబాన్ · పునీత మరియ గొరెట్టి
+DESCRIPTION:పెంతెకోస్తు తరువాతి ఏ
+ డవ వారం మంగళవారం · పులిక్కో
+ ట్టిల్ జోసెఫ్ రంబాన్ · పునీ
+ త మరియ గొరెట్టి\nహెబ్రీయుల
+ కు 13:7–16 · మత్తయి 24:45–51\n\nచదివి ప
+ ్రార్థించండి: https://dailywordreflections.org/?
+ d=2027-07-06&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-07-06&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పులిక్కో
+ ట్టిల్ జోసెఫ్ రంబాన్ · పునీ
+ త మరియ గొరెట్టి
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-07-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+SUMMARY:పెంతెకోస్తు తరువాతి ఏడవ
+  వారం బుధవారం
+DESCRIPTION:పెంతెకోస్తు తరువాతి ఏ
+ డవ వారం బుధవారం\n2 కొరింథీయు
+ లకు 11:1–6 · యోహాను 11:7–16\n\nచదివి 
+ ప్రార్థించండి: https://dailywordreflections.or
+ g/?d=2027-07-07&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-07-07&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పెంతెకోస
+ ్తు తరువాతి ఏడవ వారం బుధవా
+ రం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-08-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270709
+SUMMARY:పెంతెకోస్తు తరువాతి ఏడవ
+  వారం గురువారం
+DESCRIPTION:పెంతెకోస్తు తరువాతి ఏ
+ డవ వారం గురువారం\nఫిలేమోను 1
+ 7–22 · మత్తయి 16:5–12\n\nచదివి ప్రా
+ ర్థించండి: https://dailywordreflections.org/?d=2027-07
+ -08&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-07-08&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పెంతెకోస
+ ్తు తరువాతి ఏడవ వారం గురువ
+ ారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-09-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270710
+SUMMARY:పెంతెకోస్తు తరువాతి ఏడవ
+  వారం శుక్రవారం
+DESCRIPTION:పెంతెకోస్తు తరువాతి ఏ
+ డవ వారం శుక్రవారం\nరోమీయుల
+ కు 11:30–36 · మార్కు 11:12–14\n\nచదివి 
+ ప్రార్థించండి: https://dailywordreflections.or
+ g/?d=2027-07-09&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-07-09&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పెంతెకోస
+ ్తు తరువాతి ఏడవ వారం శుక్ర
+ వారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-10-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:పెంతెకోస్తు తరువాతి ఏడవ
+  వారం శనివారం
+DESCRIPTION:పెంతెకోస్తు తరువాతి ఏ
+ డవ వారం శనివారం\nరోమీయులకు 1
+ 1:11–16 · లూకా 9:37–43\n\nచదివి ప్రార
+ ్థించండి: https://dailywordreflections.org/?d=2027-07-10
+ &r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-07-10&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పెంతెకోస
+ ్తు తరువాతి ఏడవ వారం శనివా
+ రం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-11-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:పెంతెకోస్తు తరువాతి ఎని
+ మిదవ ఆదివారం
+DESCRIPTION:పెంతెకోస్తు తరువాతి ఎ
+ నిమిదవ ఆదివారం\nమార్కు 4:1–12 ·
+  నిర్గమకాండము 3:9–15 · యోబు 23:1–7 
+ · యిర్మీయా 7:21–25 · యెషయా 65:13–16 · 1
+  పేతురు 2:4–10 · హెబ్రీయులకు 4:12
+ –16 · మార్కు 4:1–20\n\nచదివి ప్రార
+ ్థించండి: https://dailywordreflections.org/?d=2027-07-11
+ &r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-07-11&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పెంతెకోస
+ ్తు తరువాతి ఎనిమిదవ ఆదివార
+ ం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-12-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270713
+SUMMARY:పెంతెకోస్తు తరువాతి ఎని
+ మిదవ వారం సోమవారం
+DESCRIPTION:పెంతెకోస్తు తరువాతి ఎ
+ నిమిదవ వారం సోమవారం\n2 కొరిం
+ థీయులకు 11:7–15 · మత్తయి 4:18–22\n\nచ
+ దివి ప్రార్థించండి: https://dailywordr
+ eflections.org/?d=2027-07-12&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-07-12&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పెంతెకోస
+ ్తు తరువాతి ఎనిమిదవ వారం స
+ ోమవారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-13-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270714
+SUMMARY:మార్ షీలాస్
+DESCRIPTION:పెంతెకోస్తు తరువాతి ఎ
+ నిమిదవ వారం మంగళవారం · మార్
+  షీలాస్\nరోమీయులకు 14:7–12 · మత్
+ తయి 9:35–38\n\nచదివి ప్రార్థించం
+ డి: https://dailywordreflections.org/?d=2027-07-13&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-07-13&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: మార్ షీలా
+ స్
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-14-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:పెంతెకోస్తు తరువాతి ఎని
+ మిదవ వారం బుధవారం
+DESCRIPTION:పెంతెకోస్తు తరువాతి ఎ
+ నిమిదవ వారం బుధవారం\n1 కొరిం
+ థీయులకు 3:5–9 · మత్తయి 9:27–31\n\nచద
+ ివి ప్రార్థించండి: https://dailywordrefl
+ ections.org/?d=2027-07-14&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-07-14&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పెంతెకోస
+ ్తు తరువాతి ఎనిమిదవ వారం బ
+ ుధవారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-15-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:ఆర్చిబిషప్ మార్ ఈవానియో
+ స్ స్మరణ
+DESCRIPTION:ఆర్చిబిషప్ మార్ ఈవాని
+ యోస్ స్మరణ\nమత్తయి 25:14–30 · నిర
+ ్గమకాండము 3:9–12 · ద్వితీయోపద
+ ేశకాండము 34:1–8 · సీరాకు 7:29–36 · య
+ ెషయా 65:13–16 · అపొస్తలుల కార్య
+ ములు 20:25–35 · హెబ్రీయులకు 13:7–16 
+ · మత్తయి 24:45–51\n\nచదివి ప్రార్
+ థించండి: https://dailywordreflections.org/?d=2027-07-15&r=
+ smk&l=te
+URL:https://dailywordreflections.org/?d=2027-07-15&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: ఆర్చిబిష
+ ప్ మార్ ఈవానియోస్ స్మరణ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-16-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270717
+SUMMARY:కార్మెల్ పర్వత మాత · పెం
+ తెకోస్తు తరువాతి ఎనిమిదవ వ
+ ారం శుక్రవారం
+DESCRIPTION:కార్మెల్ పర్వత మాత · పె
+ ంతెకోస్తు తరువాతి ఎనిమిదవ 
+ వారం శుక్రవారం\nగలతీయులకు 4:
+ 4–7 · లూకా 11:27–28\n\nచదివి ప్రార్
+ థించండి: https://dailywordreflections.org/?d=2027-07-16&r=
+ smk&l=te
+URL:https://dailywordreflections.org/?d=2027-07-16&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: కార్మెల్ 
+ పర్వత మాత · పెంతెకోస్తు తరు
+ వాతి ఎనిమిదవ వారం శుక్రవార
+ ం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-17-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:రోమా పునీత అలెక్సియస్
+DESCRIPTION:పెంతెకోస్తు తరువాతి ఎ
+ నిమిదవ వారం శనివారం · రోమా 
+ పునీత అలెక్సియస్\n2 కొరింథీ
+ యులకు 2:12–17 · లూకా 4:16–19\n\nచదివి 
+ ప్రార్థించండి: https://dailywordreflections.or
+ g/?d=2027-07-17&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-07-17&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: రోమా పునీ
+ త అలెక్సియస్
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-18-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:పెంతెకోస్తు తరువాతి తొమ
+ ్మిదవ ఆదివారం
+DESCRIPTION:పెంతెకోస్తు తరువాతి త
+ ొమ్మిదవ ఆదివారం\nమత్తయి 13:24–
+ 35 · ద్వితీయోపదేశకాండము 4:1–6 · 
+ సీరాకు 13:1–7 · కీర్తన 22:1–11 · యెష
+ యా 24:1–5 · అపొస్తలుల కార్యముల
+ ు 28:11–22 · 1 కొరింథీయులకు 6:1–11 · ల
+ ూకా 14:7–11\n\nచదివి ప్రార్థించం
+ డి: https://dailywordreflections.org/?d=2027-07-18&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-07-18&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పెంతెకోస
+ ్తు తరువాతి తొమ్మిదవ ఆదివా
+ రం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-19-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:మోర్త్ మక్రీనా
+DESCRIPTION:పెంతెకోస్తు తరువాతి త
+ ొమ్మిదవ వారం సోమవారం · మోర్
+ త్ మక్రీనా\n2 థెస్సలొనీకయుల
+ కు 2:7–12 · మార్కు 8:11–13\n\nచదివి ప
+ ్రార్థించండి: https://dailywordreflections.org/?
+ d=2027-07-19&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-07-19&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: మోర్త్ మక
+ ్రీనా
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-20-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:ప్రవక్తయైన ఏలీయా · పెంతె
+ కోస్తు తరువాతి తొమ్మిదవ వా
+ రం మంగళవారం
+DESCRIPTION:ప్రవక్తయైన ఏలీయా · పెం
+ తెకోస్తు తరువాతి తొమ్మిదవ 
+ వారం మంగళవారం\nకొలొస్సయులక
+ ు 2:16–19 · మార్కు 9:9–13\n\nచదివి ప్
+ రార్థించండి: https://dailywordreflections.org/?d=2
+ 027-07-20&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-07-20&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: ప్రవక్తయ
+ ైన ఏలీయా · పెంతెకోస్తు తరువ
+ ాతి తొమ్మిదవ వారం మంగళవారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-21-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270722
+SUMMARY:ప్రవక్తయైన దానియేలు · పె
+ ంతెకోస్తు తరువాతి తొమ్మిద
+ వ వారం బుధవారం
+DESCRIPTION:ప్రవక్తయైన దానియేలు · 
+ పెంతెకోస్తు తరువాతి తొమ్మ
+ ిదవ వారం బుధవారం\nరోమీయులక
+ ు 15:1–6 · మత్తయి 13:31–35\n\nచదివి ప్
+ రార్థించండి: https://dailywordreflections.org/?d=2
+ 027-07-21&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-07-21&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: ప్రవక్తయ
+ ైన దానియేలు · పెంతెకోస్తు త
+ రువాతి తొమ్మిదవ వారం బుధవా
+ రం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-22-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:పునీత మరియ మగ్దలేనా · పె
+ ంతెకోస్తు తరువాతి తొమ్మిద
+ వ వారం గురువారం
+DESCRIPTION:పునీత మరియ మగ్దలేనా · ప
+ ెంతెకోస్తు తరువాతి తొమ్మి
+ దవ వారం గురువారం\n2 కొరింథీయ
+ ులకు 5:17–21 · యోహాను 20:1–2\, 11–18\n\nచ
+ దివి ప్రార్థించండి: https://dailywordr
+ eflections.org/?d=2027-07-22&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-07-22&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పునీత మరి
+ య మగ్దలేనా · పెంతెకోస్తు తర
+ ువాతి తొమ్మిదవ వారం గురువా
+ రం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-23-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:ప్రవక్తయైన యెహెజ్కేలు · 
+ పెంతెకోస్తు తరువాతి తొమ్మ
+ ిదవ వారం శుక్రవారం
+DESCRIPTION:ప్రవక్తయైన యెహెజ్కేలు
+  · పెంతెకోస్తు తరువాతి తొమ్
+ మిదవ వారం శుక్రవారం\nకొలొస
+ ్సయులకు 1:12–14 · మత్తయి 24:3–14\n\nచ
+ దివి ప్రార్థించండి: https://dailywordr
+ eflections.org/?d=2027-07-23&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-07-23&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: ప్రవక్తయ
+ ైన యెహెజ్కేలు · పెంతెకోస్త
+ ు తరువాతి తొమ్మిదవ వారం శు
+ క్రవారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-24-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+SUMMARY:పునీత షర్బెల్
+DESCRIPTION:పెంతెకోస్తు తరువాతి త
+ ొమ్మిదవ వారం శనివారం · పునీ
+ త షర్బెల్\n2 కొరింథీయులకు 3:12
+ –18 · లూకా 9:57–62\n\nచదివి ప్రార్థ
+ ించండి: https://dailywordreflections.org/?d=2027-07-24&r=smk
+ &l=te
+URL:https://dailywordreflections.org/?d=2027-07-24&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పునీత షర్
+ బెల్
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-25-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:పెంతెకోస్తు తరువాతి పదవ
+  ఆదివారం
+DESCRIPTION:పెంతెకోస్తు తరువాతి ప
+ దవ ఆదివారం\nలూకా 9:12–17 · నిర్గ
+ మకాండము 15:23–27 · యోబు 42:7–17 · కీర
+ ్తన 112:1–10 · యెషయా 57:14–21 · అపొస్త
+ లుల కార్యములు 28:23–30 · రోమీయు
+ లకు 10:5–13 · మత్తయి 18:1–14\n\nచదివి 
+ ప్రార్థించండి: https://dailywordreflections.or
+ g/?d=2027-07-25&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-07-25&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పెంతెకోస
+ ్తు తరువాతి పదవ ఆదివారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-26-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270727
+SUMMARY:పెంతెకోస్తు తరువాతి పదవ
+  వారం సోమవారం
+DESCRIPTION:పెంతెకోస్తు తరువాతి ప
+ దవ వారం సోమవారం\n2 కొరింథీయు
+ లకు 7:10–16 · లూకా 13:31–35\n\nచదివి ప్
+ రార్థించండి: https://dailywordreflections.org/?d=2
+ 027-07-26&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-07-26&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పెంతెకోస
+ ్తు తరువాతి పదవ వారం సోమవా
+ రం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-27-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270728
+SUMMARY:పెంతెకోస్తు తరువాతి పదవ
+  వారం మంగళవారం
+DESCRIPTION:పెంతెకోస్తు తరువాతి ప
+ దవ వారం మంగళవారం\n2 కొరింథీయ
+ ులకు 5:6–10 · లూకా 13:6–9\n\nచదివి ప్
+ రార్థించండి: https://dailywordreflections.org/?d=2
+ 027-07-27&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-07-27&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పెంతెకోస
+ ్తు తరువాతి పదవ వారం మంగళవ
+ ారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-28-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:మోర్త్ అల్ఫోన్సా
+DESCRIPTION:పెంతెకోస్తు తరువాతి ప
+ దవ వారం బుధవారం · మోర్త్ అల
+ ్ఫోన్సా\nగలతీయులకు 2:19–21 · యో
+ హాను 12:24–26\n\nచదివి ప్రార్థిం
+ చండి: https://dailywordreflections.org/?d=2027-07-28&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-07-28&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: మోర్త్ అల
+ ్ఫోన్సా
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-29-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:బేతనియ మార్త\, మరియ\, లాజర
+ ు
+DESCRIPTION:పెంతెకోస్తు తరువాతి ప
+ దవ వారం గురువారం · బేతనియ మ
+ ార్త\, మరియ\, లాజరు\nహెబ్రీయు
+ లకు 13:1–6 · లూకా 10:38–42\n\nచదివి ప్
+ రార్థించండి: https://dailywordreflections.org/?d=2
+ 027-07-29&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-07-29&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: బేతనియ మా
+ ర్త\, మరియ\, లాజరు
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-30-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:పెంతెకోస్తు తరువాతి పదవ
+  వారం శుక్రవారం
+DESCRIPTION:పెంతెకోస్తు తరువాతి ప
+ దవ వారం శుక్రవారం\n1 థెస్సలొ
+ నీకయులకు 5:1–6 · లూకా 4:42–44\n\nచది
+ వి ప్రార్థించండి: https://dailywordreflect
+ ions.org/?d=2027-07-30&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-07-30&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పెంతెకోస
+ ్తు తరువాతి పదవ వారం శుక్ర
+ వారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-31-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:లొయోలా పునీత ఇగ్నేషియస్
+DESCRIPTION:పెంతెకోస్తు తరువాతి ప
+ దవ వారం శనివారం · లొయోలా పు
+ నీత ఇగ్నేషియస్\n1 కొరింథీయు
+ లకు 10:31–11:1 · లూకా 14:25–33\n\nచదివి ప
+ ్రార్థించండి: https://dailywordreflections.org/?
+ d=2027-07-31&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-07-31&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: లొయోలా పు
+ నీత ఇగ్నేషియస్
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-01-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:పెంతెకోస్తు తరువాతి పదక
+ ొండవ ఆదివారం · ఆదివారపు బడి
+  దినము
+DESCRIPTION:పెంతెకోస్తు తరువాతి ప
+ దకొండవ ఆదివారం · ఆదివారపు బ
+ డి దినము\nమత్తయి 18:15–20 · లేవీయ
+ కాండము 19:13–18 · యెహోషువ 23:7–14 · మ
+ లాకీ 4:1–6 · సీరాకు 7:29–36 · యాకోబ
+ ు 2:14–26 · 1 కొరింథీయులకు 14:26–33 · 
+ మార్కు 6:7–13\n\nచదివి ప్రార్థి
+ ంచండి: https://dailywordreflections.org/?d=2027-08-01&r=smk&l=
+ te
+URL:https://dailywordreflections.org/?d=2027-08-01&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పెంతెకోస
+ ్తు తరువాతి పదకొండవ ఆదివార
+ ం · ఆదివారపు బడి దినము
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-02-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:పెంతెకోస్తు తరువాతి పదక
+ ొండవ వారం సోమవారం
+DESCRIPTION:పెంతెకోస్తు తరువాతి ప
+ దకొండవ వారం సోమవారం\nరోమీయ
+ ులకు 6:1–5 · మత్తయి 12:43–45\n\nచదివి
+  ప్రార్థించండి: https://dailywordreflections.o
+ rg/?d=2027-08-02&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-08-02&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పెంతెకోస
+ ్తు తరువాతి పదకొండవ వారం స
+ ోమవారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-03-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:పెంతెకోస్తు తరువాతి పదక
+ ొండవ వారం మంగళవారం
+DESCRIPTION:పెంతెకోస్తు తరువాతి ప
+ దకొండవ వారం మంగళవారం\n1 కొరి
+ ంథీయులకు 14:20–25 · యోహాను 13:31–35\n\n
+ చదివి ప్రార్థించండి: https://dailywo
+ rdreflections.org/?d=2027-08-03&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-08-03&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పెంతెకోస
+ ్తు తరువాతి పదకొండవ వారం మ
+ ంగళవారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-04-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:పునీత జాన్ మరియ వియాన్న
+ ీ
+DESCRIPTION:పెంతెకోస్తు తరువాతి ప
+ దకొండవ వారం బుధవారం · పునీత
+  జాన్ మరియ వియాన్నీ\n1 తిమోత
+ ికి 4:11–16 · మత్తయి 9:35–38\n\nచదివి 
+ ప్రార్థించండి: https://dailywordreflections.or
+ g/?d=2027-08-04&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-08-04&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పునీత జాన
+ ్ మరియ వియాన్నీ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-05-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:పారశ్శాల పీఠము స్థాపన ద
+ ినము
+DESCRIPTION:పెంతెకోస్తు తరువాతి ప
+ దకొండవ వారం గురువారం · పారశ
+ ్శాల పీఠము స్థాపన దినము\n2 క
+ ొరింథీయులకు 11:30–33 · మత్తయి 4:12
+ –17\n\nచదివి ప్రార్థించండి: https:
+ //dailywordreflections.org/?d=2027-08-05&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-08-05&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పారశ్శాల 
+ పీఠము స్థాపన దినము
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-06-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:మన ప్రభువు యొక్క రూపాంత
+ రము
+DESCRIPTION:మన ప్రభువు యొక్క రూపాం
+ తరము\nమత్తయి 17:1–8 · నిర్గమకాం
+ డము 19:24–20:6 · ద్వితీయోపదేశకాం
+ డము 16:13–17 · కీర్తన 24:1–10 · యెషయా 
+ 60:8–14 · 2 పేతురు 1:16–21 · రోమీయులక
+ ు 11:25–36 · లూకా 9:28–36\n\nచదివి ప్రా
+ ర్థించండి: https://dailywordreflections.org/?d=2027-08
+ -06&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-08-06&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: మన ప్రభువ
+ ు యొక్క రూపాంతరము
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-07-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:రూపాంతరము తరువాతి శనివా
+ రం
+DESCRIPTION:రూపాంతరము తరువాతి శని
+ వారం\nరోమీయులకు 9:30–33 · మత్తయ
+ ి 14:34–36\n\nచదివి ప్రార్థించండ
+ ి: https://dailywordreflections.org/?d=2027-08-07&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-08-07&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: రూపాంతరమ
+ ు తరువాతి శనివారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-08-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:రూపాంతరము తరువాతి మొదటి
+  ఆదివారం
+DESCRIPTION:రూపాంతరము తరువాతి మొద
+ టి ఆదివారం\nమార్కు 4:21–34 · ద్వ
+ ితీయోపదేశకాండము 25:13–16 · 1 సమూ
+ యేలు 2:31–36 · 1 రాజులు 18:36–46 · యెహ
+ ెజ్కేలు 7:1–4 · యాకోబు 4:7–10 · ఫి
+ లిప్పీయులు 4:8–20 · మత్తయి 21:28–32
+ \n\nచదివి ప్రార్థించండి: https://dai
+ lywordreflections.org/?d=2027-08-08&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-08-08&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: రూపాంతరమ
+ ు తరువాతి మొదటి ఆదివారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-09-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270810
+SUMMARY:మార్ మత్తియా శ్లీహా
+DESCRIPTION:రూపాంతరము తరువాతి మొద
+ టి వారం సోమవారం · మార్ మత్త
+ ియా శ్లీహా\nహెబ్రీయులకు 6:9–12
+  · మత్తయి 7:7–12\n\nచదివి ప్రార్థ
+ ించండి: https://dailywordreflections.org/?d=2027-08-09&r=smk
+ &l=te
+URL:https://dailywordreflections.org/?d=2027-08-09&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: మార్ మత్త
+ ియా శ్లీహా
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-10-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:పునీత లారెన్స్
+DESCRIPTION:రూపాంతరము తరువాతి మొద
+ టి వారం మంగళవారం · పునీత లా
+ రెన్స్\n1 కొరింథీయులకు 1:26–31 · 
+ మత్తయి 12:15–21\n\nచదివి ప్రార్థ
+ ించండి: https://dailywordreflections.org/?d=2027-08-10&r=smk
+ &l=te
+URL:https://dailywordreflections.org/?d=2027-08-10&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పునీత లార
+ ెన్స్
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-11-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270812
+SUMMARY:ప్రవక్తయైన మీకా · పునీత 
+ క్లారా
+DESCRIPTION:రూపాంతరము తరువాతి మొద
+ టి వారం బుధవారం · ప్రవక్తయై
+ న మీకా · పునీత క్లారా\nహెబ్ర
+ ీయులకు 8:7–13 · యోహాను 12:44–50\n\nచద
+ ివి ప్రార్థించండి: https://dailywordrefl
+ ections.org/?d=2027-08-11&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-08-11&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: ప్రవక్తయ
+ ైన మీకా · పునీత క్లారా
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-12-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:పునీత సూసన్నా
+DESCRIPTION:రూపాంతరము తరువాతి మొద
+ టి వారం గురువారం · పునీత సూ
+ సన్నా\nహెబ్రీయులకు 3:7–11 · యోహ
+ ాను 8:12–20\n\nచదివి ప్రార్థించం
+ డి: https://dailywordreflections.org/?d=2027-08-12&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-08-12&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పునీత సూస
+ న్నా
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-13-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+SUMMARY:మార్ హిప్పొలిటస్ · పునీత
+  జాన్ బెర్క్‌మన్స్
+DESCRIPTION:రూపాంతరము తరువాతి మొద
+ టి వారం శుక్రవారం · మార్ హి
+ ప్పొలిటస్ · పునీత జాన్ బెర్
+ క్‌మన్స్\nఫిలిప్పీయులు 3:8–11 
+ · మత్తయి 19:27–29\n\nచదివి ప్రార్
+ థించండి: https://dailywordreflections.org/?d=2027-08-13&r=
+ smk&l=te
+URL:https://dailywordreflections.org/?d=2027-08-13&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: మార్ హిప్
+ పొలిటస్ · పునీత జాన్ బెర్క్
+ ‌మన్స్
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-14-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:పునీత మాక్సిమిలియన్ కోల
+ ్బే
+DESCRIPTION:రూపాంతరము తరువాతి మొద
+ టి వారం శనివారం · పునీత మాక
+ ్సిమిలియన్ కోల్బే\nహెబ్రీయ
+ ులకు 2:1–4 · యోహాను 15:18–21\n\nచదివి
+  ప్రార్థించండి: https://dailywordreflections.o
+ rg/?d=2027-08-14&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-08-14&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పునీత మాక
+ ్సిమిలియన్ కోల్బే
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-15-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:షూనోయో: దేవుని తల్లియైన 
+ మరియ మోక్షారోపణము
+DESCRIPTION:షూనోయో: దేవుని తల్లియై
+ న మరియ మోక్షారోపణము\nమత్తయ
+ ి 12:46–50 · ఆదికాండము 3:14–18 · యెహో
+ షువ 4:1–14 · కీర్తన 45:9–17 · యెషయా 45
+ :9–19 · అపొస్తలుల కార్యములు 7:44
+ –53 · హెబ్రీయులకు 9:1–12 · యోహాన
+ ు 19:25–27\n\nచదివి ప్రార్థించండ
+ ి: https://dailywordreflections.org/?d=2027-08-15&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-08-15&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: షూనోయో: ద
+ ేవుని తల్లియైన మరియ మోక్షా
+ రోపణము
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-16-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:రూపాంతరము తరువాతి రెండవ
+  వారం సోమవారం
+DESCRIPTION:రూపాంతరము తరువాతి రెం
+ డవ వారం సోమవారం\nకొలొస్సయు
+ లకు 1:15–20 · యోహాను 6:60–66\n\nచదివి 
+ ప్రార్థించండి: https://dailywordreflections.or
+ g/?d=2027-08-16&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-08-16&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: రూపాంతరమ
+ ు తరువాతి రెండవ వారం సోమవా
+ రం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-17-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:రూపాంతరము తరువాతి రెండవ
+  వారం మంగళవారం
+DESCRIPTION:రూపాంతరము తరువాతి రెం
+ డవ వారం మంగళవారం\n2 కొరింథీయ
+ ులకు 1:8–11 · మార్కు 7:14–16\n\nచదివి
+  ప్రార్థించండి: https://dailywordreflections.o
+ rg/?d=2027-08-17&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-08-17&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: రూపాంతరమ
+ ు తరువాతి రెండవ వారం మంగళవ
+ ారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-18-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270819
+SUMMARY:రూపాంతరము తరువాతి రెండవ
+  వారం బుధవారం
+DESCRIPTION:రూపాంతరము తరువాతి రెం
+ డవ వారం బుధవారం\nరోమీయులకు 5
+ :15–21 · లూకా 7:1–10\n\nచదివి ప్రార్
+ థించండి: https://dailywordreflections.org/?d=2027-08-18&r=
+ smk&l=te
+URL:https://dailywordreflections.org/?d=2027-08-18&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: రూపాంతరమ
+ ు తరువాతి రెండవ వారం బుధవా
+ రం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-19-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270820
+SUMMARY:రూపాంతరము తరువాతి రెండవ
+  వారం గురువారం
+DESCRIPTION:రూపాంతరము తరువాతి రెం
+ డవ వారం గురువారం\nహెబ్రీయు
+ లకు 3:12–19 · మార్కు 5:35–43\n\nచదివి 
+ ప్రార్థించండి: https://dailywordreflections.or
+ g/?d=2027-08-19&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-08-19&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: రూపాంతరమ
+ ు తరువాతి రెండవ వారం గురువ
+ ారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-20-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+SUMMARY:పునీత బెర్నార్డ్
+DESCRIPTION:రూపాంతరము తరువాతి రెం
+ డవ వారం శుక్రవారం · పునీత బ
+ ెర్నార్డ్\n2 కొరింథీయులకు 13:1
+ 1–13 · మత్తయి 6:22–23\n\nచదివి ప్రా
+ ర్థించండి: https://dailywordreflections.org/?d=2027-08
+ -20&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-08-20&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పునీత బెర
+ ్నార్డ్
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-21-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:పోపు పునీత పదియవ పయస్
+DESCRIPTION:రూపాంతరము తరువాతి రెం
+ డవ వారం శనివారం · పోపు పునీ
+ త పదియవ పయస్\nహెబ్రీయులకు 13:2
+ 0–25 · యోహాను 16:25–27\n\nచదివి ప్రా
+ ర్థించండి: https://dailywordreflections.org/?d=2027-08
+ -21&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-08-21&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పోపు పునీ
+ త పదియవ పయస్
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-22-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+SUMMARY:రూపాంతరము తరువాతి మూడవ 
+ ఆదివారం
+DESCRIPTION:రూపాంతరము తరువాతి మూడ
+ వ ఆదివారం\nలూకా 11:5–13 · ఆదికాం
+ డము 6:1–12 · ప్రసంగి 5:1–7 · సీరాక
+ ు 4:1–10 · యెషయా 43:1–7 · 2 పేతురు 3:1–7
+  · 2 కొరింథీయులకు 12:1–10 · లూకా 18:
+ 9–14\n\nచదివి ప్రార్థించండి: https
+ ://dailywordreflections.org/?d=2027-08-22&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-08-22&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: రూపాంతరమ
+ ు తరువాతి మూడవ ఆదివారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-23-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270824
+SUMMARY:మోన్సిన్యోర్ జోసెఫ్ కుళ
+ ింజాలిల్
+DESCRIPTION:రూపాంతరము తరువాతి మూడ
+ వ వారం సోమవారం · మోన్సిన్యో
+ ర్ జోసెఫ్ కుళింజాలిల్\nహెబ
+ ్రీయులకు 13:7–16 · మత్తయి 24:45–51\n\n
+ చదివి ప్రార్థించండి: https://dailywo
+ rdreflections.org/?d=2027-08-23&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-08-23&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: మోన్సిన్
+ యోర్ జోసెఫ్ కుళింజాలిల్
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-24-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270825
+SUMMARY:రూపాంతరము తరువాతి మూడవ 
+ వారం మంగళవారం
+DESCRIPTION:రూపాంతరము తరువాతి మూడ
+ వ వారం మంగళవారం\n1 కొరింథీయు
+ లకు 2:1–5 · లూకా 17:3–10\n\nచదివి ప్ర
+ ార్థించండి: https://dailywordreflections.org/?d=2027
+ -08-24&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-08-24&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: రూపాంతరమ
+ ు తరువాతి మూడవ వారం మంగళవా
+ రం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-25-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:మార్ తీతోస్ (పునీత తీతు)
+DESCRIPTION:రూపాంతరము తరువాతి మూడ
+ వ వారం బుధవారం · మార్ తీతోస
+ ్ (పునీత తీతు)\nతీతు 2:1–5 · మార్
+ కు 6:30–44\n\nచదివి ప్రార్థించండ
+ ి: https://dailywordreflections.org/?d=2027-08-25&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-08-25&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: మార్ తీతో
+ స్ (పునీత తీతు)
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-26-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:యాకోబు మార్ బర్నబాస్ స్
+ మరణ
+DESCRIPTION:రూపాంతరము తరువాతి మూడ
+ వ వారం గురువారం · యాకోబు మా
+ ర్ బర్నబాస్ స్మరణ\nహెబ్రీయ
+ ులకు 13:7–16 · మత్తయి 24:45–51 · యోహా
+ ను 10:11–18\n\nచదివి ప్రార్థించం
+ డి: https://dailywordreflections.org/?d=2027-08-26&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-08-26&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: యాకోబు మా
+ ర్ బర్నబాస్ స్మరణ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-27-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+SUMMARY:పునీత మోనికా
+DESCRIPTION:రూపాంతరము తరువాతి మూడ
+ వ వారం శుక్రవారం · పునీత మో
+ నికా\n1 కొరింథీయులకు 14:6–11 · మత
+ ్తయి 10:40–42\n\nచదివి ప్రార్థిం
+ చండి: https://dailywordreflections.org/?d=2027-08-27&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-08-27&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పునీత మోన
+ ికా
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-28-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:పునీత అగస్టీను
+DESCRIPTION:రూపాంతరము తరువాతి మూడ
+ వ వారం శనివారం · పునీత అగస్
+ టీను\nరోమీయులకు 8:26–30 · యోహాన
+ ు 15:1–10\n\nచదివి ప్రార్థించండి
+ : https://dailywordreflections.org/?d=2027-08-28&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-08-28&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పునీత అగస
+ ్టీను
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-29-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:రూపాంతరము తరువాతి నాలుగ
+ వ ఆదివారం
+DESCRIPTION:రూపాంతరము తరువాతి నాల
+ ుగవ ఆదివారం\nమత్తయి 20:20–28 · ద్
+ వితీయోపదేశకాండము 18:1–8 · 2 దిన
+ వృత్తాంతములు 19:8–11 · కీర్తన 119
+ :1–8 · యెహెజ్కేలు 47:1–12 · 1 పేతుర
+ ు 4:1–11 · ఫిలిప్పీయులు 2:1–11 · మా
+ ర్కు 10:35–45\n\nచదివి ప్రార్థిం
+ చండి: https://dailywordreflections.org/?d=2027-08-29&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-08-29&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: రూపాంతరమ
+ ు తరువాతి నాలుగవ ఆదివారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-30-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270830
+DTEND;VALUE=DATE:20270831
+SUMMARY:అరిమతయియ యోసేపు మరియు న
+ ీకొదేము
+DESCRIPTION:రూపాంతరము తరువాతి నాల
+ ుగవ వారం సోమవారం · అరిమతయియ
+  యోసేపు మరియు నీకొదేము\n2 కొ
+ రింథీయులకు 11:7–15 · యోహాను 19:38–4
+ 2\n\nచదివి ప్రార్థించండి: https://da
+ ilywordreflections.org/?d=2027-08-30&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-08-30&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: అరిమతయియ 
+ యోసేపు మరియు నీకొదేము
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-31-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:రూపాంతరము తరువాతి నాలుగ
+ వ వారం మంగళవారం
+DESCRIPTION:రూపాంతరము తరువాతి నాల
+ ుగవ వారం మంగళవారం\nరోమీయుల
+ కు 8:18–25 · యోహాను 7:32–36\n\nచదివి ప
+ ్రార్థించండి: https://dailywordreflections.org/?
+ d=2027-08-31&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-08-31&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: రూపాంతరమ
+ ు తరువాతి నాలుగవ వారం మంగళ
+ వారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-01-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:ఎనిమిది దినముల ఉపవాసము 
+ ఆరంభము · ప్రవక్తయైన యెహోషు
+ వ
+DESCRIPTION:రూపాంతరము తరువాతి నాల
+ ుగవ వారం బుధవారం · ఎనిమిది 
+ దినముల ఉపవాసము ఆరంభము · ప్ర
+ వక్తయైన యెహోషువ\nగలతీయులకు
+  4:1–7 · లూకా 1:26–38\n\nచదివి ప్రార్
+ థించండి: https://dailywordreflections.org/?d=2027-09-01&r=
+ smk&l=te
+URL:https://dailywordreflections.org/?d=2027-09-01&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: ఎనిమిది ద
+ ినముల ఉపవాసము ఆరంభము · ప్రవ
+ క్తయైన యెహోషువ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-02-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+SUMMARY:మార్ షెమావూన్ దస్తూని (స
+ ్తంభవాసి పునీత సిమియోను)
+DESCRIPTION:రూపాంతరము తరువాతి నాల
+ ుగవ వారం గురువారం · మార్ షె
+ మావూన్ దస్తూని (స్తంభవాసి 
+ పునీత సిమియోను)\nహెబ్రీయుల
+ కు 4:14–16 · లూకా 1:39–45\n\nచదివి ప్ర
+ ార్థించండి: https://dailywordreflections.org/?d=2027
+ -09-02&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-09-02&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: మార్ షెమా
+ వూన్ దస్తూని (స్తంభవాసి పు
+ నీత సిమియోను)
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-03-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+SUMMARY:రూపాంతరము తరువాతి నాలుగ
+ వ వారం శుక్రవారం
+DESCRIPTION:రూపాంతరము తరువాతి నాల
+ ుగవ వారం శుక్రవారం\n1 థెస్సల
+ ొనీకయులకు 4:1–8 · లూకా 1:46–56\n\nచద
+ ివి ప్రార్థించండి: https://dailywordrefl
+ ections.org/?d=2027-09-03&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-09-03&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: రూపాంతరమ
+ ు తరువాతి నాలుగవ వారం శుక్
+ రవారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-04-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:రూపాంతరము తరువాతి నాలుగ
+ వ వారం శనివారం
+DESCRIPTION:రూపాంతరము తరువాతి నాల
+ ుగవ వారం శనివారం\nహెబ్రీయు
+ లకు 7:26–28 · లూకా 2:15–20\n\nచదివి ప్
+ రార్థించండి: https://dailywordreflections.org/?d=2
+ 027-09-04&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-09-04&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: రూపాంతరమ
+ ు తరువాతి నాలుగవ వారం శనివ
+ ారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-05-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:రూపాంతరము తరువాతి అయిదవ
+  ఆదివారం
+DESCRIPTION:రూపాంతరము తరువాతి అయి
+ దవ ఆదివారం\nలూకా 18:1–8 · ద్విత
+ ీయోపదేశకాండము 9:25–29 · 1 సమూయే
+ లు 12:16–25 · సామెతలు 16:1–9 · యెషయా 4
+ 0:1–11 · యాకోబు 1:2–8 · హెబ్రీయులక
+ ు 13:5–6 · లూకా 18:18–30\n\nచదివి ప్రా
+ ర్థించండి: https://dailywordreflections.org/?d=2027-09
+ -05&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-09-05&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: రూపాంతరమ
+ ు తరువాతి అయిదవ ఆదివారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-06-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:రూపాంతరము తరువాతి అయిదవ
+  వారం సోమవారం
+DESCRIPTION:రూపాంతరము తరువాతి అయి
+ దవ వారం సోమవారం\nహెబ్రీయుల
+ కు 5:11–14 · యోహాను 2:1–11\n\nచదివి ప
+ ్రార్థించండి: https://dailywordreflections.org/?
+ d=2027-09-06&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-09-06&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: రూపాంతరమ
+ ు తరువాతి అయిదవ వారం సోమవా
+ రం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-07-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270908
+SUMMARY:రూపాంతరము తరువాతి అయిదవ
+  వారం మంగళవారం
+DESCRIPTION:రూపాంతరము తరువాతి అయి
+ దవ వారం మంగళవారం\nహెబ్రీయు
+ లకు 9:1–11 · మత్తయి 12:46–50\n\nచదివి 
+ ప్రార్థించండి: https://dailywordreflections.or
+ g/?d=2027-09-07&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-09-07&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: రూపాంతరమ
+ ు తరువాతి అయిదవ వారం మంగళవ
+ ారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-08-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:దేవుని తల్లియైన మరియ జన
+ నము
+DESCRIPTION:దేవుని తల్లియైన మరియ జ
+ ననము\nమార్కు 3:31–35 · ఆదికాండమ
+ ు 3:8–15 · పరమగీతము 4:1–9 · కీర్తన 4
+ 5:9–15 · యెషయా 7:1–15 · ప్రకటన 12:1–12 · 
+ రోమీయులకు 6:1–11 · యోహాను 19:25–27\n\
+ nచదివి ప్రార్థించండి: https://dailyw
+ ordreflections.org/?d=2027-09-08&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-09-08&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: దేవుని తల
+ ్లియైన మరియ జననము
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-09-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270910
+SUMMARY:మార్ యోవాక్కీమ్ మరియు మ
+ ోర్త్ హన్నా (పునీతులు యోవా
+ కిము మరియు అన్న)
+DESCRIPTION:రూపాంతరము తరువాతి అయి
+ దవ వారం గురువారం · మార్ యోవ
+ ాక్కీమ్ మరియు మోర్త్ హన్నా
+  (పునీతులు యోవాకిము మరియు అ
+ న్న)\nహెబ్రీయులకు 11:8–16 · లూకా 
+ 8:19–21\n\nచదివి ప్రార్థించండి: ht
+ tps://dailywordreflections.org/?d=2027-09-09&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-09-09&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: మార్ యోవా
+ క్కీమ్ మరియు మోర్త్ హన్నా (
+ పునీతులు యోవాకిము మరియు అన
+ ్న)
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-10-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270911
+SUMMARY:రూపాంతరము తరువాతి అయిదవ
+  వారం శుక్రవారం
+DESCRIPTION:రూపాంతరము తరువాతి అయి
+ దవ వారం శుక్రవారం\n2 కొరింథీ
+ యులకు 7:2–4 · లూకా 14:1–6\n\nచదివి ప
+ ్రార్థించండి: https://dailywordreflections.org/?
+ d=2027-09-10&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-09-10&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: రూపాంతరమ
+ ు తరువాతి అయిదవ వారం శుక్ర
+ వారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-11-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:రూపాంతరము తరువాతి అయిదవ
+  వారం శనివారం
+DESCRIPTION:రూపాంతరము తరువాతి అయి
+ దవ వారం శనివారం\nహెబ్రీయుల
+ కు 11:3–7 · మత్తయి 22:34–40\n\nచదివి ప
+ ్రార్థించండి: https://dailywordreflections.org/?
+ d=2027-09-11&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-09-11&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: రూపాంతరమ
+ ు తరువాతి అయిదవ వారం శనివా
+ రం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-12-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:రూపాంతరము తరువాతి ఆరవ ఆ
+ దివారం
+DESCRIPTION:రూపాంతరము తరువాతి ఆరవ 
+ ఆదివారం\nలూకా 20:27–40 · ఆదికాండ
+ ము 4:1–7 · 1 దినవృత్తాంతములు 29:1
+ –19 · కీర్తన 150:1–6 · యెషయా 43:16–28 · 
+ యాకోబు 1:19–27 · 1 కొరింథీయులకు 3
+ :16–23 · లూకా 21:34–38\n\nచదివి ప్రార
+ ్థించండి: https://dailywordreflections.org/?d=2027-09-12
+ &r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-09-12&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: రూపాంతరమ
+ ు తరువాతి ఆరవ ఆదివారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-13-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270914
+SUMMARY:రూపాంతరము తరువాతి ఆరవ వ
+ ారం సోమవారం
+DESCRIPTION:రూపాంతరము తరువాతి ఆరవ 
+ వారం సోమవారం\nరోమీయులకు 15:30–
+ 33 · మార్కు 11:20–26\n\nచదివి ప్రార
+ ్థించండి: https://dailywordreflections.org/?d=2027-09-13
+ &r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-09-13&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: రూపాంతరమ
+ ు తరువాతి ఆరవ వారం సోమవారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-14-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270915
+SUMMARY:పరిశుద్ధ సిలువ ఉన్నతి (స
+ ్లీబో)
+DESCRIPTION:పరిశుద్ధ సిలువ ఉన్నతి (
+ స్లీబో)\nమత్తయి 24:29–36 · ఆదికాం
+ డము 48:13–20 · సంఖ్యాకాండము 21:4–9 ·
+  1 సమూయేలు 17:37–51 · యెషయా 65:1–7 · అ
+ పొస్తలుల కార్యములు 13:26–39 · గ
+ లతీయులకు 3:1–14 · లూకా 21:5–28\n\nచది
+ వి ప్రార్థించండి: https://dailywordreflect
+ ions.org/?d=2027-09-14&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-09-14&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పరిశుద్ధ 
+ సిలువ ఉన్నతి (స్లీబో)
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-15-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:వ్యాకుల మాత
+DESCRIPTION:స్లీబో తరువాతి బుధవార
+ ం · వ్యాకుల మాత\n2 కొరింథీయుల
+ కు 11:16–22 · లూకా 2:25–35\n\nచదివి ప్ర
+ ార్థించండి: https://dailywordreflections.org/?d=2027
+ -09-15&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-09-15&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: వ్యాకుల మ
+ ాత
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-16-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+SUMMARY:కార్తేజ్ పునీత సిప్రియా
+ ను
+DESCRIPTION:స్లీబో తరువాతి గురువా
+ రం · కార్తేజ్ పునీత సిప్రియ
+ ాను\nఫిలిప్పీయులు 1:3–11 · యోహా
+ ను 17:6–8\n\nచదివి ప్రార్థించండ
+ ి: https://dailywordreflections.org/?d=2027-09-16&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-09-16&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: కార్తేజ్ 
+ పునీత సిప్రియాను
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-17-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+SUMMARY:శ్రీ కిళిలేత్తు చాక్కోచ
+ ్చన్ స్మరణ
+DESCRIPTION:స్లీబో తరువాతి శుక్రవ
+ ారం · శ్రీ కిళిలేత్తు చాక్క
+ ోచ్చన్ స్మరణ\nరోమీయులకు 14:1–6
+  · యోహాను 5:24–29\n\nచదివి ప్రార్
+ థించండి: https://dailywordreflections.org/?d=2027-09-17&r=
+ smk&l=te
+URL:https://dailywordreflections.org/?d=2027-09-17&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: శ్రీ కిళి
+ లేత్తు చాక్కోచ్చన్ స్మరణ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-18-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+SUMMARY:స్లీబో తరువాతి శనివారం
+DESCRIPTION:స్లీబో తరువాతి శనివార
+ ం\nఎఫెసీయులకు 6:10–17 · మత్తయి 16:2
+ 1–23\n\nచదివి ప్రార్థించండి: https
+ ://dailywordreflections.org/?d=2027-09-18&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-09-18&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: స్లీబో తర
+ ువాతి శనివారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-19-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+SUMMARY:స్లీబో తరువాతి మొదటి ఆద
+ ివారం
+DESCRIPTION:స్లీబో తరువాతి మొదటి ఆ
+ దివారం\nలూకా 17:20–35 · ఆదికాండమ
+ ు 42:1–8 · హోషేయ 5:1–7 · దానియేలు 4:1
+ –9 · యెషయా 57:14–21 · అపొస్తలుల కా
+ ర్యములు 3:21–26 · 1 కొరింథీయులక
+ ు 2:10–15 · మార్కు 13:28–37\n\nచదివి ప్
+ రార్థించండి: https://dailywordreflections.org/?d=2
+ 027-09-19&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-09-19&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: స్లీబో తర
+ ువాతి మొదటి ఆదివారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-20-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270921
+SUMMARY:మలంకర పునరైక్య దినము · ప
+ ునరైక్యము (1930) 97వ వార్షికోత్
+ సవము
+DESCRIPTION:మలంకర పునరైక్య దినము · 
+ పునరైక్యము (1930) 97వ వార్షికోత
+ ్సవము\nయోహాను 17:6–16 · ఆదికాండ
+ ము 15:1–21 · నిర్గమకాండము 34:10–28 · 
+ హబక్కూకు 3:17–19 · యెషయా 41:1–7 · 1 య
+ ోహాను 3:11–18 · ఎఫెసీయులకు 4:1–6 · 
+ యోహాను 17:16–23\n\nచదివి ప్రార్థ
+ ించండి: https://dailywordreflections.org/?d=2027-09-20&r=smk
+ &l=te
+URL:https://dailywordreflections.org/?d=2027-09-20&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: మలంకర పున
+ రైక్య దినము · పునరైక్యము (1930)
+  97వ వార్షికోత్సవము
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-21-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270922
+SUMMARY:బెథనీ సహోదరీల స్థాపన ది
+ నము (1925)
+DESCRIPTION:స్లీబో తరువాతి మొదటి వ
+ ారం మంగళవారం · బెథనీ సహోదరీ
+ ల స్థాపన దినము (1925)\nరోమీయులక
+ ు 3:27–31 · యోహాను 15:11–17\n\nచదివి ప్
+ రార్థించండి: https://dailywordreflections.org/?d=2
+ 027-09-21&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-09-21&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: బెథనీ సహో
+ దరీల స్థాపన దినము (1925)
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-22-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270923
+SUMMARY:స్లీబో తరువాతి మొదటి వా
+ రం బుధవారం
+DESCRIPTION:స్లీబో తరువాతి మొదటి వ
+ ారం బుధవారం\nకొలొస్సయులకు 4:
+ 7–9 · యోహాను 10:11–16\n\nచదివి ప్రా
+ ర్థించండి: https://dailywordreflections.org/?d=2027-09
+ -22&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-09-22&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: స్లీబో తర
+ ువాతి మొదటి వారం బుధవారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-23-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:పునీత పాద్రే పియో
+DESCRIPTION:స్లీబో తరువాతి మొదటి వ
+ ారం గురువారం · పునీత పాద్రే
+  పియో\n1 కొరింథీయులకు 14:26–33 · ల
+ ూకా 9:1–6\n\nచదివి ప్రార్థించం
+ డి: https://dailywordreflections.org/?d=2027-09-23&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-09-23&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పునీత పాద
+ ్రే పియో
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-24-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
+SUMMARY:స్లీబో తరువాతి మొదటి వా
+ రం శుక్రవారం
+DESCRIPTION:స్లీబో తరువాతి మొదటి వ
+ ారం శుక్రవారం\n1 కొరింథీయుల
+ కు 12:27–31 · మత్తయి 6:16–18\n\nచదివి ప
+ ్రార్థించండి: https://dailywordreflections.org/?
+ d=2027-09-24&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-09-24&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: స్లీబో తర
+ ువాతి మొదటి వారం శుక్రవారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-25-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270926
+SUMMARY:స్లీబో తరువాతి మొదటి వా
+ రం శనివారం
+DESCRIPTION:స్లీబో తరువాతి మొదటి వ
+ ారం శనివారం\n1 కొరింథీయులకు 
+ 15:12–19 · మార్కు 13:14–23\n\nచదివి ప్ర
+ ార్థించండి: https://dailywordreflections.org/?d=2027
+ -09-25&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-09-25&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: స్లీబో తర
+ ువాతి మొదటి వారం శనివారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-26-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:స్లీబో తరువాతి రెండవ ఆద
+ ివారం
+DESCRIPTION:స్లీబో తరువాతి రెండవ ఆ
+ దివారం\nమత్తయి 15:1–9 · ఆదికాండ
+ ము 42:9–17 · 1 రాజులు 3:5–9 · జ్ఞానగ
+ ్రంథము 6:1–9 · యెషయా 48:12–16 · అపొస
+ ్తలుల కార్యములు 5:17–32 · 1 కొరి
+ ంథీయులకు 3:1–9 · మత్తయి 16:5–12\n\nచ
+ దివి ప్రార్థించండి: https://dailywordr
+ eflections.org/?d=2027-09-26&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-09-26&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: స్లీబో తర
+ ువాతి రెండవ ఆదివారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-27-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20270928
+SUMMARY:పునీత విన్సెంట్ డి పాల్
+DESCRIPTION:స్లీబో తరువాతి రెండవ వ
+ ారం సోమవారం · పునీత విన్సెం
+ ట్ డి పాల్\n1 కొరింథీయులకు 3:10
+ –17 · మత్తయి 25:31–40\n\nచదివి ప్రా
+ ర్థించండి: https://dailywordreflections.org/?d=2027-09
+ -27&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-09-27&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పునీత విన
+ ్సెంట్ డి పాల్
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-28-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20270929
+SUMMARY:జకరియాస్ మార్ అతనాసియోస
+ ్ స్మరణ
+DESCRIPTION:స్లీబో తరువాతి రెండవ వ
+ ారం మంగళవారం · జకరియాస్ మార
+ ్ అతనాసియోస్ స్మరణ\nహెబ్రీ
+ యులకు 13:7–16 · మత్తయి 24:45–51 · యోహ
+ ాను 10:11–18\n\nచదివి ప్రార్థించ
+ ండి: https://dailywordreflections.org/?d=2027-09-28&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-09-28&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: జకరియాస్ 
+ మార్ అతనాసియోస్ స్మరణ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-29-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20270930
+SUMMARY:ప్రధానదూతలైన పునీత మిఖా
+ యేలు\, పునీత గబ్రియేలు\, పున
+ ీత రఫాయేలు · స్లీబో తరువాతి
+  రెండవ వారం బుధవారం
+DESCRIPTION:ప్రధానదూతలైన పునీత మి
+ ఖాయేలు\, పునీత గబ్రియేలు\, ప
+ ునీత రఫాయేలు · స్లీబో తరువా
+ తి రెండవ వారం బుధవారం\nగలతీ
+ యులకు 1:6–10 · యోహాను 1:47–51\n\nచదివ
+ ి ప్రార్థించండి: https://dailywordreflection
+ s.org/?d=2027-09-29&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-09-29&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: ప్రధానదూ
+ తలైన పునీత మిఖాయేలు\, పునీత 
+ గబ్రియేలు\, పునీత రఫాయేలు · 
+ స్లీబో తరువాతి రెండవ వారం 
+ బుధవారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-30-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:పునీత జెరోము
+DESCRIPTION:స్లీబో తరువాతి రెండవ వ
+ ారం గురువారం · పునీత జెరోము
+ \n2 తిమోతికి 3:12–17 · మత్తయి 15:10–18\
+ n\nచదివి ప్రార్థించండి: https://dail
+ ywordreflections.org/?d=2027-09-30&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-09-30&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పునీత జెర
+ ోము
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-01-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:బాల యేసు పునీత తెరేసా · స
+ ్లీబో తరువాతి రెండవ వారం శ
+ ుక్రవారం
+DESCRIPTION:బాల యేసు పునీత తెరేసా · 
+ స్లీబో తరువాతి రెండవ వారం 
+ శుక్రవారం\n1 కొరింథీయులకు 13:7
+ –13 · మత్తయి 18:1–5\n\nచదివి ప్రార
+ ్థించండి: https://dailywordreflections.org/?d=2027-10-01
+ &r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-10-01&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: బాల యేసు 
+ పునీత తెరేసా · స్లీబో తరువా
+ తి రెండవ వారం శుక్రవారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-02-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:పరిశుద్ధ కావలి దూతలు · స
+ ్లీబో తరువాతి రెండవ వారం శ
+ నివారం
+DESCRIPTION:పరిశుద్ధ కావలి దూతలు · 
+ స్లీబో తరువాతి రెండవ వారం 
+ శనివారం\nహెబ్రీయులకు 1:5–14 · మ
+ త్తయి 18:10–14\n\nచదివి ప్రార్థి
+ ంచండి: https://dailywordreflections.org/?d=2027-10-02&r=smk&l=
+ te
+URL:https://dailywordreflections.org/?d=2027-10-02&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పరిశుద్ధ 
+ కావలి దూతలు · స్లీబో తరువాత
+ ి రెండవ వారం శనివారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-03-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:స్లీబో తరువాతి మూడవ ఆది
+ వారం
+DESCRIPTION:స్లీబో తరువాతి మూడవ ఆద
+ ివారం\nమత్తయి 18:15–20 · ఆదికాండ
+ ము 42:18–21 · సామెతలు 1:2–9 · యిర్మీ
+ యా 31:7–9 · యెషయా 48:12–16 · అపొస్తల
+ ుల కార్యములు 7:1–8 · రోమీయులక
+ ు 8:9–11 · మత్తయి 18:21–35\n\nచదివి ప్
+ రార్థించండి: https://dailywordreflections.org/?d=2
+ 027-10-03&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-10-03&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: స్లీబో తర
+ ువాతి మూడవ ఆదివారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-04-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271005
+SUMMARY:అస్సీసి పునీత ఫ్రాన్సిస
+ ్ · స్లీబో తరువాతి మూడవ వార
+ ం సోమవారం
+DESCRIPTION:అస్సీసి పునీత ఫ్రాన్స
+ ిస్ · స్లీబో తరువాతి మూడవ వ
+ ారం సోమవారం\n2 తిమోతికి 3:1–9 · 
+ లూకా 6:39–42\n\nచదివి ప్రార్థించ
+ ండి: https://dailywordreflections.org/?d=2027-10-04&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-10-04&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: అస్సీసి ప
+ ునీత ఫ్రాన్సిస్ · స్లీబో తర
+ ువాతి మూడవ వారం సోమవారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-05-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+SUMMARY:పునీత ఫౌస్తీనా · స్లీబో 
+ తరువాతి మూడవ వారం మంగళవారం
+DESCRIPTION:పునీత ఫౌస్తీనా · స్లీబ
+ ో తరువాతి మూడవ వారం మంగళవా
+ రం\nగలతీయులకు 6:14–17 · మత్తయి 11:2
+ 5–30\n\nచదివి ప్రార్థించండి: https
+ ://dailywordreflections.org/?d=2027-10-05&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-10-05&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పునీత ఫౌస
+ ్తీనా · స్లీబో తరువాతి మూడవ
+  వారం మంగళవారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-06-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271007
+SUMMARY:స్లీబో తరువాతి మూడవ వార
+ ం బుధవారం
+DESCRIPTION:స్లీబో తరువాతి మూడవ వా
+ రం బుధవారం\nకొలొస్సయులకు 1:3
+ –6 · లూకా 6:46–49\n\nచదివి ప్రార్థ
+ ించండి: https://dailywordreflections.org/?d=2027-10-06&r=smk
+ &l=te
+URL:https://dailywordreflections.org/?d=2027-10-06&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: స్లీబో తర
+ ువాతి మూడవ వారం బుధవారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-07-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+SUMMARY:జపమాల పండుగ
+DESCRIPTION:స్లీబో తరువాతి మూడవ వా
+ రం గురువారం · జపమాల పండుగ\nక
+ ొలొస్సయులకు 1:15–20 · లూకా 1:46–55\n\
+ nచదివి ప్రార్థించండి: https://dailyw
+ ordreflections.org/?d=2027-10-07&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-10-07&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: జపమాల పండ
+ ుగ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-08-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:స్లీబో తరువాతి మూడవ వార
+ ం శుక్రవారం
+DESCRIPTION:స్లీబో తరువాతి మూడవ వా
+ రం శుక్రవారం\nగలతీయులకు 5:16–2
+ 1 · లూకా 9:51–56\n\nచదివి ప్రార్థి
+ ంచండి: https://dailywordreflections.org/?d=2027-10-08&r=smk&l=
+ te
+URL:https://dailywordreflections.org/?d=2027-10-08&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: స్లీబో తర
+ ువాతి మూడవ వారం శుక్రవారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-09-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:గోత్రపితరుడైన అబ్రాహామ
+ ు
+DESCRIPTION:స్లీబో తరువాతి మూడవ వా
+ రం శనివారం · గోత్రపితరుడైన 
+ అబ్రాహాము\nరోమీయులకు 4:1–8 · య
+ ోహాను 8:39–47\n\nచదివి ప్రార్థిం
+ చండి: https://dailywordreflections.org/?d=2027-10-09&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-10-09&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: గోత్రపిత
+ రుడైన అబ్రాహాము
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-10-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:స్లీబో తరువాతి నాలుగవ ఆ
+ దివారం
+DESCRIPTION:స్లీబో తరువాతి నాలుగవ 
+ ఆదివారం\nమార్కు 10:1–16 · సంఖ్య
+ ాకాండము 29:35–40 · 1 రాజులు 8:22–30 · 
+ కీర్తన 42:1–11 · యెషయా 54:5–8 · యాకో
+ బు 2:18–26 · కొలొస్సయులకు 1:21–26 · 
+ లూకా 16:13–18\n\nచదివి ప్రార్థిం
+ చండి: https://dailywordreflections.org/?d=2027-10-10&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-10-10&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: స్లీబో తర
+ ువాతి నాలుగవ ఆదివారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-11-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:డీకనైన మార్ ఫీలిపోస్ · ప
+ ునీత ఇరువది మూడవ జాన్
+DESCRIPTION:స్లీబో తరువాతి నాలుగవ 
+ వారం సోమవారం · డీకనైన మార్ 
+ ఫీలిపోస్ · పునీత ఇరువది మూడ
+ వ జాన్\nకొలొస్సయులకు 3:22–25 · ల
+ ూకా 6:46–48\n\nచదివి ప్రార్థించం
+ డి: https://dailywordreflections.org/?d=2027-10-11&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-10-11&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: డీకనైన మా
+ ర్ ఫీలిపోస్ · పునీత ఇరువది 
+ మూడవ జాన్
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-12-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271013
+SUMMARY:పునీత కార్లో అక్యూతిస్
+DESCRIPTION:స్లీబో తరువాతి నాలుగవ 
+ వారం మంగళవారం · పునీత కార్ల
+ ో అక్యూతిస్\nఫిలిప్పీయులు 4:
+ 12–14 · మత్తయి 5:13–16\n\nచదివి ప్రా
+ ర్థించండి: https://dailywordreflections.org/?d=2027-10
+ -12&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-10-12&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: పునీత కార
+ ్లో అక్యూతిస్
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-13-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271014
+SUMMARY:మార్ కార్పోస్
+DESCRIPTION:స్లీబో తరువాతి నాలుగవ 
+ వారం బుధవారం · మార్ కార్పోస
+ ్\n1 కొరింథీయులకు 7:8–16 · మార్క
+ ు 10:17–27\n\nచదివి ప్రార్థించండ
+ ి: https://dailywordreflections.org/?d=2027-10-13&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-10-13&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: మార్ కార్
+ పోస్
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-14-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:స్లీబో తరువాతి నాలుగవ వ
+ ారం గురువారం
+DESCRIPTION:స్లీబో తరువాతి నాలుగవ 
+ వారం గురువారం\n1 తిమోతికి 3:8–
+ 13 · మత్తయి 10:34–39\n\nచదివి ప్రార
+ ్థించండి: https://dailywordreflections.org/?d=2027-10-14
+ &r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-10-14&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: స్లీబో తర
+ ువాతి నాలుగవ వారం గురువారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-15-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:అవిలా పునీత తెరేసా
+DESCRIPTION:స్లీబో తరువాతి నాలుగవ 
+ వారం శుక్రవారం · అవిలా పునీ
+ త తెరేసా\n1 కొరింథీయులకు 1:26–31
+  · యోహాను 12:24–26\n\nచదివి ప్రార్
+ థించండి: https://dailywordreflections.org/?d=2027-10-15&r=
+ smk&l=te
+URL:https://dailywordreflections.org/?d=2027-10-15&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: అవిలా పున
+ ీత తెరేసా
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-16-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+SUMMARY:స్లీబో తరువాతి నాలుగవ వ
+ ారం శనివారం
+DESCRIPTION:స్లీబో తరువాతి నాలుగవ 
+ వారం శనివారం\nకొలొస్సయులకు
+  2:20–3:4 · యోహాను 14:21–24\n\nచదివి ప్
+ రార్థించండి: https://dailywordreflections.org/?d=2
+ 027-10-16&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-10-16&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: స్లీబో తర
+ ువాతి నాలుగవ వారం శనివారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-17-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271017
+DTEND;VALUE=DATE:20271018
+SUMMARY:స్లీబో తరువాతి అయిదవ ఆద
+ ివారం
+DESCRIPTION:స్లీబో తరువాతి అయిదవ ఆ
+ దివారం\nలూకా 20:27–40 · లేవీయకాం
+ డము 2:1–3 · కీర్తన 46:1–11 · 2 సమూయే
+ లు 3:17–21 · యెషయా 40:27–31 · అపొస్తల
+ ుల కార్యములు 22:22–29 · 1 తిమోతిక
+ ి 6:13–21 · మత్తయి 23:1–12\n\nచదివి ప్
+ రార్థించండి: https://dailywordreflections.org/?d=2
+ 027-10-17&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-10-17&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: స్లీబో తర
+ ువాతి అయిదవ ఆదివారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-18-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+SUMMARY:సువార్తికుడైన పునీత లూక
+ ా · స్లీబో తరువాతి అయిదవ వా
+ రం సోమవారం
+DESCRIPTION:సువార్తికుడైన పునీత ల
+ ూకా · స్లీబో తరువాతి అయిదవ 
+ వారం సోమవారం\nకొలొస్సయులకు
+  2:12–15 · లూకా 10:1–12\n\nచదివి ప్రార
+ ్థించండి: https://dailywordreflections.org/?d=2027-10-18
+ &r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-10-18&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: సువార్తి
+ కుడైన పునీత లూకా · స్లీబో త
+ రువాతి అయిదవ వారం సోమవారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-19-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271020
+SUMMARY:స్లీబో తరువాతి అయిదవ వా
+ రం మంగళవారం
+DESCRIPTION:స్లీబో తరువాతి అయిదవ వ
+ ారం మంగళవారం\n2 తిమోతికి 4:9–17 
+ · లూకా 10:21–24\n\nచదివి ప్రార్థి
+ ంచండి: https://dailywordreflections.org/?d=2027-10-19&r=smk&l=
+ te
+URL:https://dailywordreflections.org/?d=2027-10-19&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: స్లీబో తర
+ ువాతి అయిదవ వారం మంగళవారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-20-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:ప్రవక్తయైన యోవేలు
+DESCRIPTION:స్లీబో తరువాతి అయిదవ వ
+ ారం బుధవారం · ప్రవక్తయైన యో
+ వేలు\n1 థెస్సలొనీకయులకు 1:2–5 ·
+  లూకా 12:49–53\n\nచదివి ప్రార్థిం
+ చండి: https://dailywordreflections.org/?d=2027-10-20&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-10-20&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: ప్రవక్తయ
+ ైన యోవేలు
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-21-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271022
+SUMMARY:స్లీబో తరువాతి అయిదవ వా
+ రం గురువారం
+DESCRIPTION:స్లీబో తరువాతి అయిదవ వ
+ ారం గురువారం\nగలతీయులకు 3:21–2
+ 5 · మత్తయి 5:27–30\n\nచదివి ప్రార్
+ థించండి: https://dailywordreflections.org/?d=2027-10-21&r=
+ smk&l=te
+URL:https://dailywordreflections.org/?d=2027-10-21&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: స్లీబో తర
+ ువాతి అయిదవ వారం గురువారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-22-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:మార్ హిలారియోన్ · పునీత 
+ రెండవ జాన్ పాల్
+DESCRIPTION:స్లీబో తరువాతి అయిదవ వ
+ ారం శుక్రవారం · మార్ హిలారి
+ యోన్ · పునీత రెండవ జాన్ పాల
+ ్\nఫిలేమోను 8–16 · మత్తయి 9:35–38\n\n
+ చదివి ప్రార్థించండి: https://dailywo
+ rdreflections.org/?d=2027-10-22&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-10-22&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: మార్ హిలా
+ రియోన్ · పునీత రెండవ జాన్ ప
+ ాల్
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-23-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271024
+SUMMARY:మార్ యాకోబు (పునీత యాకోబ
+ ు)\, అల్ఫయి కుమారుడు\, అపొస్త
+ లుడు
+DESCRIPTION:స్లీబో తరువాతి అయిదవ వ
+ ారం శనివారం · మార్ యాకోబు (ప
+ ునీత యాకోబు)\, అల్ఫయి కుమారు
+ డు\, అపొస్తలుడు\nగలతీయులకు 1:1
+ 1–17 · మత్తయి 13:53–58\n\nచదివి ప్రా
+ ర్థించండి: https://dailywordreflections.org/?d=2027-10
+ -23&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-10-23&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: మార్ యాకో
+ బు (పునీత యాకోబు)\, అల్ఫయి కు
+ మారుడు\, అపొస్తలుడు
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-24-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+SUMMARY:స్లీబో తరువాతి ఆరవ ఆదివ
+ ారం · మిషను ఆదివారం
+DESCRIPTION:స్లీబో తరువాతి ఆరవ ఆది
+ వారం · మిషను ఆదివారం\nలూకా 12:1
+ 3–21 · నిర్గమకాండము 12:43–51 · యోబ
+ ు 23:1–7 · ఎజ్రా 10:18–22 · యెషయా 52:7–15 
+ · 1 పేతురు 2:13–17 · 1 కొరింథీయులక
+ ు 6:9–11 · మత్తయి 25:31–46 · మత్తయి 28:1
+ 6–20 · ఆదికాండము 42:29–38 · సీరాకు 3
+ 5:1–13 · సామెతలు 27:1–9 · యెషయా 6:8–13 
+ · అపొస్తలుల కార్యములు 22:17–21 ·
+  రోమీయులకు 10:14–20 · మార్కు 16:14–18
+ \n\nచదివి ప్రార్థించండి: https://dai
+ lywordreflections.org/?d=2027-10-24&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-10-24&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: స్లీబో తర
+ ువాతి ఆరవ ఆదివారం · మిషను ఆ
+ దివారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-25-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271026
+SUMMARY:స్లీబో తరువాతి ఆరవ వారం 
+ సోమవారం
+DESCRIPTION:స్లీబో తరువాతి ఆరవ వార
+ ం సోమవారం\n1 తిమోతికి 5:1–2 · లూ
+ కా 12:35–40\n\nచదివి ప్రార్థించం
+ డి: https://dailywordreflections.org/?d=2027-10-25&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-10-25&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: స్లీబో తర
+ ువాతి ఆరవ వారం సోమవారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-26-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271027
+SUMMARY:స్లీబో తరువాతి ఆరవ వారం 
+ మంగళవారం
+DESCRIPTION:స్లీబో తరువాతి ఆరవ వార
+ ం మంగళవారం\n2 కొరింథీయులకు 8:1
+ 6–24 · మార్కు 12:32–34\n\nచదివి ప్రా
+ ర్థించండి: https://dailywordreflections.org/?d=2027-10
+ -26&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-10-26&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: స్లీబో తర
+ ువాతి ఆరవ వారం మంగళవారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-27-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+SUMMARY:స్లీబో తరువాతి ఆరవ వారం 
+ బుధవారం
+DESCRIPTION:స్లీబో తరువాతి ఆరవ వార
+ ం బుధవారం\n2 కొరింథీయులకు 7:5–
+ 13 · మార్కు 12:38–40\n\nచదివి ప్రార
+ ్థించండి: https://dailywordreflections.org/?d=2027-10-27
+ &r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-10-27&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: స్లీబో తర
+ ువాతి ఆరవ వారం బుధవారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-28-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:స్లీబో తరువాతి ఆరవ వారం 
+ గురువారం
+DESCRIPTION:స్లీబో తరువాతి ఆరవ వార
+ ం గురువారం\n2 కొరింథీయులకు 9:1
+ –5 · మార్కు 13:32–37\n\nచదివి ప్రార
+ ్థించండి: https://dailywordreflections.org/?d=2027-10-28
+ &r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-10-28&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: స్లీబో తర
+ ువాతి ఆరవ వారం గురువారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-29-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:స్లీబో తరువాతి ఆరవ వారం 
+ శుక్రవారం
+DESCRIPTION:స్లీబో తరువాతి ఆరవ వార
+ ం శుక్రవారం\n2 కొరింథీయులకు 
+ 8:8–15 · లూకా 8:22–25\n\nచదివి ప్రార్
+ థించండి: https://dailywordreflections.org/?d=2027-10-29&r=
+ smk&l=te
+URL:https://dailywordreflections.org/?d=2027-10-29&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: స్లీబో తర
+ ువాతి ఆరవ వారం శుక్రవారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-30-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:స్లీబో తరువాతి ఆరవ వారం 
+ శనివారం
+DESCRIPTION:స్లీబో తరువాతి ఆరవ వార
+ ం శనివారం\n2 కొరింథీయులకు 13:1
+ –4 · లూకా 8:1–3\n\nచదివి ప్రార్థి
+ ంచండి: https://dailywordreflections.org/?d=2027-10-30&r=smk&l=
+ te
+URL:https://dailywordreflections.org/?d=2027-10-30&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: స్లీబో తర
+ ువాతి ఆరవ వారం శనివారం
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-31-smk-te@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:కూదోష్ ఈత్తో ఆదివారం · స
+ ంఘ పవిత్రీకరణ
+DESCRIPTION:కూదోష్ ఈత్తో ఆదివారం · 
+ సంఘ పవిత్రీకరణ\nమార్కు 8:27–30 
+ · నిర్గమకాండము 40:1–5 · 1 రాజులు
+  6:1–8 · యెహెజ్కేలు 10:1–5\, 18–22 · యె
+ షయా 6:1–8 · 1 పేతురు 2:1–12 · ఎఫెసీయ
+ ులకు 2:14–22 · మత్తయి 16:13–23\n\nచదివ
+ ి ప్రార్థించండి: https://dailywordreflection
+ s.org/?d=2027-10-31&r=smk&l=te
+URL:https://dailywordreflections.org/?d=2027-10-31&r=smk&l=te
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:రేపటి వాక్యం: కూదోష్ ఈత
+ ్తో ఆదివారం · సంఘ పవిత్రీకర
+ ణ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

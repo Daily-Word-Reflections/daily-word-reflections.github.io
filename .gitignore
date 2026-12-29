@@ -1,0 +1,5 @@
+
+# full monthly data: used only by the build scripts on the Mac, not by the app (the app reads day-, lite-, exg-, exd- files)
+data/lat-*-20??-??.json
+data/smc-*-20??-??.json
+data/smk-*-20??-??.json

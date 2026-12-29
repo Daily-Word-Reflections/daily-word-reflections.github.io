@@ -1,0 +1,6826 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Daily Word//dailywordreflections.org//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ಅನುದಿನ ವಾಕ್ಯ · Syro-Malankara
+X-WR-TIMEZONE:Asia/Kolkata
+X-APPLE-CALENDAR-COLOR:#2C4677
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:2026-12-22-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:The Sundays of the Announcements (Suboro)
+DESCRIPTION:Tuesday after the Sunday before Yaldo\nGalatians 4:8–11 · 
+ John 1:6–9\nJohn came to bear witness to the light.\n\nಓದಿ\, ಪ
+ ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2026-12
+ -22&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2026-12-22&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: The Sundays of the Announcem
+ ents (Suboro)
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-23-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:The Sundays of the Announcements (Suboro)
+DESCRIPTION:Wednesday after the Sunday before Yaldo\nColossians 2:1–5 
+ · John 1:10–13\nThe world did not know him\; his own did not accept h
+ im.\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordrefl
+ ections.org/?d=2026-12-23&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2026-12-23&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: The Sundays of the Announcem
+ ents (Suboro)
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:ಯಾಲ್ದೋ ಹಬ್ಬದ ಮುನ್ನಾದಿನ
+DESCRIPTION:ಯಾಲ್ದೋ ಮುಂಚಿನ ಭಾನುವಾರ
+ ದ ನಂತರದ ಗುರುವಾರ · ಯಾಲ್ದೋ ಹಬ
+ ್ಬದ ಮುನ್ನಾದಿನ\nರೋಮನರಿಗೆ 1:18–2
+ 3 · ಯೊವಾನ್ನ 1:14–18\n\nಓದಿ\, ಪ್ರಾರ್
+ ಥಿಸಿ: https://dailywordreflections.org/?d=2026-12-24&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2026-12-24&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಯಾಲ್ದೋ ಹಬ್
+ ಬದ ಮುನ್ನಾದಿನ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:ಯಾಲ್ದೋ · ನಮ್ಮ ಕರ್ತರ ಜನನ
+DESCRIPTION:ಯಾಲ್ದೋ · ನಮ್ಮ ಕರ್ತರ ಜನನ\
+ nಯೊವಾನ್ನ 1:6–18 · ಆದಿಕಾಂಡ 21:1–8 · 2 
+ ಅರಸುಗಳು 4:8–17 · ಮೀಕ 5:1–4 · ಯೆಶಾಯ 9
+ :1–7 · ಪ್ರೇಷಿತರ ಕಾರ್ಯಕಲಾಪಗಳು 
+ 3:20–26 · ಹಿಬ್ರಿಯರಿಗೆ 7:14–17 · ಮತ್ತ
+ ಾಯ 2:1–12\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://d
+ ailywordreflections.org/?d=2026-12-25&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2026-12-25&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಯಾಲ್ದೋ · ನಮ
+ ್ಮ ಕರ್ತರ ಜನನ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:ದೇವಮಾತೆ ಮರಿಯಳ ಮಹಿಮೋತ್ಸವ
+DESCRIPTION:ದೇವಮಾತೆ ಮರಿಯಳ ಮಹಿಮೋತ್
+ ಸವ\nಗಲಾತ್ಯರಿಗೆ 4:4–7 · ಲೂಕ 2:15–19\n\
+ nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflection
+ s.org/?d=2026-12-26&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2026-12-26&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ದೇವಮಾತೆ ಮರ
+ ಿಯಳ ಮಹಿಮೋತ್ಸವ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:ಯಾಲ್ದೋ ನಂತರದ ಮೊದಲ ಭಾನುವ
+ ಾರ
+DESCRIPTION:ಯಾಲ್ದೋ ನಂತರದ ಮೊದಲ ಭಾನು
+ ವಾರ\nಮತ್ತಾಯ 2:19–23 · ಆದಿಕಾಂಡ 21:8–
+ 14 · ನ್ಯಾಯಸ್ಥಾಪಕರು 13:24–14:4 · ಕೀರ
+ ್ತನೆ 122:1–9 · ಜೆಕರ್ಯ 8:3–12 · 1 ಪೇತ್
+ ರ 5:5–11 · ಹಿಬ್ರಿಯರಿಗೆ 3:1–6 · ಲೂಕ 2
+ :41–52\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywor
+ dreflections.org/?d=2026-12-27&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2026-12-27&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಯಾಲ್ದೋ ನಂತ
+ ರದ ಮೊದಲ ಭಾನುವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-28-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:ರಾಜ ಮತ್ತು ಪ್ರವಾದಿ ದಾವೀದ
+DESCRIPTION:ಯಾಲ್ದೋ ನಂತರದ ಮೊದಲ ಭಾನು
+ ವಾರದ ನಂತರದ ಸೋಮವಾರ · ರಾಜ ಮತ್
+ ತು ಪ್ರವಾದಿ ದಾವೀದ\nಹಿಬ್ರಿಯರ
+ ಿಗೆ 11:32–40 · ಮತ್ತಾಯ 22:41–46\n\nಓದಿ\, ಪ
+ ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2026-12
+ -28&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2026-12-28&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ರಾಜ ಮತ್ತು 
+ ಪ್ರವಾದಿ ದಾವೀದ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Yaldo
+DESCRIPTION:ಯಾಲ್ದೋ ನಂತರದ ಮೊದಲ ಭಾನು
+ ವಾರದ ನಂತರದ ಮಂಗಳವಾರ\nರೋಮನರಿ
+ ಗೆ 11:25–32 · ಮತ್ತಾಯ 15:1–9\n\nಓದಿ\, ಪ್
+ ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2026-12-29
+ &r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2026-12-29&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: Yaldo
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Yaldo
+DESCRIPTION:ಯಾಲ್ದೋ ನಂತರದ ಮೊದಲ ಭಾನು
+ ವಾರದ ನಂತರದ ಬುಧವಾರ\nರೋಮನರಿಗ
+ ೆ 15:7–13 · ಮತ್ತಾಯ 2:19–23\n\nಓದಿ\, ಪ್ರ
+ ಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2026-12-30&r=
+ smk&l=kn
+URL:https://dailywordreflections.org/?d=2026-12-30&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: Yaldo
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:ವರ್ಷದ ಕೊನೆಯ ದಿನ
+DESCRIPTION:ಯಾಲ್ದೋ ನಂತರದ ಮೊದಲ ಭಾನು
+ ವಾರದ ನಂತರದ ಗುರುವಾರ · ವರ್ಷದ 
+ ಕೊನೆಯ ದಿನ\nರೋಮನರಿಗೆ 15:14–21 · ಲೂ
+ ಕ 13:6–9\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dail
+ ywordreflections.org/?d=2026-12-31&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2026-12-31&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ವರ್ಷದ ಕೊನೆ
+ ಯ ದಿನ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-01-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:ನಮ್ಮ ಕರ್ತರ ನಾಮಕರಣ · ಹೊಸ ವ
+ ರ್ಷದ ದಿನ
+DESCRIPTION:ನಮ್ಮ ಕರ್ತರ ನಾಮಕರಣ · ಹೊಸ 
+ ವರ್ಷದ ದಿನ\nಎಫೆಸಿಯರಿಗೆ 4:17–24 · 
+ ಲೂಕ 2:21–24\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https
+ ://dailywordreflections.org/?d=2027-01-01&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-01-01&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ನಮ್ಮ ಕರ್ತರ
+  ನಾಮಕರಣ · ಹೊಸ ವರ್ಷದ ದಿನ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-02-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:ಏಕಾಂತವಾಸಿ ಮಾರ್ ಮಕಾರಿಯೋಸ
+ ್
+DESCRIPTION:ಹೊಸ ವರ್ಷದ ನಂತರದ ಶನಿವಾರ 
+ · ಏಕಾಂತವಾಸಿ ಮಾರ್ ಮಕಾರಿಯೋಸ್\
+ n2 ತಿಮೊಥೆಯನಿಗೆ 2:21–26 · ಯೊವಾನ್ನ 
+ 3:1–14\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywor
+ dreflections.org/?d=2027-01-02&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-01-02&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಏಕಾಂತವಾಸಿ 
+ ಮಾರ್ ಮಕಾರಿಯೋಸ್
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-03-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:ಯಾಲ್ದೋ ನಂತರದ ಎರಡನೆಯ ಭಾನ
+ ುವಾರ
+DESCRIPTION:ಯಾಲ್ದೋ ನಂತರದ ಎರಡನೆಯ ಭಾ
+ ನುವಾರ\nಲೂಕ 3:7–14 · ಆದಿಕಾಂಡ 37:1–4 ·
+  1 ಸಮುವೇಲ 2:18–21 · ಕೀರ್ತನೆ 45:1–17 · 
+ ಯೆಶಾಯ 40:25–31 · 1 ಯೊವಾನ್ನ 3:19–24 · ಹ
+ ಿಬ್ರಿಯರಿಗೆ 11:23–31 · ಯೊವಾನ್ನ 1:29
+ –34\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordre
+ flections.org/?d=2027-01-03&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-01-03&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಯಾಲ್ದೋ ನಂತ
+ ರದ ಎರಡನೆಯ ಭಾನುವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-04-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Yaldo
+DESCRIPTION:ಯಾಲ್ದೋ ನಂತರದ ಎರಡನೆಯ ಭಾ
+ ನುವಾರದ ನಂತರದ ಸೋಮವಾರ\nಹಿಬ್ರ
+ ಿಯರಿಗೆ 11:4–7 · ಮತ್ತಾಯ 5:1–12\n\nಓದಿ\
+ , ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=20
+ 27-01-04&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-01-04&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: Yaldo
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-05-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:ದೆನ್ಹೋ ಹಬ್ಬದ ಮುನ್ನಾದಿನ
+DESCRIPTION:ಯಾಲ್ದೋ ನಂತರದ ಎರಡನೆಯ ಭಾ
+ ನುವಾರದ ನಂತರದ ಮಂಗಳವಾರ · ದೆನ್
+ ಹೋ ಹಬ್ಬದ ಮುನ್ನಾದಿನ\nಎಫೆಸಿಯ
+ ರಿಗೆ 4:7–16 · ಲೂಕ 12:22–28\n\nಓದಿ\, ಪ್ರ
+ ಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-01-05&r=
+ smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-01-05&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ದೆನ್ಹೋ ಹಬ್
+ ಬದ ಮುನ್ನಾದಿನ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-06-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:ದೆನ್ಹೋ · ನಮ್ಮ ಕರ್ತರ ದೀಕ್
+ ಷಾಸ್ನಾನ
+DESCRIPTION:ದೆನ್ಹೋ · ನಮ್ಮ ಕರ್ತರ ದೀಕ
+ ್ಷಾಸ್ನಾನ\nಮಾರ್ಕ 1:1–11 · ಆದಿಕಾಂ
+ ಡ 24:10–20 · 2 ಅರಸುಗಳು 3:21–27 · ಯೆಹೆಜ
+ ್ಕೇಲ 47:1–12 · ಯೆಶಾಯ 12:1–6 · ಪ್ರೇಷಿ
+ ತರ ಕಾರ್ಯಕಲಾಪಗಳು 19:1–7 · ತೀತನಿ
+ ಗೆ 2:11–3:9 · ಮತ್ತಾಯ 3:13–17\n\nಓದಿ\, ಪ್
+ ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-01-06
+ &r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-01-06&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ದೆನ್ಹೋ · ನಮ
+ ್ಮ ಕರ್ತರ ದೀಕ್ಷಾಸ್ನಾನ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-07-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:ಸ್ನಾನಿಕ ಸಂತ ಯೊವಾನ್ನರ ಸ್
+ ತುತಿ
+DESCRIPTION:ದೆನ್ಹೋ ನಂತರದ ಗುರುವಾರ · 
+ ಸ್ನಾನಿಕ ಸಂತ ಯೊವಾನ್ನರ ಸ್ತುತ
+ ಿ\nಎಫೆಸಿಯರಿಗೆ 3:1–7 · ಲೂಕ 7:24–29\n\n
+ ಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections
+ .org/?d=2027-01-07&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-01-07&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸ್ನಾನಿಕ ಸಂ
+ ತ ಯೊವಾನ್ನರ ಸ್ತುತಿ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-08-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:ಪ್ರಥಮ ಹುತಾತ್ಮ ಮಾರ್ ಸ್ತೆ
+ ಫಾನೋಸ್
+DESCRIPTION:ದೆನ್ಹೋ ನಂತರದ ಶುಕ್ರವಾರ 
+ · ಪ್ರಥಮ ಹುತಾತ್ಮ ಮಾರ್ ಸ್ತೆಫಾ
+ ನೋಸ್\nಪ್ರೇಷಿತರ ಕಾರ್ಯಕಲಾಪಗಳ
+ ು 7:54–60 · 1 ಕೊರಿಂಥಿಯರಿಗೆ 16:15–18 · 
+ ಮತ್ತಾಯ 23:34–36\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸ
+ ಿ: https://dailywordreflections.org/?d=2027-01-08&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-01-08&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪ್ರಥಮ ಹುತಾ
+ ತ್ಮ ಮಾರ್ ಸ್ತೆಫಾನೋಸ್
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-09-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Denho and the Sundays after Denho
+DESCRIPTION:ದೆನ್ಹೋ ನಂತರದ ಶನಿವಾರ\nರೋ
+ ಮನರಿಗೆ 3:1–8 · ಮಾರ್ಕ 7:1–8\n\nಓದಿ\, ಪ
+ ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-01
+ -09&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-01-09&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: Denho and the Sundays after 
+ Denho
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-10-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:ದೆನ್ಹೋ ನಂತರದ ಮೊದಲ ಭಾನುವ
+ ಾರ
+DESCRIPTION:ದೆನ್ಹೋ ನಂತರದ ಮೊದಲ ಭಾನು
+ ವಾರ\nಮಾರ್ಕ 1:14–20 · ಆದಿಕಾಂಡ 30:25–43
+  · ವಿಮೋಚನಕಾಂಡ 3:1–15 · ಕೀರ್ತನೆ 147
+ :1–11 · ಯೆಶಾಯ 49:7–13 · ಪ್ರೇಷಿತರ ಕಾ
+ ರ್ಯಕಲಾಪಗಳು 2:37–47 · ಎಫೆಸಿಯರಿಗ
+ ೆ 1:3–14 · ಮತ್ತಾಯ 4:12–22\n\nಓದಿ\, ಪ್ರಾ
+ ರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-01-10&r=smk
+ &l=kn
+URL:https://dailywordreflections.org/?d=2027-01-10&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ದೆನ್ಹೋ ನಂತ
+ ರದ ಮೊದಲ ಭಾನುವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-11-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:ಮಠಾಧಿಪತಿ ಮಾರ್ ತೆವೋದೋಸಿಯ
+ ೋಸ್
+DESCRIPTION:ದೆನ್ಹೋ ನಂತರದ ಮೊದಲ ಭಾನು
+ ವಾರದ ನಂತರದ ಸೋಮವಾರ · ಮಠಾಧಿಪತ
+ ಿ ಮಾರ್ ತೆವೋದೋಸಿಯೋಸ್\n2 ಕೊರಿಂ
+ ಥಿಯರಿಗೆ 1:3–11 · ಯೊವಾನ್ನ 3:31–36\n\nಓ
+ ದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.or
+ g/?d=2027-01-11&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-01-11&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಮಠಾಧಿಪತಿ ಮ
+ ಾರ್ ತೆವೋದೋಸಿಯೋಸ್
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-12-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Denho and the Sundays after Denho
+DESCRIPTION:ದೆನ್ಹೋ ನಂತರದ ಮೊದಲ ಭಾನು
+ ವಾರದ ನಂತರದ ಮಂಗಳವಾರ\n2 ಕೊರಿಂಥ
+ ಿಯರಿಗೆ 4:1–6 · ಮತ್ತಾಯ 12:9–14\n\nಓದಿ\
+ , ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=20
+ 27-01-12&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-01-12&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: Denho and the Sundays after 
+ Denho
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-13-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Denho and the Sundays after Denho
+DESCRIPTION:ದೆನ್ಹೋ ನಂತರದ ಮೊದಲ ಭಾನು
+ ವಾರದ ನಂತರದ ಬುಧವಾರ\n1 ತಿಮೊಥೇಯ
+ ನಿಗೆ 2:1–7 · ಮತ್ತಾಯ 7:1–6\n\nಓದಿ\, ಪ್
+ ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-01-13
+ &r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-01-13&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: Denho and the Sundays after 
+ Denho
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-14-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:ಸೀನಾಯಿಯ ನಲವತ್ತು ಹುತಾತ್ಮ
+ ರು\; ಸಂತ ದೇವಸಹಾಯಂ
+DESCRIPTION:ದೆನ್ಹೋ ನಂತರದ ಮೊದಲ ಭಾನು
+ ವಾರದ ನಂತರದ ಗುರುವಾರ · ಸೀನಾಯಿ
+ ಯ ನಲವತ್ತು ಹುತಾತ್ಮರು\; ಸಂತ ದೇ
+ ವಸಹಾಯಂ\nರೋಮನರಿಗೆ 3:21–26 · ಲೂಕ 12:4
+ –7\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordref
+ lections.org/?d=2027-01-14&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-01-14&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸೀನಾಯಿಯ ನಲ
+ ವತ್ತು ಹುತಾತ್ಮರು\; ಸಂತ ದೇವಸಹ
+ ಾಯಂ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-15-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:ಬೀಜಗಳಿಗಾಗಿ ದೇವಮಾತೆ ಮರಿಯ
+ ಳ ಸ್ಮರಣೆ
+DESCRIPTION:ದೆನ್ಹೋ ನಂತರದ ಮೊದಲ ಭಾನು
+ ವಾರದ ನಂತರದ ಶುಕ್ರವಾರ · ಬೀಜಗಳ
+ ಿಗಾಗಿ ದೇವಮಾತೆ ಮರಿಯಳ ಸ್ಮರಣೆ
+ \n2 ಕೊರಿಂಥಿಯರಿಗೆ 9:6–11 · ಲೂಕ 2:15–19
+ \n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflect
+ ions.org/?d=2027-01-15&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-01-15&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಬೀಜಗಳಿಗಾಗ
+ ಿ ದೇವಮಾತೆ ಮರಿಯಳ ಸ್ಮರಣೆ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-16-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:ಸಂತ ಪೇತ್ರರ ಸರಪಳಿಗಳು
+DESCRIPTION:ದೆನ್ಹೋ ನಂತರದ ಮೊದಲ ಭಾನು
+ ವಾರದ ನಂತರದ ಶನಿವಾರ · ಸಂತ ಪೇತ
+ ್ರರ ಸರಪಳಿಗಳು\nಹಿಬ್ರಿಯರಿಗೆ 13
+ :7–16 · ಮತ್ತಾಯ 24:45–51\n\nಓದಿ\, ಪ್ರಾರ
+ ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-01-16&r=smk&l=
+ kn
+URL:https://dailywordreflections.org/?d=2027-01-16&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸಂತ ಪೇತ್ರರ
+  ಸರಪಳಿಗಳು
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-17-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:ದೆನ್ಹೋ ನಂತರದ ಎರಡನೆಯ ಭಾನ
+ ುವಾರ
+DESCRIPTION:ದೆನ್ಹೋ ನಂತರದ ಎರಡನೆಯ ಭಾ
+ ನುವಾರ\nಲೂಕ 4:14–15 · ಯಾಜಕಕಾಂಡ 22:26
+ –33 · ಜ್ಞಾನೋಕ್ತಿಗಳು 8:22–36 · ಮೀಕ 
+ 5:1–8 · ಯೆಶಾಯ 51:1–8 · 1 ಪೇತ್ರ 1:13–25 · 
+ ರೋಮನರಿಗೆ 3:1–8 · ಯೊವಾನ್ನ 1:43–51\n\n
+ ಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections
+ .org/?d=2027-01-17&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-01-17&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ದೆನ್ಹೋ ನಂತ
+ ರದ ಎರಡನೆಯ ಭಾನುವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-18-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:ನಿನೆವೆ ಉಪವಾಸದ ಮೊದಲ ದಿನ
+DESCRIPTION:ದೆನ್ಹೋ ನಂತರದ ಎರಡನೆಯ ಭಾ
+ ನುವಾರದ ನಂತರದ ಸೋಮವಾರ · ನಿನೆವ
+ ೆ ಉಪವಾಸದ ಮೊದಲ ದಿನ\nJonah 1:1–7 · ಫಿ
+ ಲಿಪ್ಪಿಯರಿಗೆ 2:1–11 · ಮತ್ತಾಯ 12:38
+ –42\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordre
+ flections.org/?d=2027-01-18&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-01-18&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ನಿನೆವೆ ಉಪವ
+ ಾಸದ ಮೊದಲ ದಿನ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-19-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:ನಿನೆವೆ ಉಪವಾಸದ ಎರಡನೆಯ ದಿ
+ ನ · ಮಾರ್ ಮಕಾರಿಯೋಸ್
+DESCRIPTION:ದೆನ್ಹೋ ನಂತರದ ಎರಡನೆಯ ಭಾ
+ ನುವಾರದ ನಂತರದ ಮಂಗಳವಾರ · ನಿನೆ
+ ವೆ ಉಪವಾಸದ ಎರಡನೆಯ ದಿನ · ಮಾರ್ 
+ ಮಕಾರಿಯೋಸ್\nJonah 3:1–10 · ರೋಮನರಿಗೆ 
+ 12:9–15 · ಮತ್ತಾಯ 24:37–44\n\nಓದಿ\, ಪ್ರಾ
+ ರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-01-19&r=smk
+ &l=kn
+URL:https://dailywordreflections.org/?d=2027-01-19&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ನಿನೆವೆ ಉಪವ
+ ಾಸದ ಎರಡನೆಯ ದಿನ · ಮಾರ್ ಮಕಾರಿ
+ ಯೋಸ್
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-20-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:ನಿನೆವೆ ಉಪವಾಸದ ಮೂರನೆಯ ದಿ
+ ನ · ಸಂತ ಸೆಬಾಸ್ತಿಯನ್
+DESCRIPTION:ದೆನ್ಹೋ ನಂತರದ ಎರಡನೆಯ ಭಾ
+ ನುವಾರದ ನಂತರದ ಬುಧವಾರ · ನಿನೆವ
+ ೆ ಉಪವಾಸದ ಮೂರನೆಯ ದಿನ · ಸಂತ ಸೆ
+ ಬಾಸ್ತಿಯನ್\nJonah 2:1–10 · 1 Thessalonians 5:1–11 
+ · ಲೂಕ 13:1–5\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: htt
+ ps://dailywordreflections.org/?d=2027-01-20&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-01-20&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ನಿನೆವೆ ಉಪವ
+ ಾಸದ ಮೂರನೆಯ ದಿನ · ಸಂತ ಸೆಬಾಸ್
+ ತಿಯನ್
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-21-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:ನಿನೆವೆ ಉಪವಾಸದ ಸಮಾಪ್ತಿ · 
+ ಸಂತ ಆಗ್ನೆಸ್
+DESCRIPTION:ದೆನ್ಹೋ ನಂತರದ ಎರಡನೆಯ ಭಾ
+ ನುವಾರದ ನಂತರದ ಗುರುವಾರ · ನಿನೆ
+ ವೆ ಉಪವಾಸದ ಸಮಾಪ್ತಿ · ಸಂತ ಆಗ್
+ ನೆಸ್\nಲೂಕ 12:54–59 · ಆದಿಕಾಂಡ 18:22–33\;
+  Joshua 7:6–13 · Jonah 4:1–11 · ಕೀರ್ತನೆ 13 · ಪ್
+ ರೇಷಿತರ ಕಾರ್ಯಕಲಾಪಗಳು 9:1–9 · ಗ
+ ಲಾತ್ಯರಿಗೆ 1:13–24 · ಲೂಕ 11:29–32\n\nಓದ
+ ಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?
+ d=2027-01-21&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-01-21&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ನಿನೆವೆ ಉಪವ
+ ಾಸದ ಸಮಾಪ್ತಿ · ಸಂತ ಆಗ್ನೆಸ್
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-22-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:ಪ್ರೇಷಿತ ಮಾರ್ ತಿಮೊಥೆಯೋಸ್
+DESCRIPTION:ದೆನ್ಹೋ ನಂತರದ ಎರಡನೆಯ ಭಾ
+ ನುವಾರದ ನಂತರದ ಶುಕ್ರವಾರ · ಪ್ರ
+ ೇಷಿತ ಮಾರ್ ತಿಮೊಥೆಯೋಸ್\n1 ತಿಮೊ
+ ಥೇಯನಿಗೆ 6:11–16 · ಮತ್ತಾಯ 5:17–20\n\nಓ
+ ದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.or
+ g/?d=2027-01-22&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-01-22&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪ್ರೇಷಿತ ಮಾ
+ ರ್ ತಿಮೊಥೆಯೋಸ್
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-23-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Denho and the Sundays after Denho
+DESCRIPTION:ದೆನ್ಹೋ ನಂತರದ ಎರಡನೆಯ ಭಾ
+ ನುವಾರದ ನಂತರದ ಶನಿವಾರ\nಹಿಬ್ರ
+ ಿಯರಿಗೆ 8:1–6 · ಮತ್ತಾಯ 9:32–34\n\nಓದಿ\
+ , ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=20
+ 27-01-23&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-01-23&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: Denho and the Sundays after 
+ Denho
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-24-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:ಕೋಹ್ನೆ ಭಾನುವಾರ · ಮೃತ ಯಾಜ
+ ಕರ ಸ್ಮರಣೆ
+DESCRIPTION:ಕೋಹ್ನೆ ಭಾನುವಾರ · ಮೃತ ಯಾ
+ ಜಕರ ಸ್ಮರಣೆ\nಲೂಕ 19:11–27 · ಸಂಖ್ಯಾ
+ ಕಾಂಡ 20:22–29 · ಯೆಹೋಶುವ 24:29–33 · ಸಿರ
+ ಾಕನ ಗ್ರಂಥ 45:15–22 · ಯೆಶಾಯ 65:13–16 · 
+ ಪ್ರೇಷಿತರ ಕಾರ್ಯಕಲಾಪಗಳು 20:25–38
+  · ಹಿಬ್ರಿಯರಿಗೆ 13:7–16 · ಮತ್ತಾಯ 24
+ :45–51\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywor
+ dreflections.org/?d=2027-01-24&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-01-24&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಕೋಹ್ನೆ ಭಾನ
+ ುವಾರ · ಮೃತ ಯಾಜಕರ ಸ್ಮರಣೆ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-25-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:ಸಂತ ಪೌಲರ ಮನಃಪರಿವರ್ತನೆ
+DESCRIPTION:ಕೋಹ್ನೆ ಭಾನುವಾರದ ನಂತರದ 
+ ಸೋಮವಾರ · ಸಂತ ಪೌಲರ ಮನಃಪರಿವರ್
+ ತನೆ\nಪ್ರೇಷಿತರ ಕಾರ್ಯಕಲಾಪಗಳು
+  9:1–9 · ಗಲಾತ್ಯರಿಗೆ 1:13–24 · ಯೊವಾನ
+ ್ನ 17:20–23\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https:/
+ /dailywordreflections.org/?d=2027-01-25&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-01-25&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸಂತ ಪೌಲರ ಮ
+ ನಃಪರಿವರ್ತನೆ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-26-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:ಭಾರತದ ಗಣರಾಜ್ಯೋತ್ಸವ
+DESCRIPTION:ಕೋಹ್ನೆ ಭಾನುವಾರದ ನಂತರದ 
+ ಮಂಗಳವಾರ · ಭಾರತದ ಗಣರಾಜ್ಯೋತ್
+ ಸವ\n2 ಕೊರಿಂಥಿಯರಿಗೆ 3:1–5 · ಮತ್ತ
+ ಾಯ 22:15–22\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https:/
+ /dailywordreflections.org/?d=2027-01-26&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-01-26&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಭಾರತದ ಗಣರಾ
+ ಜ್ಯೋತ್ಸವ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-27-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Denho and the Sundays after Denho
+DESCRIPTION:ಕೋಹ್ನೆ ಭಾನುವಾರದ ನಂತರದ 
+ ಬುಧವಾರ\nಎಫೆಸಿಯರಿಗೆ 5:22–33 · ಮತ
+ ್ತಾಯ 5:31–32\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: ht
+ tps://dailywordreflections.org/?d=2027-01-27&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-01-27&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: Denho and the Sundays after 
+ Denho
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-28-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:ಸಂತ ತೋಮಸ್ ಅಕ್ವಿನಾಸ್
+DESCRIPTION:ಕೋಹ್ನೆ ಭಾನುವಾರದ ನಂತರದ 
+ ಗುರುವಾರ · ಸಂತ ತೋಮಸ್ ಅಕ್ವಿನಾ
+ ಸ್\nಹಿಬ್ರಿಯರಿಗೆ 13:7–16 · ಯೊವಾನ
+ ್ನ 14:1–6\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://d
+ ailywordreflections.org/?d=2027-01-28&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-01-28&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸಂತ ತೋಮಸ್ 
+ ಅಕ್ವಿನಾಸ್
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-29-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:ಅಂತಿಯೋಕ್ಯದ ಮಾರ್ ಇಗ್ನಾತಿ
+ ಯೋಸ್ ನೂರೋನೋ
+DESCRIPTION:ಕೋಹ್ನೆ ಭಾನುವಾರದ ನಂತರದ 
+ ಶುಕ್ರವಾರ · ಅಂತಿಯೋಕ್ಯದ ಮಾರ್ 
+ ಇಗ್ನಾತಿಯೋಸ್ ನೂರೋನೋ\nರೋಮನರಿ
+ ಗೆ 12:1–8 · ಯೊವಾನ್ನ 12:20–26\n\nಓದಿ\, ಪ
+ ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-01
+ -29&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-01-29&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಅಂತಿಯೋಕ್ಯ
+ ದ ಮಾರ್ ಇಗ್ನಾತಿಯೋಸ್ ನೂರೋನೋ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-30-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:ಪರ್ಷಿಯಾದ ಜ್ಞಾನಿ ಮಾರ್ ಯಾ
+ ಕೋಬ್ ಅಫ್ರಹಾತ್
+DESCRIPTION:ಕೋಹ್ನೆ ಭಾನುವಾರದ ನಂತರದ 
+ ಶನಿವಾರ · ಪರ್ಷಿಯಾದ ಜ್ಞಾನಿ ಮಾ
+ ರ್ ಯಾಕೋಬ್ ಅಫ್ರಹಾತ್\n2 ಕೊರಿಂಥ
+ ಿಯರಿಗೆ 13:5–8 · ಮತ್ತಾಯ 12:33–37\n\nಓದ
+ ಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?
+ d=2027-01-30&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-01-30&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪರ್ಷಿಯಾದ ಜ
+ ್ಞಾನಿ ಮಾರ್ ಯಾಕೋಬ್ ಅಫ್ರಹಾತ್
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-31-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:ಅನೀದೆ ಭಾನುವಾರ · ಮೃತ ವಿಶ್
+ ವಾಸಿಗಳ ಸ್ಮರಣೆ
+DESCRIPTION:ಅನೀದೆ ಭಾನುವಾರ · ಮೃತ ವಿಶ
+ ್ವಾಸಿಗಳ ಸ್ಮರಣೆ\nಮತ್ತಾಯ 25:31–46 
+ · ಆದಿಕಾಂಡ 49:29–33 · 2 Maccabees 12:38–45 · ಸಿ
+ ರಾಕನ ಗ್ರಂಥ 41:1–4 · ಯೆಶಾಯ 38:9–22 · 2 
+ Peter 3:8–13 · 1 Thessalonians 4:13–18 · ಯೊವಾನ್ನ 5:1
+ 9–29\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordr
+ eflections.org/?d=2027-01-31&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-01-31&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಅನೀದೆ ಭಾನು
+ ವಾರ · ಮೃತ ವಿಶ್ವಾಸಿಗಳ ಸ್ಮರಣೆ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-01-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Denho and the Sundays after Denho
+DESCRIPTION:ಅನೀದೆ ಭಾನುವಾರದ ನಂತರದ ಸ
+ ೋಮವಾರ\nಕೊಲೊಸ್ಸೆಯರಿಗೆ 1:9–14 · ಮ
+ ತ್ತಾಯ 6:9–15\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: 
+ https://dailywordreflections.org/?d=2027-02-01&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-02-01&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: Denho and the Sundays after 
+ Denho
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-02-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:ಮಯಲ್ತೋ · ದೇವಾಲಯಕ್ಕೆ ನಮ್ಮ
+  ಕರ್ತರ ಪ್ರವೇಶ
+DESCRIPTION:ಮಯಲ್ತೋ · ದೇವಾಲಯಕ್ಕೆ ನಮ
+ ್ಮ ಕರ್ತರ ಪ್ರವೇಶ\nಲೂಕ 2:22–35 · ಯಾ
+ ಜಕಕಾಂಡ 12:1–8 · ಯಾಜಕಕಾಂಡ 22:17–25 · 2 
+ Samuel 5:1–5 · ಯೆಶಾಯ 11:1–9 · ಪ್ರೇಷಿತರ 
+ ಕಾರ್ಯಕಲಾಪಗಳು 24:14–21 · ಹಿಬ್ರಿಯ
+ ರಿಗೆ 9:11–14 · ಲೂಕ 2:22–24\n\nಓದಿ\, ಪ್ರ
+ ಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-02-02&r=
+ smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-02-02&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಮಯಲ್ತೋ · ದೇ
+ ವಾಲಯಕ್ಕೆ ನಮ್ಮ ಕರ್ತರ ಪ್ರವೇಶ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-03-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:ಮಾರ್ ಶಿಮ್ಓನ್ ಮತ್ತು ಮೋರ್
+ ತ್ ಹನ್ನಾ
+DESCRIPTION:ಅನೀದೆ ಭಾನುವಾರದ ನಂತರದ ಬ
+ ುಧವಾರ · ಮಾರ್ ಶಿಮ್ಓನ್ ಮತ್ತು 
+ ಮೋರ್ತ್ ಹನ್ನಾ\nಎಫೆಸಿಯರಿಗೆ 3:14
+ –21 · ಲೂಕ 2:25–38\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸ
+ ಿ: https://dailywordreflections.org/?d=2027-02-03&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-02-03&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಮಾರ್ ಶಿಮ್ಓ
+ ನ್ ಮತ್ತು ಮೋರ್ತ್ ಹನ್ನಾ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-04-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:ಸಂತ ಜಾನ್ ಡಿ ಬ್ರಿಟ್ಟೊ
+DESCRIPTION:ಅನೀದೆ ಭಾನುವಾರದ ನಂತರದ ಗ
+ ುರುವಾರ · ಸಂತ ಜಾನ್ ಡಿ ಬ್ರಿಟ್
+ ಟೊ\nರೋಮನರಿಗೆ 1:13–17 · ಮತ್ತಾಯ 7:13–
+ 14\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordrefle
+ ctions.org/?d=2027-02-04&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-02-04&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸಂತ ಜಾನ್ ಡ
+ ಿ ಬ್ರಿಟ್ಟೊ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-05-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Denho and the Sundays after Denho
+DESCRIPTION:ಅನೀದೆ ಭಾನುವಾರದ ನಂತರದ ಶ
+ ುಕ್ರವಾರ\n1 ಕೊರಿಂಥಿಯರಿಗೆ 10:1–13 
+ · ಯೊವಾನ್ನ 15:18–25\n\nಓದಿ\, ಪ್ರಾರ್ಥ
+ ಿಸಿ: https://dailywordreflections.org/?d=2027-02-05&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-02-05&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: Denho and the Sundays after 
+ Denho
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-06-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Denho and the Sundays after Denho
+DESCRIPTION:ಅನೀದೆ ಭಾನುವಾರದ ನಂತರದ ಶ
+ ನಿವಾರ\n1 ತಿಮೊಥೇಯನಿಗೆ 6:17–21 · ಲೂ
+ ಕ 12:16–21\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://da
+ ilywordreflections.org/?d=2027-02-06&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-02-06&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: Denho and the Sundays after 
+ Denho
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-07-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:ಕೋಥಿನೆ ಭಾನುವಾರ · ಮಹಾ ಉಪವ
+ ಾಸದ ಮೊದಲ ಭಾನುವಾರ
+DESCRIPTION:ಕೋಥಿನೆ ಭಾನುವಾರ · ಮಹಾ ಉಪ
+ ವಾಸದ ಮೊದಲ ಭಾನುವಾರ\nಯೊವಾನ್ನ 1
+ 0:22–30 · ಆದಿಕಾಂಡ 9:12–17 · ವಿಮೋಚನಕಾ
+ ಂಡ 20:7–22 · Joel 2:12–20 · ಯೆಶಾಯ 58:6–14 · ಪ
+ ್ರೇಷಿತರ ಕಾರ್ಯಕಲಾಪಗಳು 11:19–26 ·
+  ಕೊಲೊಸ್ಸೆಯರಿಗೆ 3:5–17 · ಯೊವಾನ್
+ ನ 2:1–11\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dail
+ ywordreflections.org/?d=2027-02-07&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-02-07&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಕೋಥಿನೆ ಭಾನ
+ ುವಾರ · ಮಹಾ ಉಪವಾಸದ ಮೊದಲ ಭಾನು
+ ವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-08-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:ಶುಬ್ಕೋನೋ
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ಮೊದಲ ವಾರದ ಸೋ
+ ಮವಾರ · ಶುಬ್ಕೋನೋ\nಆದಿಕಾಂಡ 15:1–6
+  · ಎಫೆಸಿಯರಿಗೆ 4:25–32 · ಮತ್ತಾಯ 4:1
+ –11\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordre
+ flections.org/?d=2027-02-08&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-02-08&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಶುಬ್ಕೋನೋ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-09-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:The Great Fast (Valiya Nombu)
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ಮೊದಲ ವಾರದ ಮಂ
+ ಗಳವಾರ\nಆದಿಕಾಂಡ 15:7–16 · ರೋಮನರಿ
+ ಗೆ 8:1–11 · ಯೊವಾನ್ನ 10:11–16\n\nಓದಿ\, ಪ
+ ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-02
+ -09&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-02-09&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: The Great Fast (Valiya Nombu
+ )
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-10-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:ಸಿರೋ-ಮಲಂಕರ ಮೇಜರ್ ಆರ್ಕಿಎ
+ ಪಿಸ್ಕೋಪಲ್ ಸಭೆಯ ವಾರ್ಷಿಕೋತ್
+ ಸವ
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ಮೊದಲ ವಾರದ ಬು
+ ಧವಾರ · ಸಿರೋ-ಮಲಂಕರ ಮೇಜರ್ ಆರ್
+ ಕಿಎಪಿಸ್ಕೋಪಲ್ ಸಭೆಯ ವಾರ್ಷಿಕ
+ ೋತ್ಸವ\nಆದಿಕಾಂಡ 15:17–21 · ಫಿಲಿಪ್
+ ಪಿಯರಿಗೆ 3:12–14 · ಲೂಕ 9:18–20\n\nಓದಿ\, 
+ ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027
+ -02-10&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-02-10&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸಿರೋ-ಮಲಂಕರ
+  ಮೇಜರ್ ಆರ್ಕಿಎಪಿಸ್ಕೋಪಲ್ ಸಭೆ
+ ಯ ವಾರ್ಷಿಕೋತ್ಸವ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-11-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:ಲೂರ್ದ್ ಮಾತೆ
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ಮೊದಲ ವಾರದ ಗು
+ ರುವಾರ · ಲೂರ್ದ್ ಮಾತೆ\nಆದಿಕಾಂ
+ ಡ 16:1–6 · ಕೊಲೊಸ್ಸೆಯರಿಗೆ 3:1–4 · ಲ
+ ೂಕ 1:46–55\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://
+ dailywordreflections.org/?d=2027-02-11&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-02-11&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಲೂರ್ದ್ ಮಾತ
+ ೆ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-12-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:The Great Fast (Valiya Nombu)
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ಮೊದಲ ವಾರದ ಶು
+ ಕ್ರವಾರ\nಆದಿಕಾಂಡ 16:7–16 · ರೋಮನರ
+ ಿಗೆ 2:12–16 · ಲೂಕ 12:8–12\n\nಓದಿ\, ಪ್ರಾ
+ ರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-02-12&r=smk
+ &l=kn
+URL:https://dailywordreflections.org/?d=2027-02-12&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: The Great Fast (Valiya Nombu
+ )
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-13-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:ಮಾರ್ ಅಪ್ರೇಮ್ ಮತ್ತು ಮಾರ್ 
+ ತೆಯೋದೋರ್\; ಪ್ರವಾದಿ ಹಗ್ಗಾಯಿ
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ಮೊದಲ ವಾರದ ಶನ
+ ಿವಾರ · ಮಾರ್ ಅಪ್ರೇಮ್ ಮತ್ತು ಮ
+ ಾರ್ ತೆಯೋದೋರ್\; ಪ್ರವಾದಿ ಹಗ್ಗ
+ ಾಯಿ\nಆದಿಕಾಂಡ 17:1–8 · ಹಿಬ್ರಿಯರಿ
+ ಗೆ 4:12–14 · ಮತ್ತಾಯ 7:21–28\n\nಓದಿ\, ಪ್
+ ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-02-13
+ &r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-02-13&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಮಾರ್ ಅಪ್ರೇ
+ ಮ್ ಮತ್ತು ಮಾರ್ ತೆಯೋದೋರ್\; ಪ್ರ
+ ವಾದಿ ಹಗ್ಗಾಯಿ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-14-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:ಗರ್ಬೋ ಭಾನುವಾರ · ಕುಷ್ಠರೋಗ
+ ಿಯ ಗುಣಮುಖ
+DESCRIPTION:ಗರ್ಬೋ ಭಾನುವಾರ · ಕುಷ್ಠರ
+ ೋಗಿಯ ಗುಣಮುಖ\nಮತ್ತಾಯ 8:1–4 · ಆದಿ
+ ಕಾಂಡ 7:6–16 · 2 ಅರಸುಗಳು 5:1–14 · ಯೆರ
+ ೆಮೀಯ 50:4–7 · ಯೆಶಾಯ 33:2–9 · ಪ್ರೇಷಿ
+ ತರ ಕಾರ್ಯಕಲಾಪಗಳು 9:20–25 · ರೋಮನರ
+ ಿಗೆ 3:27–4:3 · ಲೂಕ 5:12–16\n\nಓದಿ\, ಪ್ರಾ
+ ರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-02-14&r=smk
+ &l=kn
+URL:https://dailywordreflections.org/?d=2027-02-14&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಗರ್ಬೋ ಭಾನು
+ ವಾರ · ಕುಷ್ಠರೋಗಿಯ ಗುಣಮುಖ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-15-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:The Great Fast (Valiya Nombu)
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ಎರಡನೆಯ ವಾರದ 
+ ಸೋಮವಾರ\nಆದಿಕಾಂಡ 17:9–14 · ಕೊಲೊಸ
+ ್ಸೆಯರಿಗೆ 4:1–6 · ಮತ್ತಾಯ 6:25–34\n\nಓ
+ ದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.or
+ g/?d=2027-02-15&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-02-15&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: The Great Fast (Valiya Nombu
+ )
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-16-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:The Great Fast (Valiya Nombu)
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ಎರಡನೆಯ ವಾರದ 
+ ಮಂಗಳವಾರ\nಆದಿಕಾಂಡ 17:15–22 · ಎಫೆಸ
+ ಿಯರಿಗೆ 2:1–10 · ಮತ್ತಾಯ 7:15–20\n\nಓದಿ
+ \, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2
+ 027-02-16&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-02-16&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: The Great Fast (Valiya Nombu
+ )
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-17-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:The Great Fast (Valiya Nombu)
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ಎರಡನೆಯ ವಾರದ 
+ ಬುಧವಾರ\nಆದಿಕಾಂಡ 17:23–27 · ಕೊಲೊಸ
+ ್ಸೆಯರಿಗೆ 2:1–5 · ಮತ್ತಾಯ 8:18–22\n\nಓ
+ ದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.or
+ g/?d=2027-02-17&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-02-17&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: The Great Fast (Valiya Nombu
+ )
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-18-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:The Great Fast (Valiya Nombu)
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ಎರಡನೆಯ ವಾರದ 
+ ಗುರುವಾರ\nಆದಿಕಾಂಡ 18:1–8 · 2 ಕೊರಿ
+ ಂಥಿಯರಿಗೆ 6:14–18 · ಮತ್ತಾಯ 22:1–14\n\n
+ ಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections
+ .org/?d=2027-02-18&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-02-18&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: The Great Fast (Valiya Nombu
+ )
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-19-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:ಮಾರ್ ಇಸ್ಹಾಕ್
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ಎರಡನೆಯ ವಾರದ 
+ ಶುಕ್ರವಾರ · ಮಾರ್ ಇಸ್ಹಾಕ್\nಆದ
+ ಿಕಾಂಡ 18:9–15 · ಫಿಲಿಪ್ಪಿಯರಿಗೆ 3:8
+ –11 · ಯೊವಾನ್ನ 10:27–30\n\nಓದಿ\, ಪ್ರಾರ
+ ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-02-19&r=smk&l=
+ kn
+URL:https://dailywordreflections.org/?d=2027-02-19&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಮಾರ್ ಇಸ್ಹಾ
+ ಕ್
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-20-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:The Great Fast (Valiya Nombu)
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ಎರಡನೆಯ ವಾರದ 
+ ಶನಿವಾರ\nಆದಿಕಾಂಡ 18:16–21 · ತೀತನಿ
+ ಗೆ 3:1–7 · ಲೂಕ 12:32–34\n\nಓದಿ\, ಪ್ರಾರ್
+ ಥಿಸಿ: https://dailywordreflections.org/?d=2027-02-20&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-02-20&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: The Great Fast (Valiya Nombu
+ )
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-21-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:ಮ್ಶಾರಿಯೋ ಭಾನುವಾರ · ಪಾರ್ಶ
+ ್ವವಾಯು ರೋಗಿಯ ಗುಣಮುಖ
+DESCRIPTION:ಮ್ಶಾರಿಯೋ ಭಾನುವಾರ · ಪಾರ
+ ್ಶ್ವವಾಯು ರೋಗಿಯ ಗುಣಮುಖ\nಲೂಕ 5
+ :17–26 · ಧರ್ಮೋಪದೇಶಕಾಂಡ 31:19–30 · ಸಿ
+ ರಾಕನ ಗ್ರಂಥ 9:10–18 · ಯೆಹೆಜ್ಕೇಲ 33
+ :23–33 · ಯೆಶಾಯ 5:18–25 · ಪ್ರೇಷಿತರ ಕಾ
+ ರ್ಯಕಲಾಪಗಳು 5:12–16 · ರೋಮನರಿಗೆ 5:1
+ –11 · ಮಾರ್ಕ 2:1–12\n\nಓದಿ\, ಪ್ರಾರ್ಥ
+ ಿಸಿ: https://dailywordreflections.org/?d=2027-02-21&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-02-21&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಮ್ಶಾರಿಯೋ ಭ
+ ಾನುವಾರ · ಪಾರ್ಶ್ವವಾಯು ರೋಗಿಯ 
+ ಗುಣಮುಖ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-22-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:ಅಂತಿಯೋಕ್ಯದಲ್ಲಿ ಸಂತ ಪೇತ್
+ ರರ ಪೀಠ
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ಮೂರನೆಯ ವಾರದ 
+ ಸೋಮವಾರ · ಅಂತಿಯೋಕ್ಯದಲ್ಲಿ ಸಂ
+ ತ ಪೇತ್ರರ ಪೀಠ\nಆದಿಕಾಂಡ 18:22–33 · 
+ ಹಿಬ್ರಿಯರಿಗೆ 13:7–16 · ಮತ್ತಾಯ 24:45
+ –51\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordre
+ flections.org/?d=2027-02-22&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-02-22&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಅಂತಿಯೋಕ್ಯ
+ ದಲ್ಲಿ ಸಂತ ಪೇತ್ರರ ಪೀಠ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-23-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:ಸ್ಮಿರ್ನಾದ ಸಂತ ಪೊಲಿಕಾರ್ಪ
+ ್
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ಮೂರನೆಯ ವಾರದ 
+ ಮಂಗಳವಾರ · ಸ್ಮಿರ್ನಾದ ಸಂತ ಪೊಲ
+ ಿಕಾರ್ಪ್\nಆದಿಕಾಂಡ 19:1–11 · ರೋಮನ
+ ರಿಗೆ 5:1–5 · ಮತ್ತಾಯ 11:28–30\n\nಓದಿ\, ಪ
+ ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-02
+ -23&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-02-23&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸ್ಮಿರ್ನಾದ 
+ ಸಂತ ಪೊಲಿಕಾರ್ಪ್
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-24-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:ಸ್ನಾನಿಕ ಸಂತ ಯೊವಾನ್ನರ ಶಿ
+ ರಸ್ಸು ಕಂಡುಬಂದದ್ದು
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ಮೂರನೆಯ ವಾರದ 
+ ಬುಧವಾರ · ಸ್ನಾನಿಕ ಸಂತ ಯೊವಾನ್
+ ನರ ಶಿರಸ್ಸು ಕಂಡುಬಂದದ್ದು\nಆದ
+ ಿಕಾಂಡ 19:12–22 · ರೋಮನರಿಗೆ 3:10–20 · ಮ
+ ತ್ತಾಯ 14:1–12\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ:
+  https://dailywordreflections.org/?d=2027-02-24&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-02-24&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸ್ನಾನಿಕ ಸಂ
+ ತ ಯೊವಾನ್ನರ ಶಿರಸ್ಸು ಕಂಡುಬಂದ
+ ದ್ದು
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-25-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:ಧನ್ಯ ರಾಣಿ ಮರಿಯ
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ಮೂರನೆಯ ವಾರದ 
+ ಗುರುವಾರ · ಧನ್ಯ ರಾಣಿ ಮರಿಯ\nಆದ
+ ಿಕಾಂಡ 19:23–29 · 2 ಕೊರಿಂಥಿಯರಿಗೆ 4:7
+ –15 · ಮತ್ತಾಯ 10:16–25\n\nಓದಿ\, ಪ್ರಾರ್
+ ಥಿಸಿ: https://dailywordreflections.org/?d=2027-02-25&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-02-25&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಧನ್ಯ ರಾಣಿ 
+ ಮರಿಯ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-26-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:The Great Fast (Valiya Nombu)
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ಮೂರನೆಯ ವಾರದ 
+ ಶುಕ್ರವಾರ\nಆದಿಕಾಂಡ 19:30–38 · ರೋಮ
+ ನರಿಗೆ 2:1–11 · ಮತ್ತಾಯ 6:5–8\n\nಓದಿ\, 
+ ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027
+ -02-26&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-02-26&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: The Great Fast (Valiya Nombu
+ )
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-27-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:The Great Fast (Valiya Nombu)
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ಮೂರನೆಯ ವಾರದ 
+ ಶನಿವಾರ\nಆದಿಕಾಂಡ 20:1–7 · ರೋಮನರಿ
+ ಗೆ 2:12–16 · ಲೂಕ 12:8–12\n\nಓದಿ\, ಪ್ರಾರ
+ ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-02-27&r=smk&l=
+ kn
+URL:https://dailywordreflections.org/?d=2027-02-27&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: The Great Fast (Valiya Nombu
+ )
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-28-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:ಕ್ನಾನೋಯಿಥೋ ಭಾನುವಾರ · ಕಾನ
+ ಾನ್ಯ ಸ್ತ್ರೀ
+DESCRIPTION:ಕ್ನಾನೋಯಿಥೋ ಭಾನುವಾರ · ಕ
+ ಾನಾನ್ಯ ಸ್ತ್ರೀ\nಮಾರ್ಕ 7:24–30 · ವ
+ ಿಮೋಚನಕಾಂಡ 16:1–12 · 1 ಸಮುವೇಲ 7:10–17 
+ · ಸಿರಾಕನ ಗ್ರಂಥ 10:6–18 · ಯೆಶಾಯ 56:1
+ –7 · ಪ್ರೇಷಿತರ ಕಾರ್ಯಕಲಾಪಗಳು 20
+ :22–32 · ರೋಮನರಿಗೆ 7:13–25 · ಮತ್ತಾಯ 15:
+ 21–28\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailyword
+ reflections.org/?d=2027-02-28&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-02-28&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಕ್ನಾನೋಯಿಥ
+ ೋ ಭಾನುವಾರ · ಕಾನಾನ್ಯ ಸ್ತ್ರೀ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-01-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:The Great Fast (Valiya Nombu)
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ನಾಲ್ಕನೆಯ ವಾ
+ ರದ ಸೋಮವಾರ\nಆದಿಕಾಂಡ 20:8–18 · 2 Thessalo
+ nians 3:16–18 · ಮತ್ತಾಯ 14:22–33\n\nಓದಿ\, ಪ್
+ ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-03-01
+ &r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-03-01&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: The Great Fast (Valiya Nombu
+ )
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-02-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:The Great Fast (Valiya Nombu)
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ನಾಲ್ಕನೆಯ ವಾ
+ ರದ ಮಂಗಳವಾರ\nಆದಿಕಾಂಡ 21:1–8 · ಗಲ
+ ಾತ್ಯರಿಗೆ 3:26–29 · ಮತ್ತಾಯ 11:20–24\n\n
+ ಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections
+ .org/?d=2027-03-02&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-03-02&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: The Great Fast (Valiya Nombu
+ )
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-03-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:ಉಪವಾಸದ ಮಧ್ಯದಿನ · ಮಹಾ ಉಪವ
+ ಾಸದ ನಾಲ್ಕನೆಯ ವಾರದ ಬುಧವಾರ · 
+ ಉಪವಾಸದ ಮಧ್ಯದಲ್ಲಿ ಶಿಲುಬೆಯ ಮ
+ ಹಿಮೋತ್ಸವ
+DESCRIPTION:ಉಪವಾಸದ ಮಧ್ಯದಿನ · ಮಹಾ ಉಪ
+ ವಾಸದ ನಾಲ್ಕನೆಯ ವಾರದ ಬುಧವಾರ ·
+  ಉಪವಾಸದ ಮಧ್ಯದಲ್ಲಿ ಶಿಲುಬೆಯ 
+ ಮಹಿಮೋತ್ಸವ\nಮತ್ತಾಯ 17:22–27 · ಸಂಖ
+ ್ಯಾಕಾಂಡ 21:1–9 · 1 ಸಮುವೇಲ 7:5–9 · ಕೀ
+ ರ್ತನೆ 34:1–9 · ಜೆಕರ್ಯ 12:6–14 · ಪ್ರೇ
+ ಷಿತರ ಕಾರ್ಯಕಲಾಪಗಳು 15:22–33 · 1 ಕೊ
+ ರಿಂಥಿಯರಿಗೆ 10:1–13 · ಯೊವಾನ್ನ 3:13
+ –21\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordre
+ flections.org/?d=2027-03-03&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-03-03&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಉಪವಾಸದ ಮಧ್
+ ಯದಿನ · ಮಹಾ ಉಪವಾಸದ ನಾಲ್ಕನೆಯ 
+ ವಾರದ ಬುಧವಾರ · ಉಪವಾಸದ ಮಧ್ಯದಲ
+ ್ಲಿ ಶಿಲುಬೆಯ ಮಹಿಮೋತ್ಸವ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-04-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:The Great Fast (Valiya Nombu)
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ನಾಲ್ಕನೆಯ ವಾ
+ ರದ ಗುರುವಾರ\nಆದಿಕಾಂಡ 21:9–14 · 1 ಕ
+ ೊರಿಂಥಿಯರಿಗೆ 8:1–6 · ಮತ್ತಾಯ 5:43–4
+ 8\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflec
+ tions.org/?d=2027-03-04&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-03-04&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: The Great Fast (Valiya Nombu
+ )
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-05-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:ನಮ್ಮ ಮೇಜರ್ ಆರ್ಕಿಬಿಷಪ್-ಕ
+ ಾತೋಲಿಕೋಸರ ಪೀಠಾರೋಹಣ ವಾರ್ಷಿ
+ ಕೋತ್ಸವ
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ನಾಲ್ಕನೆಯ ವಾ
+ ರದ ಶುಕ್ರವಾರ · ನಮ್ಮ ಮೇಜರ್ ಆರ
+ ್ಕಿಬಿಷಪ್-ಕಾತೋಲಿಕೋಸರ ಪೀಠಾರ
+ ೋಹಣ ವಾರ್ಷಿಕೋತ್ಸವ\nಆದಿಕಾಂಡ 21
+ :15–21 · 1 ಕೊರಿಂಥಿಯರಿಗೆ 16:13–24 · ಯೊ
+ ವಾನ್ನ 10:14–16\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ
+ : https://dailywordreflections.org/?d=2027-03-05&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-03-05&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ನಮ್ಮ ಮೇಜರ್
+  ಆರ್ಕಿಬಿಷಪ್-ಕಾತೋಲಿಕೋಸರ ಪೀಠ
+ ಾರೋಹಣ ವಾರ್ಷಿಕೋತ್ಸವ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-06-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:The Great Fast (Valiya Nombu)
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ನಾಲ್ಕನೆಯ ವಾ
+ ರದ ಶನಿವಾರ\nಆದಿಕಾಂಡ 21:22–34 · 1 ತಿ
+ ಮೊಥೇಯನಿಗೆ 4:1–5 · ಲೂಕ 4:42–44\n\nಓದಿ\
+ , ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=20
+ 27-03-06&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-03-06&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: The Great Fast (Valiya Nombu
+ )
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-07-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:ಕ್ಪಿಫ್ತೋ ಭಾನುವಾರ · ಬಾಗಿದ
+  ಸ್ತ್ರೀಯ ಗುಣಮುಖ
+DESCRIPTION:ಕ್ಪಿಫ್ತೋ ಭಾನುವಾರ · ಬಾಗ
+ ಿದ ಸ್ತ್ರೀಯ ಗುಣಮುಖ\nಲೂಕ 10:25–37 ·
+  ಆದಿಕಾಂಡ 9:1–7 · ಸಿರಾಕನ ಗ್ರಂಥ 51:
+ 1–10 · ಯೆರೆಮೀಯ 51:1–9 · ಯೆಶಾಯ 50:1–5 · 
+ 1 ಪೇತ್ರ 3:8–17 · ರೋಮನರಿಗೆ 12:1–15 · ಲ
+ ೂಕ 13:10–17\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https:/
+ /dailywordreflections.org/?d=2027-03-07&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-03-07&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಕ್ಪಿಫ್ತೋ ಭ
+ ಾನುವಾರ · ಬಾಗಿದ ಸ್ತ್ರೀಯ ಗುಣಮ
+ ುಖ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-08-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:The Great Fast (Valiya Nombu)
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ಐದನೆಯ ವಾರದ ಸ
+ ೋಮವಾರ\nಆದಿಕಾಂಡ 22:1–8 · 1 ಕೊರಿಂಥ
+ ಿಯರಿಗೆ 11:1–10 · ಲೂಕ 5:33–39\n\nಓದಿ\, ಪ
+ ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-03
+ -08&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-03-08&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: The Great Fast (Valiya Nombu
+ )
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-09-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:ಸೆಬಾಸ್ತೆಯ ನಲವತ್ತು ಹುತಾತ
+ ್ಮರು
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ಐದನೆಯ ವಾರದ ಮ
+ ಂಗಳವಾರ · ಸೆಬಾಸ್ತೆಯ ನಲವತ್ತು 
+ ಹುತಾತ್ಮರು\nಆದಿಕಾಂಡ 22:9–19 · ಕೊ
+ ಲೊಸ್ಸೆಯರಿಗೆ 1:24–29 · ಮಾರ್ಕ 8:31–38
+ \n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflect
+ ions.org/?d=2027-03-09&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-03-09&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸೆಬಾಸ್ತೆಯ 
+ ನಲವತ್ತು ಹುತಾತ್ಮರು
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-10-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:The Great Fast (Valiya Nombu)
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ಐದನೆಯ ವಾರದ ಬ
+ ುಧವಾರ\nಆದಿಕಾಂಡ 22:20–24 · 1 ತಿಮೊಥ
+ ೇಯನಿಗೆ 5:17–22 · ಮತ್ತಾಯ 15:32–39\n\nಓದ
+ ಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?
+ d=2027-03-10&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-03-10&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: The Great Fast (Valiya Nombu
+ )
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-11-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:The Great Fast (Valiya Nombu)
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ಐದನೆಯ ವಾರದ ಗ
+ ುರುವಾರ\nಆದಿಕಾಂಡ 23:1–9 · ಕೊಲೊಸ್
+ ಸೆಯರಿಗೆ 1:3–6 · ಮತ್ತಾಯ 16:1–4\n\nಓದ
+ ಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?
+ d=2027-03-11&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-03-11&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: The Great Fast (Valiya Nombu
+ )
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-12-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:The Great Fast (Valiya Nombu)
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ಐದನೆಯ ವಾರದ ಶ
+ ುಕ್ರವಾರ\nಆದಿಕಾಂಡ 23:10–16 · ಎಫೆಸ
+ ಿಯರಿಗೆ 2:11–22 · ಮಾರ್ಕ 8:14–21\n\nಓದಿ\,
+  ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=202
+ 7-03-12&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-03-12&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: The Great Fast (Valiya Nombu
+ )
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-13-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:The Great Fast (Valiya Nombu)
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ಐದನೆಯ ವಾರದ ಶ
+ ನಿವಾರ\nಆದಿಕಾಂಡ 23:17–20 · ರೋಮನರಿ
+ ಗೆ 3:27–31 · ಯೊವಾನ್ನ 15:11–17\n\nಓದಿ\, ಪ
+ ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-03
+ -13&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-03-13&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: The Great Fast (Valiya Nombu
+ )
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-14-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:ಸಾಮಿಯೋ ಭಾನುವಾರ · ಕುರುಡನ 
+ ಗುಣಮುಖ
+DESCRIPTION:ಸಾಮಿಯೋ ಭಾನುವಾರ · ಕುರುಡ
+ ನ ಗುಣಮುಖ\nಮಾರ್ಕ 10:46–52 · ಧರ್ಮೋಪ
+ ದೇಶಕಾಂಡ 25:13–19 · ಯೋಬ 42:1–9 · 1 ಅರಸು
+ ಗಳು 3:4–15 · ಯೆರೆಮೀಯ 51:10–19 · 1 ಪೇತ್
+ ರ 4:12–19 · ರೋಮನರಿಗೆ 14:10–23 · ಯೊವಾನ
+ ್ನ 9:1–41\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://d
+ ailywordreflections.org/?d=2027-03-14&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-03-14&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸಾಮಿಯೋ ಭಾನ
+ ುವಾರ · ಕುರುಡನ ಗುಣಮುಖ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-15-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:The Great Fast (Valiya Nombu)
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ಆರನೆಯ ವಾರದ ಸ
+ ೋಮವಾರ\nಆದಿಕಾಂಡ 24:1–9 · ಎಫೆಸಿಯರ
+ ಿಗೆ 6:18–20 · ಮಾರ್ಕ 11:27–33\n\nಓದಿ\, ಪ್
+ ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-03-15
+ &r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-03-15&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: The Great Fast (Valiya Nombu
+ )
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-16-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:The Great Fast (Valiya Nombu)
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ಆರನೆಯ ವಾರದ ಮ
+ ಂಗಳವಾರ\nಆದಿಕಾಂಡ 24:10–14 · ಕೊಲೊಸ
+ ್ಸೆಯರಿಗೆ 1:24–29 · ಮಾರ್ಕ 9:30–32\n\nಓ
+ ದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.or
+ g/?d=2027-03-16&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-03-16&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: The Great Fast (Valiya Nombu
+ )
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-17-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:ಸಂತ ಪ್ಯಾಟ್ರಿಕ್
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ಆರನೆಯ ವಾರದ ಬ
+ ುಧವಾರ · ಸಂತ ಪ್ಯಾಟ್ರಿಕ್\nಆದಿ
+ ಕಾಂಡ 24:15–27 · ಎಫೆಸಿಯರಿಗೆ 5:1–4 · ಲ
+ ೂಕ 4:16–19\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://
+ dailywordreflections.org/?d=2027-03-17&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-03-17&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸಂತ ಪ್ಯಾಟ್
+ ರಿಕ್
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-18-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:ಯೆರೂಸಲೇಮಿನ ಮಾರ್ ಕೂರಿಲೋಸ
+ ್
+DESCRIPTION:ಮಹಾ ಉಪವಾಸದ ಆರನೆಯ ವಾರದ ಗ
+ ುರುವಾರ · ಯೆರೂಸಲೇಮಿನ ಮಾರ್ ಕೂ
+ ರಿಲೋಸ್\nಆದಿಕಾಂಡ 24:28–41 · ಕೊಲೊಸ
+ ್ಸೆಯರಿಗೆ 3:12–17 · ಮತ್ತಾಯ 5:13–16\n\n
+ ಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections
+ .org/?d=2027-03-18&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-03-18&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಯೆರೂಸಲೇಮಿ
+ ನ ಮಾರ್ ಕೂರಿಲೋಸ್
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-19-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:ಮಾರ್ ಯೌಸೇಫ್ (ಸಂತ ಯೋಸೇಫರು)
+DESCRIPTION:ನಾಲ್ವತ್ತನೆಯ ಶುಕ್ರವಾರ ·
+  ಮಾರ್ ಯೌಸೇಫ್ (ಸಂತ ಯೋಸೇಫರು)\nಮ
+ ತ್ತಾಯ 4:1–11 · ಆದಿಕಾಂಡ 3:1–7 · 2 ಸಮು
+ ವೇಲ 24:18–25 · ಯೆರೆಮೀಯ 7:1–7 · ಯೆಶಾಯ
+  58:1–8 · 1 ಪೇತ್ರ 1:13–21 · ರೋಮನರಿಗೆ 14:
+ 1–9 · ಲೂಕ 4:1–13 · ರೋಮನರಿಗೆ 4:16–18 · ಮ
+ ತ್ತಾಯ 1:18–25\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ:
+  https://dailywordreflections.org/?d=2027-03-19&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-03-19&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಮಾರ್ ಯೌಸೇಫ
+ ್ (ಸಂತ ಯೋಸೇಫರು)
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-20-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:ಲಾಜರನನ್ನು ಎಬ್ಬಿಸಿದ ಶನಿವ
+ ಾರ
+DESCRIPTION:ಲಾಜರನ ಶನಿವಾರ · ಲಾಜರನನ್
+ ನು ಎಬ್ಬಿಸಿದ ಶನಿವಾರ\nಆದಿಕಾಂ
+ ಡ 24:50–61 · 1 ಕೊರಿಂಥಿಯರಿಗೆ 15:20–28 · 
+ ಯೊವಾನ್ನ 11:28–44\n\nಓದಿ\, ಪ್ರಾರ್ಥಿ
+ ಸಿ: https://dailywordreflections.org/?d=2027-03-20&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-03-20&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಲಾಜರನನ್ನು 
+ ಎಬ್ಬಿಸಿದ ಶನಿವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-21-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:ಹೊಸನ್ನ ಭಾನುವಾರ · ಕರ್ತರ ಯ
+ ೆರೂಸಲೇಮ್ ಪ್ರವೇಶ
+DESCRIPTION:ಹೊಸನ್ನ ಭಾನುವಾರ · ಕರ್ತರ 
+ ಯೆರೂಸಲೇಮ್ ಪ್ರವೇಶ\nಲೂಕ 19:28–40 · 
+ ಆದಿಕಾಂಡ 49:8–15 · 2 ಸಮುವೇಲ 6:1–7 · ಜ
+ ್ಞಾನೋಕ್ತಿಗಳು 16:13–25 · ಜೆಕರ್ಯ 9:
+ 8–17 · ಪ್ರಕಟನೆ 7:9–12 · ರೋಮನರಿಗೆ 11:
+ 17–24 · ಯೊವಾನ್ನ 12:12–19\n\nಓದಿ\, ಪ್ರಾ
+ ರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-03-21&r=smk
+ &l=kn
+URL:https://dailywordreflections.org/?d=2027-03-21&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಹೊಸನ್ನ ಭಾನ
+ ುವಾರ · ಕರ್ತರ ಯೆರೂಸಲೇಮ್ ಪ್ರವ
+ ೇಶ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-22-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:ಯಾತನೆಯ ವಾರದ ಸೋಮವಾರ
+DESCRIPTION:ಹಾಶಾ ಸೋಮವಾರ · ಯಾತನೆಯ ವಾ
+ ರದ ಸೋಮವಾರ\nಯೆಶಾಯ 28:5–13 · ಹಿಬ್ರ
+ ಿಯರಿಗೆ 1:10–14 · ಮತ್ತಾಯ 21:23–27\n\nಓದ
+ ಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?
+ d=2027-03-22&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-03-22&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಯಾತನೆಯ ವಾರ
+ ದ ಸೋಮವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-23-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:ಯಾತನೆಯ ವಾರದ ಮಂಗಳವಾರ
+DESCRIPTION:ಹಾಶಾ ಮಂಗಳವಾರ · ಯಾತನೆಯ ವ
+ ಾರದ ಮಂಗಳವಾರ\nಧರ್ಮೋಪದೇಶಕಾಂಡ
+  31:14–30 · ಹಿಬ್ರಿಯರಿಗೆ 4:1–5 · ಯೊವಾ
+ ನ್ನ 12:27–36\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: http
+ s://dailywordreflections.org/?d=2027-03-23&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-03-23&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಯಾತನೆಯ ವಾರ
+ ದ ಮಂಗಳವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-24-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:ಯಾತನೆಯ ವಾರದ ಬುಧವಾರ
+DESCRIPTION:ಹಾಶಾ ಬುಧವಾರ · ಯಾತನೆಯ ವಾ
+ ರದ ಬುಧವಾರ\nಯೆಹೆಜ್ಕೇಲ 21:28–32 · ಹ
+ ಿಬ್ರಿಯರಿಗೆ 9:23–28 · ಮತ್ತಾಯ 26:14–1
+ 6\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflec
+ tions.org/?d=2027-03-24&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-03-24&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಯಾತನೆಯ ವಾರ
+ ದ ಬುಧವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-25-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:ಪೆಸಹಾ · ಕರ್ತರ ರಾತ್ರಿಯ ಭೋ
+ ಜನ
+DESCRIPTION:ಪೆಸಹಾ · ಕರ್ತರ ರಾತ್ರಿಯ ಭ
+ ೋಜನ\nಯೊವಾನ್ನ 7:37–53 · ವಿಮೋಚನಕಾ
+ ಂಡ 12:1–11 · ಯಾಜಕಕಾಂಡ 16:3–10 · ಜ್ಞಾ
+ ನೋಕ್ತಿಗಳು 1:10–19 · ಯೆಶಾಯ 24:16–23 · 
+ ಪ್ರಕಟನೆ 19:5–16 · 1 ಕೊರಿಂಥಿಯರಿಗ
+ ೆ 11:23–34 · ಲೂಕ 22:14–30\n\nಓದಿ\, ಪ್ರಾರ್
+ ಥಿಸಿ: https://dailywordreflections.org/?d=2027-03-25&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-03-25&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪೆಸಹಾ · ಕರ್
+ ತರ ರಾತ್ರಿಯ ಭೋಜನ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-26-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:ನಮ್ಮ ಕರ್ತರ ಯಾತನೆ ಮತ್ತು ಮ
+ ರಣ
+DESCRIPTION:ಶುಭ ಶುಕ್ರವಾರ · ನಮ್ಮ ಕರ್
+ ತರ ಯಾತನೆ ಮತ್ತು ಮರಣ\nಶುಭ ಶುಕ್
+ ರವಾರದ ಘಳಿಗೆಗಳ ವಾಚನಗಳು · ಮತ್
+ ತಾಯ 26–27\; ಮಾರ್ಕ 14–15\; ಲೂಕ 22–23\; ಯೊ
+ ವಾನ್ನ 18–19\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: h
+ ttps://dailywordreflections.org/?d=2027-03-26&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-03-26&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ನಮ್ಮ ಕರ್ತರ
+  ಯಾತನೆ ಮತ್ತು ಮರಣ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-27-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:ಕರ್ತರು ಸಮಾಧಿಯಲ್ಲಿ ವಿಶ್ರ
+ ಮಿಸುತ್ತಾರೆ
+DESCRIPTION:ಪವಿತ್ರ ಶನಿವಾರ · ಕರ್ತರು 
+ ಸಮಾಧಿಯಲ್ಲಿ ವಿಶ್ರಮಿಸುತ್ತಾ
+ ರೆ\nಆಮೋಸ 6:10–14 · ರೋಮನರಿಗೆ 6:1–11 · 
+ ಮತ್ತಾಯ 27:62–66\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸ
+ ಿ: https://dailywordreflections.org/?d=2027-03-27&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-03-27&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಕರ್ತರು ಸಮಾ
+ ಧಿಯಲ್ಲಿ ವಿಶ್ರಮಿಸುತ್ತಾರೆ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-28-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:ಕ್ಯೋಮ್ತೋ · ನಮ್ಮ ಕರ್ತರ ಪು
+ ನರುತ್ಥಾನ
+DESCRIPTION:ಕ್ಯೋಮ್ತೋ · ನಮ್ಮ ಕರ್ತರ ಪ
+ ುನರುತ್ಥಾನ\nಮತ್ತಾಯ 28:1–10 · ವಿಮ
+ ೋಚನಕಾಂಡ 40:17–23 · ಸಿರಾಕನ ಗ್ರಂಥ 3
+ 0:21–25 · ದಾನಿಯೇಲ 6:18–24 · ಯೆಶಾಯ 57:14–
+ 21 · ಪ್ರೇಷಿತರ ಕಾರ್ಯಕಲಾಪಗಳು 2:29
+ –36 · 1 ಕೊರಿಂಥಿಯರಿಗೆ 15:1–11 · ಯೊವ
+ ಾನ್ನ 20:1–10\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: ht
+ tps://dailywordreflections.org/?d=2027-03-28&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-03-28&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಕ್ಯೋಮ್ತೋ · 
+ ನಮ್ಮ ಕರ್ತರ ಪುನರುತ್ಥಾನ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-29-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:ಈಸ್ಟರ್ ಸೋಮವಾರ
+DESCRIPTION:ಹೆವೋರೋ ವಾರದ ಸೋಮವಾರ · ಈಸ
+ ್ಟರ್ ಸೋಮವಾರ\nರೋಮನರಿಗೆ 7:1–6 · ಮ
+ ತ್ತಾಯ 28:11–15\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ
+ : https://dailywordreflections.org/?d=2027-03-29&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-03-29&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಈಸ್ಟರ್ ಸೋಮ
+ ವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-30-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:ಈಸ್ಟರ್ ಮಂಗಳವಾರ
+DESCRIPTION:ಹೆವೋರೋ ವಾರದ ಮಂಗಳವಾರ · ಈ
+ ಸ್ಟರ್ ಮಂಗಳವಾರ\n1 ಕೊರಿಂಥಿಯರಿ
+ ಗೆ 5:6–8 · ಮಾರ್ಕ 4:21–25\n\nಓದಿ\, ಪ್ರಾ
+ ರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-03-30&r=smk
+ &l=kn
+URL:https://dailywordreflections.org/?d=2027-03-30&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಈಸ್ಟರ್ ಮಂಗ
+ ಳವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-31-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:ಈಸ್ಟರ್ ಬುಧವಾರ
+DESCRIPTION:ಹೆವೋರೋ ವಾರದ ಬುಧವಾರ · ಈಸ
+ ್ಟರ್ ಬುಧವಾರ\n1 ತಿಮೊಥೇಯನಿಗೆ 1:1
+ 8–20 · ಮಾರ್ಕ 10:17–27\n\nಓದಿ\, ಪ್ರಾರ್
+ ಥಿಸಿ: https://dailywordreflections.org/?d=2027-03-31&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-03-31&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಈಸ್ಟರ್ ಬುಧ
+ ವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-01-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:ಈಸ್ಟರ್ ಗುರುವಾರ
+DESCRIPTION:ಹೆವೋರೋ ವಾರದ ಗುರುವಾರ · ಈ
+ ಸ್ಟರ್ ಗುರುವಾರ\nಹಿಬ್ರಿಯರಿಗೆ
+  2:5–9 · ಮಾರ್ಕ 12:18–27\n\nಓದಿ\, ಪ್ರಾರ್
+ ಥಿಸಿ: https://dailywordreflections.org/?d=2027-04-01&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-04-01&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಈಸ್ಟರ್ ಗುರ
+ ುವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-02-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:ಹೆವೋರೋ ವಾರದ ಶುಕ್ರವಾರ
+DESCRIPTION:ಸಕಲ ಮೌದ್ಯಾನರ ಶುಕ್ರವಾರ 
+ · ಹೆವೋರೋ ವಾರದ ಶುಕ್ರವಾರ\nಹಿಬ
+ ್ರಿಯರಿಗೆ 11:32–40 · ಮತ್ತಾಯ 10:26–33\n\n
+ ಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections
+ .org/?d=2027-04-02&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-04-02&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಹೆವೋರೋ ವಾರ
+ ದ ಶುಕ್ರವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-03-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:ಈಸ್ಟರ್ ಶನಿವಾರ
+DESCRIPTION:ಹೆವೋರೋ ವಾರದ ಶನಿವಾರ · ಈಸ
+ ್ಟರ್ ಶನಿವಾರ\nಹಿಬ್ರಿಯರಿಗೆ 3:1
+ –6 · ಲೂಕ 9:49–50\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸ
+ ಿ: https://dailywordreflections.org/?d=2027-04-03&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-04-03&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಈಸ್ಟರ್ ಶನಿ
+ ವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-04-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:ಹೊಸ ಭಾನುವಾರ · ಕರ್ತರು ತೋಮ
+ ರಿಗೆ ಕಾಣಿಸಿಕೊಳ್ಳುತ್ತಾರೆ
+DESCRIPTION:ಹೊಸ ಭಾನುವಾರ · ಕರ್ತರು ತೋ
+ ಮರಿಗೆ ಕಾಣಿಸಿಕೊಳ್ಳುತ್ತಾರೆ\n
+ ಯೊವಾನ್ನ 20:19–23 · ಆದಿಕಾಂಡ 41:37–45 · 
+ 2 ಅರಸುಗಳು 2:1–12 · ಸುಜ್ಞಾನ ಗ್ರಂ
+ ಥ 3:1–9 · ಯೆಶಾಯ 40:9–15 · 1 ಪೇತ್ರ 1:3–12 
+ · 2 ತಿಮೊಥೆಯನಿಗೆ 2:1–13 · ಯೊವಾನ್ನ
+  20:19–29\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://daily
+ wordreflections.org/?d=2027-04-04&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-04-04&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಹೊಸ ಭಾನುವಾ
+ ರ · ಕರ್ತರು ತೋಮರಿಗೆ ಕಾಣಿಸಿಕೊ
+ ಳ್ಳುತ್ತಾರೆ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-05-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:ಮೃತರೊಳಗಿಂದ ಎದ್ದ ಯೇಸುಕ್ರ
+ ಿಸ್ತರನ್ನು ಸ್ಮರಿಸು
+DESCRIPTION:ಹೊಸ ಭಾನುವಾರದ ನಂತರದ ಸೋಮ
+ ವಾರ · ಮೃತರೊಳಗಿಂದ ಎದ್ದ ಯೇಸುಕ
+ ್ರಿಸ್ತರನ್ನು ಸ್ಮರಿಸು\n2 ತಿಮೊ
+ ಥೆಯನಿಗೆ 2:7–13 · ಮಾರ್ಕ 12:1–12\n\nಓದಿ
+ \, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2
+ 027-04-05&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-04-05&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಮೃತರೊಳಗಿಂ
+ ದ ಎದ್ದ ಯೇಸುಕ್ರಿಸ್ತರನ್ನು ಸ್
+ ಮರಿಸು
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-06-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:ಕ್ರಿಸ್ತರೊಂದಿಗೆ ಜೀವಂತಗೊ
+ ಳಿಸಲ್ಪಟ್ಟೆವು
+DESCRIPTION:ಹೊಸ ಭಾನುವಾರದ ನಂತರದ ಮಂಗ
+ ಳವಾರ · ಕ್ರಿಸ್ತರೊಂದಿಗೆ ಜೀವಂ
+ ತಗೊಳಿಸಲ್ಪಟ್ಟೆವು\nಎಫೆಸಿಯರಿ
+ ಗೆ 2:1–10 · ಲೂಕ 4:38–41\n\nಓದಿ\, ಪ್ರಾರ್
+ ಥಿಸಿ: https://dailywordreflections.org/?d=2027-04-06&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-04-06&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಕ್ರಿಸ್ತರೊ
+ ಂದಿಗೆ ಜೀವಂತಗೊಳಿಸಲ್ಪಟ್ಟೆವ
+ ು
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-07-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:ಅವರೇ ನಮ್ಮ ಶಾಂತಿ
+DESCRIPTION:ಹೊಸ ಭಾನುವಾರದ ನಂತರದ ಬುಧ
+ ವಾರ · ಅವರೇ ನಮ್ಮ ಶಾಂತಿ\nಎಫೆಸಿ
+ ಯರಿಗೆ 2:11–18 · ಲೂಕ 8:16–18\n\nಓದಿ\, ಪ್
+ ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-04-07
+ &r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-04-07&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಅವರೇ ನಮ್ಮ 
+ ಶಾಂತಿ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-08-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:ಪರಮಪೂಜ್ಯ ಲಾರೆನ್ಸ್ ಮಾರ್ 
+ ಎಫ್ರೇಮರ ಸ್ಮರಣೆ
+DESCRIPTION:ಹೊಸ ಭಾನುವಾರದ ನಂತರದ ಗುರ
+ ುವಾರ · ಪರಮಪೂಜ್ಯ ಲಾರೆನ್ಸ್ ಮಾ
+ ರ್ ಎಫ್ರೇಮರ ಸ್ಮರಣೆ\nಹಿಬ್ರಿಯ
+ ರಿಗೆ 13:7–16 · ಮತ್ತಾಯ 24:45–51 · ಯೊವಾ
+ ನ್ನ 10:11–18\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: http
+ s://dailywordreflections.org/?d=2027-04-08&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-04-08&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪರಮಪೂಜ್ಯ ಲ
+ ಾರೆನ್ಸ್ ಮಾರ್ ಎಫ್ರೇಮರ ಸ್ಮರಣ
+ ೆ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-09-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Qyomtho
+DESCRIPTION:ಹೊಸ ಭಾನುವಾರದ ನಂತರದ ಶುಕ
+ ್ರವಾರ\nಗಲಾತ್ಯರಿಗೆ 1:13–24 · ಲೂಕ 9
+ :46–48\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywor
+ dreflections.org/?d=2027-04-09&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-04-09&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: Qyomtho
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-10-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Qyomtho
+DESCRIPTION:ಹೊಸ ಭಾನುವಾರದ ನಂತರದ ಶನಿ
+ ವಾರ\nಗಲಾತ್ಯರಿಗೆ 2:1–6 · ಲೂಕ 10:13–1
+ 6\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflec
+ tions.org/?d=2027-04-10&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-04-10&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: Qyomtho
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-11-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:ಕ್ಯೋಮ್ತೋ ನಂತರದ ಎರಡನೆಯ ಭ
+ ಾನುವಾರ
+DESCRIPTION:ಕ್ಯೋಮ್ತೋ ನಂತರದ ಎರಡನೆಯ 
+ ಭಾನುವಾರ\nಯೊವಾನ್ನ 21:15–19 · ವಿಮೋ
+ ಚನಕಾಂಡ 15:1–8 · ಸುಜ್ಞಾನ ಗ್ರಂಥ 1:1
+ 2–16 · ಯೆಹೋಶುವ 6:8–14 · ಯೆಶಾಯ 63:1–6 · 
+ ಪ್ರೇಷಿತರ ಕಾರ್ಯಕಲಾಪಗಳು 13:26–41
+  · ಎಫೆಸಿಯರಿಗೆ 6:18–24 · ಯೊವಾನ್ನ 21
+ :1–14\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailyword
+ reflections.org/?d=2027-04-11&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-04-11&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಕ್ಯೋಮ್ತೋ ನ
+ ಂತರದ ಎರಡನೆಯ ಭಾನುವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-12-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:ಪೋಪ್ ಸಂತ ಜೂಲಿಯಸ್
+DESCRIPTION:ಕ್ಯೋಮ್ತೋ ನಂತರದ ಎರಡನೆಯ 
+ ಭಾನುವಾರದ ನಂತರದ ಸೋಮವಾರ · ಪೋಪ
+ ್ ಸಂತ ಜೂಲಿಯಸ್\nರೋಮನರಿಗೆ 5:1–5 ·
+  ಮತ್ತಾಯ 10:40–42\n\nಓದಿ\, ಪ್ರಾರ್ಥಿ
+ ಸಿ: https://dailywordreflections.org/?d=2027-04-12&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-04-12&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪೋಪ್ ಸಂತ ಜ
+ ೂಲಿಯಸ್
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-13-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:ಮಾರ್ ಸೆರಾಫಿಯೋನ್
+DESCRIPTION:ಕ್ಯೋಮ್ತೋ ನಂತರದ ಎರಡನೆಯ 
+ ಭಾನುವಾರದ ನಂತರದ ಮಂಗಳವಾರ · ಮಾ
+ ರ್ ಸೆರಾಫಿಯೋನ್\nಹಿಬ್ರಿಯರಿಗೆ
+  5:5–10 · ಲೂಕ 11:1–4\n\nಓದಿ\, ಪ್ರಾರ್ಥಿ
+ ಸಿ: https://dailywordreflections.org/?d=2027-04-13&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-04-13&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಮಾರ್ ಸೆರಾಫ
+ ಿಯೋನ್
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-14-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:ಮಾರ್ ಶೆಮುನ್ ಬರ್ ಸಬ್ಬಾಯೆ
+DESCRIPTION:ಕ್ಯೋಮ್ತೋ ನಂತರದ ಎರಡನೆಯ 
+ ಭಾನುವಾರದ ನಂತರದ ಬುಧವಾರ · ಮಾರ
+ ್ ಶೆಮುನ್ ಬರ್ ಸಬ್ಬಾಯೆ\nಹಿಬ್ರ
+ ಿಯರಿಗೆ 6:1–8 · ಲೂಕ 11:5–13\n\nಓದಿ\, ಪ್
+ ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-04-14
+ &r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-04-14&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಮಾರ್ ಶೆಮುನ
+ ್ ಬರ್ ಸಬ್ಬಾಯೆ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-15-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Qyomtho
+DESCRIPTION:ಕ್ಯೋಮ್ತೋ ನಂತರದ ಎರಡನೆಯ 
+ ಭಾನುವಾರದ ನಂತರದ ಗುರುವಾರ\nಹಿ
+ ಬ್ರಿಯರಿಗೆ 7:11–19 · ಲೂಕ 13:22–30\n\nಓದ
+ ಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?
+ d=2027-04-15&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-04-15&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: Qyomtho
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-16-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:Qyomtho
+DESCRIPTION:ಕ್ಯೋಮ್ತೋ ನಂತರದ ಎರಡನೆಯ 
+ ಭಾನುವಾರದ ನಂತರದ ಶುಕ್ರವಾರ\nಹ
+ ಿಬ್ರಿಯರಿಗೆ 9:15–22 · ಲೂಕ 14:7–14\n\nಓ
+ ದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.or
+ g/?d=2027-04-16&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-04-16&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: Qyomtho
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-17-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Qyomtho
+DESCRIPTION:ಕ್ಯೋಮ್ತೋ ನಂತರದ ಎರಡನೆಯ 
+ ಭಾನುವಾರದ ನಂತರದ ಶನಿವಾರ\nಹಿಬ
+ ್ರಿಯರಿಗೆ 10:11–18 · ಲೂಕ 14:15–24\n\nಓದಿ
+ \, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2
+ 027-04-17&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-04-17&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: Qyomtho
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-18-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:ಕ್ಯೋಮ್ತೋ ನಂತರದ ಮೂರನೆಯ ಭ
+ ಾನುವಾರ · ಎಮ್ಮಾವುಸಿನ ದಾರಿ
+DESCRIPTION:ಕ್ಯೋಮ್ತೋ ನಂತರದ ಮೂರನೆಯ 
+ ಭಾನುವಾರ · ಎಮ್ಮಾವುಸಿನ ದಾರಿ\n
+ ಮಾರ್ಕ 16:9–13 · ವಿಮೋಚನಕಾಂಡ 40:1–15 ·
+  ಯೆಹೋಶುವ 2:1–14 · ಆಮೋಸ 4:6–13 · ಯೆಶಾ
+ ಯ 65:1–7 · ಪ್ರೇಷಿತರ ಕಾರ್ಯಕಲಾಪಗ
+ ಳು 4:5–22 · ಎಫೆಸಿಯರಿಗೆ 2:1–10 · ಲೂಕ 
+ 24:13–35\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailyw
+ ordreflections.org/?d=2027-04-18&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-04-18&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಕ್ಯೋಮ್ತೋ ನ
+ ಂತರದ ಮೂರನೆಯ ಭಾನುವಾರ · ಎಮ್ಮಾ
+ ವುಸಿನ ದಾರಿ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-19-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:Qyomtho
+DESCRIPTION:ಕ್ಯೋಮ್ತೋ ನಂತರದ ಮೂರನೆಯ 
+ ಭಾನುವಾರದ ನಂತರದ ಸೋಮವಾರ\nಹಿಬ
+ ್ರಿಯರಿಗೆ 10:19–25 · ಲೂಕ 15:1–7\n\nಓದಿ\,
+  ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=202
+ 7-04-19&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-04-19&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: Qyomtho
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-20-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Qyomtho
+DESCRIPTION:ಕ್ಯೋಮ್ತೋ ನಂತರದ ಮೂರನೆಯ 
+ ಭಾನುವಾರದ ನಂತರದ ಮಂಗಳವಾರ\nಹಿ
+ ಬ್ರಿಯರಿಗೆ 10:26–31 · ಲೂಕ 16:11–18\n\nಓದ
+ ಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?
+ d=2027-04-20&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-04-20&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: Qyomtho
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-21-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:Qyomtho
+DESCRIPTION:ಕ್ಯೋಮ್ತೋ ನಂತರದ ಮೂರನೆಯ 
+ ಭಾನುವಾರದ ನಂತರದ ಬುಧವಾರ\nಹಿಬ
+ ್ರಿಯರಿಗೆ 10:32–39 · ಲೂಕ 17:1–6\n\nಓದಿ\,
+  ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=202
+ 7-04-21&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-04-21&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: Qyomtho
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-22-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:Qyomtho
+DESCRIPTION:ಕ್ಯೋಮ್ತೋ ನಂತರದ ಮೂರನೆಯ 
+ ವಾರದ ಗುರುವಾರ\nಹಿಬ್ರಿಯರಿಗೆ 12
+ :1–3 · ಲೂಕ 18:1–8\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸ
+ ಿ: https://dailywordreflections.org/?d=2027-04-22&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-04-22&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: Qyomtho
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-23-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:ಮಾರ್ ಗೀವರ್ಗೀಸ್ ಸಹದ · ಮಹಾ 
+ ಹುತಾತ್ಮ ಸಂತ ಜಾರ್ಜ್ · ಕ್ಯೋಮ್
+ ತೋ ನಂತರದ ಮೂರನೆಯ ವಾರದ ಶುಕ್ರ
+ ವಾರ
+DESCRIPTION:ಮಾರ್ ಗೀವರ್ಗೀಸ್ ಸಹದ · ಮಹ
+ ಾ ಹುತಾತ್ಮ ಸಂತ ಜಾರ್ಜ್ · ಕ್ಯೋ
+ ಮ್ತೋ ನಂತರದ ಮೂರನೆಯ ವಾರದ ಶುಕ
+ ್ರವಾರ\n2 ತಿಮೊಥೆಯನಿಗೆ 2:1–6 · ಮತ
+ ್ತಾಯ 10:16–25\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: h
+ ttps://dailywordreflections.org/?d=2027-04-23&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-04-23&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಮಾರ್ ಗೀವರ್
+ ಗೀಸ್ ಸಹದ · ಮಹಾ ಹುತಾತ್ಮ ಸಂತ ಜ
+ ಾರ್ಜ್ · ಕ್ಯೋಮ್ತೋ ನಂತರದ ಮೂರನ
+ ೆಯ ವಾರದ ಶುಕ್ರವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-24-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Qyomtho
+DESCRIPTION:ಕ್ಯೋಮ್ತೋ ನಂತರದ ಮೂರನೆಯ 
+ ವಾರದ ಶನಿವಾರ\nಹಿಬ್ರಿಯರಿಗೆ 12:14
+ –17 · ಲೂಕ 18:9–14\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸ
+ ಿ: https://dailywordreflections.org/?d=2027-04-24&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-04-24&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: Qyomtho
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-25-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:ಕ್ಯೋಮ್ತೋ ನಂತರದ ನಾಲ್ಕನೆಯ
+  ಭಾನುವಾರ
+DESCRIPTION:ಕ್ಯೋಮ್ತೋ ನಂತರದ ನಾಲ್ಕನ
+ ೆಯ ಭಾನುವಾರ\nಮತ್ತಾಯ 28:16–20 · ವಿಮ
+ ೋಚನಕಾಂಡ 34:10–17 · ಯೋಬ 42:7–17 · 1 ಅರಸ
+ ುಗಳು 3:4–15 · ಯೆಶಾಯ 49:8–13 · ಪ್ರೇಷಿ
+ ತರ ಕಾರ್ಯಕಲಾಪಗಳು 10:34–43 · 2 ಕೊರಿ
+ ಂಥಿಯರಿಗೆ 5:17–21 · ಲೂಕ 24:36–49\n\nಓದಿ\
+ , ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=20
+ 27-04-25&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-04-25&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಕ್ಯೋಮ್ತೋ ನ
+ ಂತರದ ನಾಲ್ಕನೆಯ ಭಾನುವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-26-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:Qyomtho
+DESCRIPTION:ಕ್ಯೋಮ್ತೋ ನಂತರದ ನಾಲ್ಕನ
+ ೆಯ ವಾರದ ಸೋಮವಾರ\nಹಿಬ್ರಿಯರಿಗ
+ ೆ 12:18–24 · ಮಾರ್ಕ 4:1–9\n\nಓದಿ\, ಪ್ರಾರ
+ ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-04-26&r=smk&l=
+ kn
+URL:https://dailywordreflections.org/?d=2027-04-26&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: Qyomtho
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-27-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:ಪೋಪ್ ಸಂತ ಕ್ಲೇತುಸ್
+DESCRIPTION:ಕ್ಯೋಮ್ತೋ ನಂತರದ ನಾಲ್ಕನ
+ ೆಯ ವಾರದ ಮಂಗಳವಾರ · ಪೋಪ್ ಸಂತ ಕ
+ ್ಲೇತುಸ್\nಹಿಬ್ರಿಯರಿಗೆ 12:25–29 · 
+ ಲೂಕ 18:18–30\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: http
+ s://dailywordreflections.org/?d=2027-04-27&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-04-27&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪೋಪ್ ಸಂತ ಕ
+ ್ಲೇತುಸ್
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-28-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:ಪರಮಪೂಜ್ಯ ಐಸಾಕ್ ಮಾರ್ ಯೂಹ
+ ಾನೋನರ ಸ್ಮರಣೆ
+DESCRIPTION:ಕ್ಯೋಮ್ತೋ ನಂತರದ ನಾಲ್ಕನ
+ ೆಯ ವಾರದ ಬುಧವಾರ · ಪರಮಪೂಜ್ಯ ಐ
+ ಸಾಕ್ ಮಾರ್ ಯೂಹಾನೋನರ ಸ್ಮರಣೆ\n
+ ಹಿಬ್ರಿಯರಿಗೆ 13:7–16 · ಮತ್ತಾಯ 24:45
+ –51\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordre
+ flections.org/?d=2027-04-28&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-04-28&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪರಮಪೂಜ್ಯ ಐ
+ ಸಾಕ್ ಮಾರ್ ಯೂಹಾನೋನರ ಸ್ಮರಣೆ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-29-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:ಸಿಯೆನ್ನಾದ ಸಂತ ಕ್ಯಾಥರೀನ್
+DESCRIPTION:ಕ್ಯೋಮ್ತೋ ನಂತರದ ನಾಲ್ಕನ
+ ೆಯ ವಾರದ ಗುರುವಾರ · ಸಿಯೆನ್ನಾದ
+  ಸಂತ ಕ್ಯಾಥರೀನ್\n1 ಥೆಸಲೋನಿಕದವ
+ ರಿಗೆ 5:23–26 · ಮತ್ತಾಯ 25:1–13\n\nಓದಿ\, 
+ ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027
+ -04-29&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-04-29&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸಿಯೆನ್ನಾದ 
+ ಸಂತ ಕ್ಯಾಥರೀನ್
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-30-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:ಜೆಬೆದಾಯನ ಮಗನಾದ ಮಾರ್ ಯಾಕ
+ ೋಬ್ ಶ್ಲೀಹಾ · ಪ್ರೇಷಿತರಾದ ಸಂತ
+  ಯಾಕೋಬ · ಕ್ಯೋಮ್ತೋ ನಂತರದ ನಾಲ
+ ್ಕನೆಯ ವಾರದ ಶುಕ್ರವಾರ
+DESCRIPTION:ಜೆಬೆದಾಯನ ಮಗನಾದ ಮಾರ್ ಯಾ
+ ಕೋಬ್ ಶ್ಲೀಹಾ · ಪ್ರೇಷಿತರಾದ ಸಂ
+ ತ ಯಾಕೋಬ · ಕ್ಯೋಮ್ತೋ ನಂತರದ ನಾ
+ ಲ್ಕನೆಯ ವಾರದ ಶುಕ್ರವಾರ\nಗಲಾತ
+ ್ಯರಿಗೆ 6:1–10 · ಮಾರ್ಕ 10:35–45\n\nಓದಿ\,
+  ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=202
+ 7-04-30&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-04-30&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಜೆಬೆದಾಯನ ಮ
+ ಗನಾದ ಮಾರ್ ಯಾಕೋಬ್ ಶ್ಲೀಹಾ · ಪ
+ ್ರೇಷಿತರಾದ ಸಂತ ಯಾಕೋಬ · ಕ್ಯೋಮ
+ ್ತೋ ನಂತರದ ನಾಲ್ಕನೆಯ ವಾರದ ಶು
+ ಕ್ರವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-01-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:ಕಾರ್ಮಿಕರ ಪಾಲಕರಾದ ಮಾರ್ ಯ
+ ೌಸೇಫ್ · ಪ್ರವಾದಿ ಯೆರೆಮೀಯ · ಕ್
+ ಯೋಮ್ತೋ ನಂತರದ ನಾಲ್ಕನೆಯ ವಾರದ
+  ಶನಿವಾರ
+DESCRIPTION:ಕಾರ್ಮಿಕರ ಪಾಲಕರಾದ ಮಾರ್ 
+ ಯೌಸೇಫ್ · ಪ್ರವಾದಿ ಯೆರೆಮೀಯ · ಕ
+ ್ಯೋಮ್ತೋ ನಂತರದ ನಾಲ್ಕನೆಯ ವಾರ
+ ದ ಶನಿವಾರ\n2 ಥೆಸಲೋನಿಕದವರಿಗೆ 3:6
+ –12 · ಮತ್ತಾಯ 13:53–58\n\nಓದಿ\, ಪ್ರಾರ್
+ ಥಿಸಿ: https://dailywordreflections.org/?d=2027-05-01&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-05-01&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಕಾರ್ಮಿಕರ ಪ
+ ಾಲಕರಾದ ಮಾರ್ ಯೌಸೇಫ್ · ಪ್ರವಾದ
+ ಿ ಯೆರೆಮೀಯ · ಕ್ಯೋಮ್ತೋ ನಂತರದ 
+ ನಾಲ್ಕನೆಯ ವಾರದ ಶನಿವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-02-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:ಕ್ಯೋಮ್ತೋ ನಂತರದ ಐದನೆಯ ಭಾ
+ ನುವಾರ
+DESCRIPTION:ಕ್ಯೋಮ್ತೋ ನಂತರದ ಐದನೆಯ ಭ
+ ಾನುವಾರ\nಯೊವಾನ್ನ 16:12–15 · ಧರ್ಮೋ
+ ಪದೇಶಕಾಂಡ 16:10–12 · 2 ಸಮುವೇಲ 5:9–12 · 
+ ಜ್ಞಾನೋಕ್ತಿಗಳು 10:1–13 · ಯೆಶಾಯ 28:
+ 23–29 · ಪ್ರೇಷಿತರ ಕಾರ್ಯಕಲಾಪಗಳು
+  13:44–52 · ಕೊಲೊಸ್ಸೆಯರಿಗೆ 3:1–11 · ಯ
+ ೊವಾನ್ನ 16:16–24\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸ
+ ಿ: https://dailywordreflections.org/?d=2027-05-02&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-05-02&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಕ್ಯೋಮ್ತೋ ನ
+ ಂತರದ ಐದನೆಯ ಭಾನುವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-03-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:Qyomtho
+DESCRIPTION:ಕ್ಯೋಮ್ತೋ ನಂತರದ ಐದನೆಯ ವ
+ ಾರದ ಸೋಮವಾರ\n2 ಕೊರಿಂಥಿಯರಿಗೆ 6:1
+ –10 · ಯೊವಾನ್ನ 8:12–20\n\nಓದಿ\, ಪ್ರಾರ
+ ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-05-03&r=smk&l=
+ kn
+URL:https://dailywordreflections.org/?d=2027-05-03&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: Qyomtho
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-04-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:Qyomtho
+DESCRIPTION:ಕ್ಯೋಮ್ತೋ ನಂತರದ ಐದನೆಯ ವ
+ ಾರದ ಮಂಗಳವಾರ\n1 ಥೆಸಲೋನಿಕದವರಿ
+ ಗೆ 2:1–12 · ಯೊವಾನ್ನ 8:48–51\n\nಓದಿ\, ಪ್
+ ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-05-04
+ &r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-05-04&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: Qyomtho
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-05-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Qyomtho
+DESCRIPTION:ಕ್ಯೋಮ್ತೋ ನಂತರದ ಐದನೆಯ ವ
+ ಾರದ ಬುಧವಾರ\n2 ಥೆಸಲೋನಿಕದವರಿಗ
+ ೆ 3:1–5 · ಲೂಕ 11:33–36\n\nಓದಿ\, ಪ್ರಾರ್ಥ
+ ಿಸಿ: https://dailywordreflections.org/?d=2027-05-05&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-05-05&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: Qyomtho
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-06-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:ಸುಲೋಕೋ · ನಮ್ಮ ಕರ್ತರ ಸ್ವರ
+ ್ಗಾರೋಹಣ
+DESCRIPTION:ಸುಲೋಕೋ · ನಮ್ಮ ಕರ್ತರ ಸ್ವ
+ ರ್ಗಾರೋಹಣ\nಮಾರ್ಕ 16:14–20 · ಧರ್ಮೋ
+ ಪದೇಶಕಾಂಡ 10:1–5 · 2 ಅರಸುಗಳು 2:9–15 ·
+  ಯೆರೆಮೀಯ 31:31–34 · ಯೆಶಾಯ 49:1–7 · ಪ್
+ ರೇಷಿತರ ಕಾರ್ಯಕಲಾಪಗಳು 1:6–11 · ಎ
+ ಫೆಸಿಯರಿಗೆ 4:7–16 · ಲೂಕ 24:50–53\n\nಓದ
+ ಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?
+ d=2027-05-06&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-05-06&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸುಲೋಕೋ · ನಮ
+ ್ಮ ಕರ್ತರ ಸ್ವರ್ಗಾರೋಹಣ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-07-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:ನಮ್ಮ ಕರ್ತರ ಶಿಲುಬೆಯ ಕಂಡು
+ ಹಿಡಿತ · ಮೊದಲ ಶುಕ್ರವಾರ · ಸುಲೋ
+ ಕೋ ನಂತರದ ಶುಕ್ರವಾರ
+DESCRIPTION:ನಮ್ಮ ಕರ್ತರ ಶಿಲುಬೆಯ ಕಂಡ
+ ುಹಿಡಿತ · ಮೊದಲ ಶುಕ್ರವಾರ · ಸುಲ
+ ೋಕೋ ನಂತರದ ಶುಕ್ರವಾರ\nಗಲಾತ್ಯ
+ ರಿಗೆ 6:11–18 · ಮತ್ತಾಯ 13:44–52\n\nಓದಿ\, 
+ ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027
+ -05-07&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-05-07&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ನಮ್ಮ ಕರ್ತರ
+  ಶಿಲುಬೆಯ ಕಂಡುಹಿಡಿತ · ಮೊದಲ ಶ
+ ುಕ್ರವಾರ · ಸುಲೋಕೋ ನಂತರದ ಶುಕ್
+ ರವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-08-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:ಮಾರ್ ಯೋಹನ್ನಾನ್ ಶ್ಲೀಹಾ · 
+ ಪ್ರೇಷಿತರಾದ ಸಂತ ಯೋಹಾನ · ಸುಲೋ
+ ಕೋ ನಂತರದ ಶನಿವಾರ
+DESCRIPTION:ಮಾರ್ ಯೋಹನ್ನಾನ್ ಶ್ಲೀಹಾ 
+ · ಪ್ರೇಷಿತರಾದ ಸಂತ ಯೋಹಾನ · ಸುಲ
+ ೋಕೋ ನಂತರದ ಶನಿವಾರ\nರೋಮನರಿಗೆ 8
+ :35–39 · ಯೊವಾನ್ನ 21:20–24\n\nಓದಿ\, ಪ್ರಾ
+ ರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-05-08&r=smk
+ &l=kn
+URL:https://dailywordreflections.org/?d=2027-05-08&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಮಾರ್ ಯೋಹನ್
+ ನಾನ್ ಶ್ಲೀಹಾ · ಪ್ರೇಷಿತರಾದ ಸಂ
+ ತ ಯೋಹಾನ · ಸುಲೋಕೋ ನಂತರದ ಶನಿವ
+ ಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-09-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:ಕ್ಯೋಮ್ತೋ ನಂತರದ ಆರನೆಯ ಭಾ
+ ನುವಾರ
+DESCRIPTION:ಕ್ಯೋಮ್ತೋ ನಂತರದ ಆರನೆಯ ಭ
+ ಾನುವಾರ\nಯೊವಾನ್ನ 17:1–5 · ವಿಮೋಚನ
+ ಕಾಂಡ 6:1–8 · ಯೆಹೋಶುವ 1:5–9 · ಸುಜ್ಞ
+ ಾನ ಗ್ರಂಥ 12:1–11 · ಯೆಶಾಯ 44:21–28 · ಪ್
+ ರೇಷಿತರ ಕಾರ್ಯಕಲಾಪಗಳು 1:12–14 · ಎ
+ ಫೆಸಿಯರಿಗೆ 1:15–23 · ಯೊವಾನ್ನ 16:5–11
+ \n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflect
+ ions.org/?d=2027-05-09&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-05-09&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಕ್ಯೋಮ್ತೋ ನ
+ ಂತರದ ಆರನೆಯ ಭಾನುವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-10-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:ಜೆಲೋತನಾದ ಮಾರ್ ಶೆಮುನ್ ಶ್
+ ಲೀಹಾ · ಪ್ರೇಷಿತರಾದ ಸಂತ ಸಿಮೋನ
+  · ಕ್ಯೋಮ್ತೋ ನಂತರದ ಆರನೆಯ ವಾರ
+ ದ ಸೋಮವಾರ
+DESCRIPTION:ಜೆಲೋತನಾದ ಮಾರ್ ಶೆಮುನ್ ಶ
+ ್ಲೀಹಾ · ಪ್ರೇಷಿತರಾದ ಸಂತ ಸಿಮೋ
+ ನ · ಕ್ಯೋಮ್ತೋ ನಂತರದ ಆರನೆಯ ವಾ
+ ರದ ಸೋಮವಾರ\n1 ಕೊರಿಂಥಿಯರಿಗೆ 16:5
+ –12 · ಲೂಕ 19:1–10\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸ
+ ಿ: https://dailywordreflections.org/?d=2027-05-10&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-05-10&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಜೆಲೋತನಾದ ಮ
+ ಾರ್ ಶೆಮುನ್ ಶ್ಲೀಹಾ · ಪ್ರೇಷಿತ
+ ರಾದ ಸಂತ ಸಿಮೋನ · ಕ್ಯೋಮ್ತೋ ನಂ
+ ತರದ ಆರನೆಯ ವಾರದ ಸೋಮವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-11-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:ಸ್ಲಾವ್ ಜನರ ಸಂತ ಸಿರಿಲ್ ಮತ
+ ್ತು ಮೆಥೋಡಿಯಸ್ · ಕ್ಯೋಮ್ತೋ ನಂ
+ ತರದ ಆರನೆಯ ವಾರದ ಮಂಗಳವಾರ
+DESCRIPTION:ಸ್ಲಾವ್ ಜನರ ಸಂತ ಸಿರಿಲ್ ಮ
+ ತ್ತು ಮೆಥೋಡಿಯಸ್ · ಕ್ಯೋಮ್ತೋ ನ
+ ಂತರದ ಆರನೆಯ ವಾರದ ಮಂಗಳವಾರ\nಎಫ
+ ೆಸಿಯರಿಗೆ 1:7–14 · ಲೂಕ 6:12–16\n\nಓದಿ\, 
+ ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027
+ -05-11&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-05-11&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸ್ಲಾವ್ ಜನರ
+  ಸಂತ ಸಿರಿಲ್ ಮತ್ತು ಮೆಥೋಡಿಯಸ
+ ್ · ಕ್ಯೋಮ್ತೋ ನಂತರದ ಆರನೆಯ ವಾ
+ ರದ ಮಂಗಳವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-12-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:ಸೈಪ್ರಸಿನ ಮಾರ್ ಎಪಿಫಾನಿಯೋ
+ ಸ್ · ನಿಸಿಬಿಸಿನ ಧರ್ಮಾಧ್ಯಕ್ಷ
+ ರೂ ಮಲ್ಪಾನರೂ ಆದ ಮಾರ್ ಯಾಕೋಬ್ 
+ · ಕ್ಯೋಮ್ತೋ ನಂತರದ ಆರನೆಯ ವಾರದ
+  ಬುಧವಾರ
+DESCRIPTION:ಸೈಪ್ರಸಿನ ಮಾರ್ ಎಪಿಫಾನಿ
+ ಯೋಸ್ · ನಿಸಿಬಿಸಿನ ಧರ್ಮಾಧ್ಯಕ
+ ್ಷರೂ ಮಲ್ಪಾನರೂ ಆದ ಮಾರ್ ಯಾಕೋ
+ ಬ್ · ಕ್ಯೋಮ್ತೋ ನಂತರದ ಆರನೆಯ ವ
+ ಾರದ ಬುಧವಾರ\nಫಿಲಿಪ್ಪಿಯರಿಗೆ 2:
+ 12–18 · ಲೂಕ 12:54–59\n\nಓದಿ\, ಪ್ರಾರ್ಥಿ
+ ಸಿ: https://dailywordreflections.org/?d=2027-05-12&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-05-12&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸೈಪ್ರಸಿನ ಮ
+ ಾರ್ ಎಪಿಫಾನಿಯೋಸ್ · ನಿಸಿಬಿಸಿ
+ ನ ಧರ್ಮಾಧ್ಯಕ್ಷರೂ ಮಲ್ಪಾನರೂ ಆ
+ ದ ಮಾರ್ ಯಾಕೋಬ್ · ಕ್ಯೋಮ್ತೋ ನಂ
+ ತರದ ಆರನೆಯ ವಾರದ ಬುಧವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-13-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:ಅಂತಿಯೋಕ್ಯದ ಮಲ್ಪಾನರಾದ ಮಾ
+ ರ್ ಇಸ್ಹಾಕ್ · ಕ್ಯೋಮ್ತೋ ನಂತರದ
+  ಆರನೆಯ ವಾರದ ಗುರುವಾರ
+DESCRIPTION:ಅಂತಿಯೋಕ್ಯದ ಮಲ್ಪಾನರಾದ 
+ ಮಾರ್ ಇಸ್ಹಾಕ್ · ಕ್ಯೋಮ್ತೋ ನಂತ
+ ರದ ಆರನೆಯ ವಾರದ ಗುರುವಾರ\nಹಿಬ್
+ ರಿಯರಿಗೆ 6:13–20 · ಯೊವಾನ್ನ 7:37–39\n\n
+ ಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections
+ .org/?d=2027-05-13&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-05-13&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಅಂತಿಯೋಕ್ಯ
+ ದ ಮಲ್ಪಾನರಾದ ಮಾರ್ ಇಸ್ಹಾಕ್ · 
+ ಕ್ಯೋಮ್ತೋ ನಂತರದ ಆರನೆಯ ವಾರದ 
+ ಗುರುವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-14-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:ಮಾರ್ ಅದ್ದಾಯಿ ಶ್ಲೀಹಾ · ಎದ
+ ೆಸ್ಸದ ಪ್ರೇಷಿತರಾದ ಸಂತ ಅದ್ದಾ
+ ಯಿ · ಕ್ಯೋಮ್ತೋ ನಂತರದ ಆರನೆಯ ವ
+ ಾರದ ಶುಕ್ರವಾರ
+DESCRIPTION:ಮಾರ್ ಅದ್ದಾಯಿ ಶ್ಲೀಹಾ · ಎ
+ ದೆಸ್ಸದ ಪ್ರೇಷಿತರಾದ ಸಂತ ಅದ್ದ
+ ಾಯಿ · ಕ್ಯೋಮ್ತೋ ನಂತರದ ಆರನೆಯ 
+ ವಾರದ ಶುಕ್ರವಾರ\nಫಿಲಿಪ್ಪಿಯರಿ
+ ಗೆ 4:10–14 · ಲೂಕ 12:1–7\n\nಓದಿ\, ಪ್ರಾರ್
+ ಥಿಸಿ: https://dailywordreflections.org/?d=2027-05-14&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-05-14&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಮಾರ್ ಅದ್ದಾ
+ ಯಿ ಶ್ಲೀಹಾ · ಎದೆಸ್ಸದ ಪ್ರೇಷಿತ
+ ರಾದ ಸಂತ ಅದ್ದಾಯಿ · ಕ್ಯೋಮ್ತೋ 
+ ನಂತರದ ಆರನೆಯ ವಾರದ ಶುಕ್ರವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-15-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:ತೆನೆಗಳಿಗಾಗಿ ದೇವರ ಪವಿತ್ರ
+  ತಾಯಿ · ಮಾರ್ ಪಖೋಮಿಯೋಸ್ · ಕ್ಯ
+ ೋಮ್ತೋ ನಂತರದ ಆರನೆಯ ವಾರದ ಶನಿ
+ ವಾರ
+DESCRIPTION:ತೆನೆಗಳಿಗಾಗಿ ದೇವರ ಪವಿತ
+ ್ರ ತಾಯಿ · ಮಾರ್ ಪಖೋಮಿಯೋಸ್ · ಕ
+ ್ಯೋಮ್ತೋ ನಂತರದ ಆರನೆಯ ವಾರದ ಶ
+ ನಿವಾರ\n2 ಕೊರಿಂಥಿಯರಿಗೆ 9:6–10 · ಲ
+ ೂಕ 11:27–28\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https:/
+ /dailywordreflections.org/?d=2027-05-15&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-05-15&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ತೆನೆಗಳಿಗಾ
+ ಗಿ ದೇವರ ಪವಿತ್ರ ತಾಯಿ · ಮಾರ್ ಪ
+ ಖೋಮಿಯೋಸ್ · ಕ್ಯೋಮ್ತೋ ನಂತರದ ಆ
+ ರನೆಯ ವಾರದ ಶನಿವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-16-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:ಪೆಂತೆಕೋಸ್ತದ ಭಾನುವಾರ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ಭಾನುವಾರ\nಯ
+ ೊವಾನ್ನ 14:25–31 · ಸಂಖ್ಯಾಕಾಂಡ 11:16–
+ 35 · ಯೆಹೋಶುವ 18:1–7 · 1 ಸಮುವೇಲ 10:9–16 
+ · ಯೆಹೆಜ್ಕೇಲ 36:22–38 · ಪ್ರೇಷಿತರ 
+ ಕಾರ್ಯಕಲಾಪಗಳು 2:1–13 · 1 ಕೊರಿಂಥಿ
+ ಯರಿಗೆ 12:1–11 · ಯೊವಾನ್ನ 14:15–24\n\nಓದ
+ ಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?
+ d=2027-05-16&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-05-16&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪೆಂತೆಕೋಸ್
+ ತದ ಭಾನುವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-17-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:ಪೆಂತೆಕೋಸ್ತದ ಭಾನುವಾರದ ನಂ
+ ತರದ ಸೋಮವಾರ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ಭಾನುವಾರದ 
+ ನಂತರದ ಸೋಮವಾರ\nಫಿಲಿಪ್ಪಿಯರಿಗ
+ ೆ 1:27–30 · ಮತ್ತಾಯ 10:5–15\n\nಓದಿ\, ಪ್ರ
+ ಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-05-17&r=
+ smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-05-17&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪೆಂತೆಕೋಸ್
+ ತದ ಭಾನುವಾರದ ನಂತರದ ಸೋಮವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-18-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:ಪೆಂತೆಕೋಸ್ತದ ಭಾನುವಾರದ ನಂ
+ ತರದ ಮಂಗಳವಾರ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ಭಾನುವಾರದ 
+ ನಂತರದ ಮಂಗಳವಾರ\nಹಿಬ್ರಿಯರಿಗೆ
+  2:14–18 · ಲೂಕ 15:8–10\n\nಓದಿ\, ಪ್ರಾರ್ಥ
+ ಿಸಿ: https://dailywordreflections.org/?d=2027-05-18&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-05-18&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪೆಂತೆಕೋಸ್
+ ತದ ಭಾನುವಾರದ ನಂತರದ ಮಂಗಳವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-19-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:ಮಾರ್ ಯಾಕೋಬ್ ಶ್ಲೀಹಾ ಮೊದಲ 
+ ಸಾರಿ ಪವಿತ್ರ ಕುರ್ಬಾನ ಅರ್ಪಿಸ
+ ಿದ ಸ್ಮರಣೆ · ಪೆಂತೆಕೋಸ್ತದ ಭಾನ
+ ುವಾರದ ನಂತರದ ಬುಧವಾರ
+DESCRIPTION:ಮಾರ್ ಯಾಕೋಬ್ ಶ್ಲೀಹಾ ಮೊದ
+ ಲ ಸಾರಿ ಪವಿತ್ರ ಕುರ್ಬಾನ ಅರ್ಪ
+ ಿಸಿದ ಸ್ಮರಣೆ · ಪೆಂತೆಕೋಸ್ತದ ಭ
+ ಾನುವಾರದ ನಂತರದ ಬುಧವಾರ\n1 ಕೊರಿ
+ ಂಥಿಯರಿಗೆ 11:23–26 · ಲೂಕ 22:14–20\n\nಓದಿ
+ \, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2
+ 027-05-19&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-05-19&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಮಾರ್ ಯಾಕೋಬ
+ ್ ಶ್ಲೀಹಾ ಮೊದಲ ಸಾರಿ ಪವಿತ್ರ ಕ
+ ುರ್ಬಾನ ಅರ್ಪಿಸಿದ ಸ್ಮರಣೆ · ಪೆ
+ ಂತೆಕೋಸ್ತದ ಭಾನುವಾರದ ನಂತರದ ಬ
+ ುಧವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-20-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:ನಾಲ್ವರು ಶುಭಸಂದೇಶಕರ್ತರು 
+ · ಪೆಂತೆಕೋಸ್ತದ ಭಾನುವಾರದ ನಂತ
+ ರದ ಗುರುವಾರ
+DESCRIPTION:ನಾಲ್ವರು ಶುಭಸಂದೇಶಕರ್ತರ
+ ು · ಪೆಂತೆಕೋಸ್ತದ ಭಾನುವಾರದ ನಂ
+ ತರದ ಗುರುವಾರ\nರೋಮನರಿಗೆ 10:14–20 · 
+ ಮತ್ತಾಯ 28:16–20\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸ
+ ಿ: https://dailywordreflections.org/?d=2027-05-20&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-05-20&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ನಾಲ್ವರು ಶು
+ ಭಸಂದೇಶಕರ್ತರು · ಪೆಂತೆಕೋಸ್ತ
+ ದ ಭಾನುವಾರದ ನಂತರದ ಗುರುವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-21-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಮೊದಲ 
+ ಶುಕ್ರವಾರ · ರಾಣಿ ಸಂತ ಹೆಲೆನಾ
+DESCRIPTION:ಬಂಗಾರದ ಶುಕ್ರವಾರ · ಪೆಂತ
+ ೆಕೋಸ್ತದ ನಂತರದ ಮೊದಲ ಶುಕ್ರವಾ
+ ರ · ರಾಣಿ ಸಂತ ಹೆಲೆನಾ\nಪ್ರೇಷಿತ
+ ರ ಕಾರ್ಯಕಲಾಪಗಳು 3:1–10 · 1 ಕೊರಿಂ
+ ಥಿಯರಿಗೆ 13:1–6 · ಮತ್ತಾಯ 19:23–30\n\nಓ
+ ದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.or
+ g/?d=2027-05-21&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-05-21&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪೆಂತೆಕೋಸ್
+ ತದ ನಂತರದ ಮೊದಲ ಶುಕ್ರವಾರ · ರಾ
+ ಣಿ ಸಂತ ಹೆಲೆನಾ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-22-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:ಸಂತ ರೀಟಾ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ಭಾನುವಾರದ 
+ ನಂತರದ ಶನಿವಾರ · ಸಂತ ರೀಟಾ\n2 ಕೊ
+ ರಿಂಥಿಯರಿಗೆ 3:1–11 · ಮತ್ತಾಯ 25:1–13\
+ n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflecti
+ ons.org/?d=2027-05-22&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-05-22&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸಂತ ರೀಟಾ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-23-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಮೊದಲ 
+ ಭಾನುವಾರ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಮೊದ
+ ಲ ಭಾನುವಾರ\nಲೂಕ 8:4–15 · ವಿಮೋಚನಕ
+ ಾಂಡ 12:31–42 · ಯೆಹೋಶುವ 5:9–12 · ಮೀಕ 3:8
+ –10 · ಯೆರೆಮೀಯ 29:10–16 · ಪ್ರೇಷಿತರ 
+ ಕಾರ್ಯಕಲಾಪಗಳು 17:10–15 · ಗಲಾತ್ಯರ
+ ಿಗೆ 5:16–26 · ಯೊವಾನ್ನ 6:25–33\n\nಓದಿ\, 
+ ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027
+ -05-23&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-05-23&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪೆಂತೆಕೋಸ್
+ ತದ ನಂತರದ ಮೊದಲ ಭಾನುವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-24-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+SUMMARY:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಮೊದಲ 
+ ವಾರದ ಸೋಮವಾರ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಮೊದ
+ ಲ ವಾರದ ಸೋಮವಾರ\nಎಫೆಸಿಯರಿಗೆ 2:19
+ –22 · ಯೊವಾನ್ನ 12:37–43\n\nಓದಿ\, ಪ್ರಾರ
+ ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-05-24&r=smk&l=
+ kn
+URL:https://dailywordreflections.org/?d=2027-05-24&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪೆಂತೆಕೋಸ್
+ ತದ ನಂತರದ ಮೊದಲ ವಾರದ ಸೋಮವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-25-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:ಸಂತ ಸೋಫಿಯಾ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಮೊದ
+ ಲ ವಾರದ ಮಂಗಳವಾರ · ಸಂತ ಸೋಫಿಯಾ\n
+ 2 ಕೊರಿಂಥಿಯರಿಗೆ 4:16–18 · ಲೂಕ 19:11–27
+ \n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflect
+ ions.org/?d=2027-05-25&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-05-25&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸಂತ ಸೋಫಿಯಾ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-26-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:ಸಂತ ಫಿಲಿಪ್ ನೇರಿ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಮೊದ
+ ಲ ವಾರದ ಬುಧವಾರ · ಸಂತ ಫಿಲಿಪ್ ನ
+ ೇರಿ\n1 ಥೆಸಲೋನಿಕದವರಿಗೆ 2:13–16 · ಯ
+ ೊವಾನ್ನ 6:67–69\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸ
+ ಿ: https://dailywordreflections.org/?d=2027-05-26&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-05-26&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸಂತ ಫಿಲಿಪ್
+  ನೇರಿ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-27-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಮೊದಲ 
+ ವಾರದ ಗುರುವಾರ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಮೊದ
+ ಲ ವಾರದ ಗುರುವಾರ\nಕೊಲೊಸ್ಸೆಯರ
+ ಿಗೆ 3:1–4 · ಲೂಕ 8:40–48\n\nಓದಿ\, ಪ್ರಾರ
+ ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-05-27&r=smk&l=
+ kn
+URL:https://dailywordreflections.org/?d=2027-05-27&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪೆಂತೆಕೋಸ್
+ ತದ ನಂತರದ ಮೊದಲ ವಾರದ ಗುರುವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-28-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಮೊದಲ 
+ ವಾರದ ಶುಕ್ರವಾರ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಮೊದ
+ ಲ ವಾರದ ಶುಕ್ರವಾರ\n1 ಥೆಸಲೋನಿಕದ
+ ವರಿಗೆ 3:1–5 · ಮಾರ್ಕ 12:41–44\n\nಓದಿ\, ಪ
+ ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-05
+ -28&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-05-28&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪೆಂತೆಕೋಸ್
+ ತದ ನಂತರದ ಮೊದಲ ವಾರದ ಶುಕ್ರವಾ
+ ರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-29-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:ಸಂತ ಥಿಯೋಡೋಸಿಯಾ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಮೊದ
+ ಲ ವಾರದ ಶನಿವಾರ · ಸಂತ ಥಿಯೋಡೋಸ
+ ಿಯಾ\nತೀತನಿಗೆ 1:5–9 · ಲೂಕ 14:25–27\n\nಓ
+ ದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.or
+ g/?d=2027-05-29&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-05-29&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸಂತ ಥಿಯೋಡೋ
+ ಸಿಯಾ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-30-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಎರಡನೆ
+ ಯ ಭಾನುವಾರ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಎರಡ
+ ನೆಯ ಭಾನುವಾರ\nಲೂಕ 6:12–23 · ಯಾಜಕಕ
+ ಾಂಡ 19:1–8 · 2 ಸಮುವೇಲ 5:1–10 · ಬಾರೂಕ 1
+ :2–8 · ದಾನಿಯೇಲ 6:25–28 · ಪ್ರೇಷಿತರ 
+ ಕಾರ್ಯಕಲಾಪಗಳು 2:14–21 · ರೋಮನರಿಗ
+ ೆ 8:1–11 · ಮತ್ತಾಯ 10:38–42\n\nಓದಿ\, ಪ್ರ
+ ಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-05-30&r=
+ smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-05-30&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪೆಂತೆಕೋಸ್
+ ತದ ನಂತರದ ಎರಡನೆಯ ಭಾನುವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-31-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಎರಡನೆ
+ ಯ ವಾರದ ಸೋಮವಾರ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಎರಡ
+ ನೆಯ ವಾರದ ಸೋಮವಾರ\n2 ಥೆಸಲೋನಿಕದ
+ ವರಿಗೆ 1:3–7 · ಯೊವಾನ್ನ 17:1–5\n\nಓದಿ\,
+  ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=202
+ 7-05-31&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-05-31&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪೆಂತೆಕೋಸ್
+ ತದ ನಂತರದ ಎರಡನೆಯ ವಾರದ ಸೋಮವಾ
+ ರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-01-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:ಸಂತ ಜಸ್ಟಿನ್
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಎರಡ
+ ನೆಯ ವಾರದ ಮಂಗಳವಾರ · ಸಂತ ಜಸ್ಟ
+ ಿನ್\n1 ತಿಮೊಥೇಯನಿಗೆ 3:14–16 · ಯೊವಾ
+ ನ್ನ 8:25–30\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https
+ ://dailywordreflections.org/?d=2027-06-01&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-06-01&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸಂತ ಜಸ್ಟಿನ
+ ್
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-02-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಎರಡನೆ
+ ಯ ವಾರದ ಬುಧವಾರ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಎರಡ
+ ನೆಯ ವಾರದ ಬುಧವಾರ\n1 ಕೊರಿಂಥಿಯರ
+ ಿಗೆ 1:18–25 · ಲೂಕ 13:18–21\n\nಓದಿ\, ಪ್ರಾ
+ ರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-06-02&r=smk
+ &l=kn
+URL:https://dailywordreflections.org/?d=2027-06-02&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪೆಂತೆಕೋಸ್
+ ತದ ನಂತರದ ಎರಡನೆಯ ವಾರದ ಬುಧವಾ
+ ರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-03-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಎರಡನೆ
+ ಯ ವಾರದ ಗುರುವಾರ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಎರಡ
+ ನೆಯ ವಾರದ ಗುರುವಾರ\nಗಲಾತ್ಯರಿ
+ ಗೆ 3:7–14 · ಲೂಕ 11:24–26\n\nಓದಿ\, ಪ್ರಾರ
+ ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-06-03&r=smk&l=
+ kn
+URL:https://dailywordreflections.org/?d=2027-06-03&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪೆಂತೆಕೋಸ್
+ ತದ ನಂತರದ ಎರಡನೆಯ ವಾರದ ಗುರುವ
+ ಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-04-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:ಪರಮಪೂಜ್ಯ ಗೀವರ್ಗೀಸ್ ಮಾರ್
+  ತಿಮೊಥೆಯೋಸರ ಸ್ಮರಣೆ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಎರಡ
+ ನೆಯ ವಾರದ ಶುಕ್ರವಾರ · ಪರಮಪೂಜ್
+ ಯ ಗೀವರ್ಗೀಸ್ ಮಾರ್ ತಿಮೊಥೆಯೋಸ
+ ರ ಸ್ಮರಣೆ\nಹಿಬ್ರಿಯರಿಗೆ 13:7–16 · 
+ ಮತ್ತಾಯ 24:45–51 · ಯೊವಾನ್ನ 10:11–18 · ಯ
+ ೊವಾನ್ನ 14:1–6 · ಯೊವಾನ್ನ 15:9–17\n\nಓದ
+ ಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?
+ d=2027-06-04&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-06-04&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪರಮಪೂಜ್ಯ ಗ
+ ೀವರ್ಗೀಸ್ ಮಾರ್ ತಿಮೊಥೆಯೋಸರ ಸ
+ ್ಮರಣೆ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-05-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:ಸಂತ ಬೊನಿಫೇಸ್
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಎರಡ
+ ನೆಯ ವಾರದ ಶನಿವಾರ · ಸಂತ ಬೊನಿಫ
+ ೇಸ್\n2 ತಿಮೊಥೆಯನಿಗೆ 3:10–17 · ಮಾರ್
+ ಕ 12:35–37\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://da
+ ilywordreflections.org/?d=2027-06-05&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-06-05&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸಂತ ಬೊನಿಫೇ
+ ಸ್
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-06-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಮೂರನೆ
+ ಯ ಭಾನುವಾರ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಮೂರ
+ ನೆಯ ಭಾನುವಾರ\nಮಾರ್ಕ 6:4–13 · ಆದಿ
+ ಕಾಂಡ 42:18–25 · ನ್ಯಾಯಸ್ಥಾಪಕರು 1:8
+ –11 · ದಾನಿಯೇಲ 3:1–18 · ಯೆರೆಮೀಯ 3:1–5
+  · ಪ್ರೇಷಿತರ ಕಾರ್ಯಕಲಾಪಗಳು 13:26
+ –41 · ಗಲಾತ್ಯರಿಗೆ 6:10–15 · ಯೊವಾನ್
+ ನ 6:35–46\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dai
+ lywordreflections.org/?d=2027-06-06&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-06-06&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪೆಂತೆಕೋಸ್
+ ತದ ನಂತರದ ಮೂರನೆಯ ಭಾನುವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-07-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+SUMMARY:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಮೂರನೆ
+ ಯ ವಾರದ ಸೋಮವಾರ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಮೂರ
+ ನೆಯ ವಾರದ ಸೋಮವಾರ\n1 ತಿಮೊಥೇಯನಿ
+ ಗೆ 2:8–15 · ಯೊವಾನ್ನ 14:25–27\n\nಓದಿ\, ಪ
+ ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-06
+ -07&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-06-07&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪೆಂತೆಕೋಸ್
+ ತದ ನಂತರದ ಮೂರನೆಯ ವಾರದ ಸೋಮವಾ
+ ರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-08-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:ಸಂತ ಮರಿಯಮ್ ತ್ರೇಸ್ಯಾ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಮೂರ
+ ನೆಯ ವಾರದ ಮಂಗಳವಾರ · ಸಂತ ಮರಿಯ
+ ಮ್ ತ್ರೇಸ್ಯಾ\nಗಲಾತ್ಯರಿಗೆ 2:15–1
+ 8 · ಯೊವಾನ್ನ 15:26–27\n\nಓದಿ\, ಪ್ರಾರ್
+ ಥಿಸಿ: https://dailywordreflections.org/?d=2027-06-08&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-06-08&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸಂತ ಮರಿಯಮ್
+  ತ್ರೇಸ್ಯಾ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-09-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಮೂರನೆ
+ ಯ ವಾರದ ಬುಧವಾರ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಮೂರ
+ ನೆಯ ವಾರದ ಬುಧವಾರ\nರೋಮನರಿಗೆ 1:24
+ –32 · ಯೊವಾನ್ನ 11:17–27\n\nಓದಿ\, ಪ್ರಾರ
+ ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-06-09&r=smk&l=
+ kn
+URL:https://dailywordreflections.org/?d=2027-06-09&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪೆಂತೆಕೋಸ್
+ ತದ ನಂತರದ ಮೂರನೆಯ ವಾರದ ಬುಧವಾ
+ ರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-10-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಮೂರನೆ
+ ಯ ವಾರದ ಗುರುವಾರ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಮೂರ
+ ನೆಯ ವಾರದ ಗುರುವಾರ\nಫಿಲಿಪ್ಪಿ
+ ಯರಿಗೆ 2:25–30 · ಯೊವಾನ್ನ 16:12–15\n\nಓದ
+ ಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?
+ d=2027-06-10&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-06-10&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪೆಂತೆಕೋಸ್
+ ತದ ನಂತರದ ಮೂರನೆಯ ವಾರದ ಗುರುವ
+ ಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-11-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:ಸಿರೋ-ಮಲಂಕರ ಕಥೋಲಿಕ ಹೈರಾರ
+ ್ಕಿಯ ಸ್ಥಾಪನಾ ದಿನ · ಪೆಂತೆಕೋಸ
+ ್ತದ ನಂತರದ ಮೂರನೆಯ ವಾರದ ಶುಕ್
+ ರವಾರ
+DESCRIPTION:ಮಾರ್ ಬರ್ತುಲ್ಮಾಯಿ ಶ್ಲೀ
+ ಹಾ ಮತ್ತು ಮಾರ್ ಬಾರ್ನಬ · ಸಿರೋ-
+ ಮಲಂಕರ ಕಥೋಲಿಕ ಹೈರಾರ್ಕಿಯ ಸ್ಥ
+ ಾಪನಾ ದಿನ · ಪೆಂತೆಕೋಸ್ತದ ನಂತರ
+ ದ ಮೂರನೆಯ ವಾರದ ಶುಕ್ರವಾರ\nರೋಮ
+ ನರಿಗೆ 5:1–11 · ಯೊವಾನ್ನ 14:15–24\n\nಓದ
+ ಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?
+ d=2027-06-11&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-06-11&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸಿರೋ-ಮಲಂಕರ
+  ಕಥೋಲಿಕ ಹೈರಾರ್ಕಿಯ ಸ್ಥಾಪನಾ 
+ ದಿನ · ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಮೂರ
+ ನೆಯ ವಾರದ ಶುಕ್ರವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-12-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಮೂರನೆ
+ ಯ ವಾರದ ಶನಿವಾರ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಮೂರ
+ ನೆಯ ವಾರದ ಶನಿವಾರ\nರೋಮನರಿಗೆ 10:1
+ –4 · ಮತ್ತಾಯ 17:14–21\n\nಓದಿ\, ಪ್ರಾರ್
+ ಥಿಸಿ: https://dailywordreflections.org/?d=2027-06-12&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-06-12&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪೆಂತೆಕೋಸ್
+ ತದ ನಂತರದ ಮೂರನೆಯ ವಾರದ ಶನಿವಾ
+ ರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-13-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ನಾಲ್ಕ
+ ನೆಯ ಭಾನುವಾರ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ನಾಲ
+ ್ಕನೆಯ ಭಾನುವಾರ\nಲೂಕ 10:1–16 · ಧರ್
+ ಮೋಪದೇಶಕಾಂಡ 33:23–29 · ಯೆಹೋಶುವ 6:14
+ –18 · ಕೀರ್ತನೆ 15:1–5 · ಯೆಶಾಯ 65:8–12 · 
+ ಪ್ರೇಷಿತರ ಕಾರ್ಯಕಲಾಪಗಳು 6:1–7 ·
+  1 ಕೊರಿಂಥಿಯರಿಗೆ 10:14–22 · ಲೂಕ 10:17–
+ 20\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordrefle
+ ctions.org/?d=2027-06-13&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-06-13&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪೆಂತೆಕೋಸ್
+ ತದ ನಂತರದ ನಾಲ್ಕನೆಯ ಭಾನುವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-14-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:ಪ್ರವಾದಿ ಎಲೀಷ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ನಾಲ
+ ್ಕನೆಯ ವಾರದ ಸೋಮವಾರ · ಪ್ರವಾದಿ
+  ಎಲೀಷ\nರೋಮನರಿಗೆ 6:12–14 · ಲೂಕ 4:25–30
+ \n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflect
+ ions.org/?d=2027-06-14&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-06-14&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪ್ರವಾದಿ ಎಲ
+ ೀಷ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-15-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:ದೇವರ ತಾಯಿಯ ಹೆಸರಿನಲ್ಲಿ ಕ
+ ಟ್ಟಲ್ಪಟ್ಟ ಮೊದಲ ದೇವಾಲಯದ ಸ್ಮ
+ ರಣೆ · ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ನಾಲ
+ ್ಕನೆಯ ವಾರದ ಮಂಗಳವಾರ
+DESCRIPTION:ದೇವರ ತಾಯಿಯ ಹೆಸರಿನಲ್ಲಿ 
+ ಕಟ್ಟಲ್ಪಟ್ಟ ಮೊದಲ ದೇವಾಲಯದ ಸ್
+ ಮರಣೆ · ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ನಾ
+ ಲ್ಕನೆಯ ವಾರದ ಮಂಗಳವಾರ\n1 ಕೊರಿಂ
+ ಥಿಯರಿಗೆ 7:17–24 · ಯೊವಾನ್ನ 4:21–26\n\n
+ ಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections
+ .org/?d=2027-06-15&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-06-15&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ದೇವರ ತಾಯಿಯ
+  ಹೆಸರಿನಲ್ಲಿ ಕಟ್ಟಲ್ಪಟ್ಟ ಮೊದ
+ ಲ ದೇವಾಲಯದ ಸ್ಮರಣೆ · ಪೆಂತೆಕೋಸ
+ ್ತದ ನಂತರದ ನಾಲ್ಕನೆಯ ವಾರದ ಮಂ
+ ಗಳವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-16-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:ಶ್ಲೀಹಾ ನೋಂಬು ಆರಂಭ · ಪೆಂತ
+ ೆಕೋಸ್ತದ ನಂತರದ ನಾಲ್ಕನೆಯ ವಾರ
+ ದ ಬುಧವಾರ
+DESCRIPTION:ಶ್ಲೀಹಾ ನೋಂಬು ಆರಂಭ · ಪೆಂ
+ ತೆಕೋಸ್ತದ ನಂತರದ ನಾಲ್ಕನೆಯ ವಾ
+ ರದ ಬುಧವಾರ\n1 ಕೊರಿಂಥಿಯರಿಗೆ 4:1–
+ 5 · ಮತ್ತಾಯ 10:1–4\n\nಓದಿ\, ಪ್ರಾರ್ಥಿ
+ ಸಿ: https://dailywordreflections.org/?d=2027-06-16&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-06-16&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಶ್ಲೀಹಾ ನೋಂ
+ ಬು ಆರಂಭ · ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ
+  ನಾಲ್ಕನೆಯ ವಾರದ ಬುಧವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-17-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ನಾಲ್ಕ
+ ನೆಯ ವಾರದ ಗುರುವಾರ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ನಾಲ
+ ್ಕನೆಯ ವಾರದ ಗುರುವಾರ\nಕೊಲೊಸ್
+ ಸೆಯರಿಗೆ 2:6–15 · ಲೂಕ 6:46–49\n\nಓದಿ\, ಪ
+ ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-06
+ -17&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-06-17&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪೆಂತೆಕೋಸ್
+ ತದ ನಂತರದ ನಾಲ್ಕನೆಯ ವಾರದ ಗುರ
+ ುವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-18-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:ಮಾರ್ ಅಪ್ರೇಮ್ ಮಲ್ಪಾನ್ (ಸಿ
+ ರಿಯಾದ ಸಂತ ಎಫ್ರೇಮ್)
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ನಾಲ
+ ್ಕನೆಯ ವಾರದ ಶುಕ್ರವಾರ · ಮಾರ್ 
+ ಅಪ್ರೇಮ್ ಮಲ್ಪಾನ್ (ಸಿರಿಯಾದ ಸ
+ ಂತ ಎಫ್ರೇಮ್)\nಹಿಬ್ರಿಯರಿಗೆ 10:1–
+ 4 · ಯೊವಾನ್ನ 15:11–17\n\nಓದಿ\, ಪ್ರಾರ್
+ ಥಿಸಿ: https://dailywordreflections.org/?d=2027-06-18&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-06-18&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಮಾರ್ ಅಪ್ರೇ
+ ಮ್ ಮಲ್ಪಾನ್ (ಸಿರಿಯಾದ ಸಂತ ಎಫ್
+ ರೇಮ್)
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-19-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ನಾಲ್ಕ
+ ನೆಯ ವಾರದ ಶನಿವಾರ
+DESCRIPTION:ಮಾರ್ ಯೂದಾ ತದ್ದಾಯಿ ಶ್ಲೀ
+ ಹಾ (ಪ್ರೇಷಿತ ಸಂತ ಯೂದ) · ಪೆಂತೆಕ
+ ೋಸ್ತದ ನಂತರದ ನಾಲ್ಕನೆಯ ವಾರದ 
+ ಶನಿವಾರ\nಹಿಬ್ರಿಯರಿಗೆ 10:5–10 · ಮ
+ ತ್ತಾಯ 5:38–44\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ:
+  https://dailywordreflections.org/?d=2027-06-19&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-06-19&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪೆಂತೆಕೋಸ್
+ ತದ ನಂತರದ ನಾಲ್ಕನೆಯ ವಾರದ ಶನಿ
+ ವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-20-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಐದನೆಯ
+  ಭಾನುವಾರ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಐದನ
+ ೆಯ ಭಾನುವಾರ\nಮಾರ್ಕ 9:30–37 · ವಿಮೋ
+ ಚನಕಾಂಡ 23:14–19 · ಜೆಕರ್ಯ 6:1–8 · ಹೋಶ
+ ೇಯ 14:5–9 · ಯೆಶಾಯ 40:27–31 · ಪ್ರೇಷಿತ
+ ರ ಕಾರ್ಯಕಲಾಪಗಳು 9:10–19 · 2 ಕೊರಿಂ
+ ಥಿಯರಿಗೆ 6:14–18 · ಲೂಕ 9:10–17\n\nಓದಿ\, 
+ ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027
+ -06-20&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-06-20&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪೆಂತೆಕೋಸ್
+ ತದ ನಂತರದ ಐದನೆಯ ಭಾನುವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-21-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:ಸಂತ ಅಲೋಶಿಯಸ್ ಗೊನ್ಜಾಗ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಐದನ
+ ೆಯ ವಾರದ ಸೋಮವಾರ · ಸಂತ ಅಲೋಶಿಯ
+ ಸ್ ಗೊನ್ಜಾಗ\nರೋಮನರಿಗೆ 6:15–23 · ಮ
+ ಾರ್ಕ 9:33–37\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: ht
+ tps://dailywordreflections.org/?d=2027-06-21&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-06-21&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸಂತ ಅಲೋಶಿಯ
+ ಸ್ ಗೊನ್ಜಾಗ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-22-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+SUMMARY:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಐದನೆಯ
+  ವಾರದ ಮಂಗಳವಾರ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಐದನ
+ ೆಯ ವಾರದ ಮಂಗಳವಾರ\n2 ಕೊರಿಂಥಿಯರ
+ ಿಗೆ 9:6–11 · ಮತ್ತಾಯ 6:19–21\n\nಓದಿ\, ಪ್
+ ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-06-22
+ &r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-06-22&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪೆಂತೆಕೋಸ್
+ ತದ ನಂತರದ ಐದನೆಯ ವಾರದ ಮಂಗಳವಾ
+ ರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-23-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+SUMMARY:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಐದನೆಯ
+  ವಾರದ ಬುಧವಾರ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಐದನ
+ ೆಯ ವಾರದ ಬುಧವಾರ\nಎಫೆಸಿಯರಿಗೆ 6
+ :21–24 · ಯೊವಾನ್ನ 9:35–41\n\nಓದಿ\, ಪ್ರಾ
+ ರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-06-23&r=smk
+ &l=kn
+URL:https://dailywordreflections.org/?d=2027-06-23&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪೆಂತೆಕೋಸ್
+ ತದ ನಂತರದ ಐದನೆಯ ವಾರದ ಬುಧವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-24-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:ಸ್ನಾನಿಕ ಯೊವಾನ್ನರ ಜನನ · ಪ
+ ೆಂತೆಕೋಸ್ತದ ನಂತರದ ಐದನೆಯ ವಾರ
+ ದ ಗುರುವಾರ
+DESCRIPTION:ಸ್ನಾನಿಕ ಯೊವಾನ್ನರ ಜನನ · 
+ ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಐದನೆಯ ವಾ
+ ರದ ಗುರುವಾರ\nಹಿಬ್ರಿಯರಿಗೆ 12:14–
+ 17 · ಲೂಕ 1:57–66 · ಹಿಬ್ರಿಯರಿಗೆ 13:7–16
+  · ಮತ್ತಾಯ 24:45–51\n\nಓದಿ\, ಪ್ರಾರ್ಥ
+ ಿಸಿ: https://dailywordreflections.org/?d=2027-06-24&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-06-24&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸ್ನಾನಿಕ ಯೊ
+ ವಾನ್ನರ ಜನನ · ಪೆಂತೆಕೋಸ್ತದ ನಂ
+ ತರದ ಐದನೆಯ ವಾರದ ಗುರುವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-25-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಐದನೆಯ
+  ವಾರದ ಶುಕ್ರವಾರ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಐದನ
+ ೆಯ ವಾರದ ಶುಕ್ರವಾರ\nಹಿಬ್ರಿಯರ
+ ಿಗೆ 11:17–22 · ಯೊವಾನ್ನ 7:14–24\n\nಓದಿ\, 
+ ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027
+ -06-25&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-06-25&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪೆಂತೆಕೋಸ್
+ ತದ ನಂತರದ ಐದನೆಯ ವಾರದ ಶುಕ್ರವ
+ ಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-26-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಐದನೆಯ
+  ವಾರದ ಶನಿವಾರ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಐದನ
+ ೆಯ ವಾರದ ಶನಿವಾರ\nಫಿಲಿಪ್ಪಿಯರ
+ ಿಗೆ 4:15–20 · ಯೊವಾನ್ನ 8:42–47\n\nಓದಿ\, 
+ ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027
+ -06-26&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-06-26&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪೆಂತೆಕೋಸ್
+ ತದ ನಂತರದ ಐದನೆಯ ವಾರದ ಶನಿವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-27-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಆರನೆಯ
+  ಭಾನುವಾರ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಆರನ
+ ೆಯ ಭಾನುವಾರ\nಲೂಕ 17:1–10 · ವಿಮೋಚನ
+ ಕಾಂಡ 30:34–38 · 2 ಸಮುವೇಲ 3:17–21 · ಕೀರ
+ ್ತನೆ 20:1–9 · ಯೆಶಾಯ 14:22–27 · ಪ್ರೇಷ
+ ಿತರ ಕಾರ್ಯಕಲಾಪಗಳು 17:22–34 · 1 ಕೊರ
+ ಿಂಥಿಯರಿಗೆ 12:12–26 · ಲೂಕ 15:1–7\n\nಓದ
+ ಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?
+ d=2027-06-27&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-06-27&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪೆಂತೆಕೋಸ್
+ ತದ ನಂತರದ ಆರನೆಯ ಭಾನುವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-28-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:ಮಾರ್ ಇರೇನಿಯಸ್
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಆರನ
+ ೆಯ ವಾರದ ಸೋಮವಾರ · ಮಾರ್ ಇರೇನಿ
+ ಯಸ್\n2 ತಿಮೊಥೆಯನಿಗೆ 2:14–16 · ಯೊವಾ
+ ನ್ನ 15:16–17\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: http
+ s://dailywordreflections.org/?d=2027-06-28&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-06-28&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಮಾರ್ ಇರೇನಿ
+ ಯಸ್
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-29-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+SUMMARY:ಪ್ರೇಷಿತರಾದ ಸಂತ ಪೇತ್ರ ಮತ
+ ್ತು ಪೌಲರು
+DESCRIPTION:ಪ್ರೇಷಿತರಾದ ಸಂತ ಪೇತ್ರ ಮ
+ ತ್ತು ಪೌಲರು\nಮತ್ತಾಯ 16:13–20 · ಆದಿ
+ ಕಾಂಡ 12:1–8 · ಜ್ಞಾನೋಕ್ತಿಗಳು 13:1–
+ 9 · ದಾನಿಯೇಲ 1:1–9 · ಯೆಶಾಯ 43:1–7 · ಪ್
+ ರೇಷಿತರ ಕಾರ್ಯಕಲಾಪಗಳು 12:6–19 · 2 
+ ತಿಮೊಥೆಯನಿಗೆ 4:6–10 · ಯೊವಾನ್ನ 21:1
+ 5–19\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordr
+ eflections.org/?d=2027-06-29&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-06-29&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪ್ರೇಷಿತರಾ
+ ದ ಸಂತ ಪೇತ್ರ ಮತ್ತು ಪೌಲರು
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-30-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:ಹನ್ನೆರಡು ಪ್ರೇಷಿತರು · ಪೆಂ
+ ತೆಕೋಸ್ತದ ನಂತರದ ಆರನೆಯ ವಾರದ 
+ ಬುಧವಾರ
+DESCRIPTION:ಹನ್ನೆರಡು ಪ್ರೇಷಿತರು · ಪ
+ ೆಂತೆಕೋಸ್ತದ ನಂತರದ ಆರನೆಯ ವಾರ
+ ದ ಬುಧವಾರ\n2 ಕೊರಿಂಥಿಯರಿಗೆ 6:1–10 
+ · ಮಾರ್ಕ 3:13–19\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸ
+ ಿ: https://dailywordreflections.org/?d=2027-06-30&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-06-30&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಹನ್ನೆರಡು ಪ
+ ್ರೇಷಿತರು · ಪೆಂತೆಕೋಸ್ತದ ನಂತ
+ ರದ ಆರನೆಯ ವಾರದ ಬುಧವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-01-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:ಮಹಾಯಾಜಕನಾದ ಆರೋನ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಆರನ
+ ೆಯ ವಾರದ ಗುರುವಾರ · ಮಹಾಯಾಜಕನಾ
+ ದ ಆರೋನ\nಹಿಬ್ರಿಯರಿಗೆ 5:1–4 · ಲೂಕ
+  1:5–10\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywo
+ rdreflections.org/?d=2027-07-01&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-07-01&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಮಹಾಯಾಜಕನಾ
+ ದ ಆರೋನ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-02-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+SUMMARY:ಮೊದಲ ಶುಕ್ರವಾರ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಆರನ
+ ೆಯ ವಾರದ ಶುಕ್ರವಾರ · ಮೊದಲ ಶುಕ
+ ್ರವಾರ\n2 ಕೊರಿಂಥಿಯರಿಗೆ 8:1–7 · ಯ
+ ೊವಾನ್ನ 10:31–39\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸ
+ ಿ: https://dailywordreflections.org/?d=2027-07-02&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-07-02&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಮೊದಲ ಶುಕ್ರ
+ ವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-03-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:ಪ್ರೇಷಿತ ಸಂತ ತೋಮರ ದುಕ್ರೋ
+ ನೋ
+DESCRIPTION:ಪ್ರೇಷಿತ ಸಂತ ತೋಮರ ದುಕ್ರ
+ ೋನೋ\nಯೊವಾನ್ನ 14:1–6 · ಆದಿಕಾಂಡ 12:1
+ –9 · ಜ್ಞಾನೋಕ್ತಿಗಳು 4:10–18 · ಯೋಬ 2
+ 3:1–7 · ಯೆಶಾಯ 52:1–15 · 1 ಪೇತ್ರ 2:15–17 · 1
+  ಕೊರಿಂಥಿಯರಿಗೆ 4:15–21 · ಯೊವಾನ್ನ
+  20:19–29\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://daily
+ wordreflections.org/?d=2027-07-03&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-07-03&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪ್ರೇಷಿತ ಸಂ
+ ತ ತೋಮರ ದುಕ್ರೋನೋ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-04-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಏಳನೆಯ
+  ಭಾನುವಾರ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಏಳನ
+ ೆಯ ಭಾನುವಾರ\nಮತ್ತಾಯ 12:30–37 · ಯಾಜ
+ ಕಕಾಂಡ 16:29–34 · 1 ಸಮುವೇಲ 4:18–22 · ಹೋ
+ ಶೇಯ 5:1–5 · ಯೆಶಾಯ 57:14–21 · ಪ್ರೇಷಿತ
+ ರ ಕಾರ್ಯಕಲಾಪಗಳು 4:23–31 · ಎಫೆಸಿಯ
+ ರಿಗೆ 2:11–22 · ಮಾರ್ಕ 3:20–30\n\nಓದಿ\, ಪ
+ ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-07
+ -04&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-07-04&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪೆಂತೆಕೋಸ್
+ ತದ ನಂತರದ ಏಳನೆಯ ಭಾನುವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-05-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:ಎಪ್ಪತ್ತೆರಡು ಮಂದಿ ಸಂದೇಶವ
+ ಾಹಕರು · ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಏ
+ ಳನೆಯ ವಾರದ ಸೋಮವಾರ
+DESCRIPTION:ಎಪ್ಪತ್ತೆರಡು ಮಂದಿ ಸಂದೇ
+ ಶವಾಹಕರು · ಪೆಂತೆಕೋಸ್ತದ ನಂತರ
+ ದ ಏಳನೆಯ ವಾರದ ಸೋಮವಾರ\n2 ಕೊರಿಂ
+ ಥಿಯರಿಗೆ 10:3–11 · ಲೂಕ 10:1–12\n\nಓದಿ\, 
+ ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027
+ -07-05&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-07-05&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಎಪ್ಪತ್ತೆರ
+ ಡು ಮಂದಿ ಸಂದೇಶವಾಹಕರು · ಪೆಂತೆ
+ ಕೋಸ್ತದ ನಂತರದ ಏಳನೆಯ ವಾರದ ಸೋ
+ ಮವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-06-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+SUMMARY:ಪುಲಿಕ್ಕೋಟ್ಟಿಲ್ ಜೋಸೆಫ್ ರ
+ ಂಬಾನ್ · ಸಂತ ಮರಿಯ ಗೊರೆಟ್ಟಿ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಏಳನ
+ ೆಯ ವಾರದ ಮಂಗಳವಾರ · ಪುಲಿಕ್ಕೋಟ
+ ್ಟಿಲ್ ಜೋಸೆಫ್ ರಂಬಾನ್ · ಸಂತ ಮ
+ ರಿಯ ಗೊರೆಟ್ಟಿ\nಹಿಬ್ರಿಯರಿಗೆ 13
+ :7–16 · ಮತ್ತಾಯ 24:45–51\n\nಓದಿ\, ಪ್ರಾರ
+ ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-07-06&r=smk&l=
+ kn
+URL:https://dailywordreflections.org/?d=2027-07-06&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪುಲಿಕ್ಕೋಟ
+ ್ಟಿಲ್ ಜೋಸೆಫ್ ರಂಬಾನ್ · ಸಂತ ಮ
+ ರಿಯ ಗೊರೆಟ್ಟಿ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-07-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+SUMMARY:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಏಳನೆಯ
+  ವಾರದ ಬುಧವಾರ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಏಳನ
+ ೆಯ ವಾರದ ಬುಧವಾರ\n2 ಕೊರಿಂಥಿಯರಿ
+ ಗೆ 11:1–6 · ಯೊವಾನ್ನ 11:7–16\n\nಓದಿ\, ಪ್
+ ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-07-07
+ &r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-07-07&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪೆಂತೆಕೋಸ್
+ ತದ ನಂತರದ ಏಳನೆಯ ವಾರದ ಬುಧವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-08-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270709
+SUMMARY:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಏಳನೆಯ
+  ವಾರದ ಗುರುವಾರ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಏಳನ
+ ೆಯ ವಾರದ ಗುರುವಾರ\nಫಿಲೆಮೋನನಿ
+ ಗೆ 17–22 · ಮತ್ತಾಯ 16:5–12\n\nಓದಿ\, ಪ್ರ
+ ಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-07-08&r=
+ smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-07-08&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪೆಂತೆಕೋಸ್
+ ತದ ನಂತರದ ಏಳನೆಯ ವಾರದ ಗುರುವಾ
+ ರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-09-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270710
+SUMMARY:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಏಳನೆಯ
+  ವಾರದ ಶುಕ್ರವಾರ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಏಳನ
+ ೆಯ ವಾರದ ಶುಕ್ರವಾರ\nರೋಮನರಿಗೆ 1
+ 1:30–36 · ಮಾರ್ಕ 11:12–14\n\nಓದಿ\, ಪ್ರಾರ
+ ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-07-09&r=smk&l=
+ kn
+URL:https://dailywordreflections.org/?d=2027-07-09&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪೆಂತೆಕೋಸ್
+ ತದ ನಂತರದ ಏಳನೆಯ ವಾರದ ಶುಕ್ರವ
+ ಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-10-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಏಳನೆಯ
+  ವಾರದ ಶನಿವಾರ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಏಳನ
+ ೆಯ ವಾರದ ಶನಿವಾರ\nರೋಮನರಿಗೆ 11:11
+ –16 · ಲೂಕ 9:37–43\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸ
+ ಿ: https://dailywordreflections.org/?d=2027-07-10&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-07-10&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪೆಂತೆಕೋಸ್
+ ತದ ನಂತರದ ಏಳನೆಯ ವಾರದ ಶನಿವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-11-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಎಂಟನೆ
+ ಯ ಭಾನುವಾರ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಎಂಟ
+ ನೆಯ ಭಾನುವಾರ\nಮಾರ್ಕ 4:1–12 · ವಿಮ
+ ೋಚನಕಾಂಡ 3:9–15 · ಯೋಬ 23:1–7 · ಯೆರೆಮ
+ ೀಯ 7:21–25 · ಯೆಶಾಯ 65:13–16 · 1 ಪೇತ್ರ 2:4
+ –10 · ಹಿಬ್ರಿಯರಿಗೆ 4:12–16 · ಮಾರ್ಕ 
+ 4:1–20\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywor
+ dreflections.org/?d=2027-07-11&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-07-11&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪೆಂತೆಕೋಸ್
+ ತದ ನಂತರದ ಎಂಟನೆಯ ಭಾನುವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-12-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270713
+SUMMARY:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಎಂಟನೆ
+ ಯ ವಾರದ ಸೋಮವಾರ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಎಂಟ
+ ನೆಯ ವಾರದ ಸೋಮವಾರ\n2 ಕೊರಿಂಥಿಯರ
+ ಿಗೆ 11:7–15 · ಮತ್ತಾಯ 4:18–22\n\nಓದಿ\, ಪ
+ ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-07
+ -12&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-07-12&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪೆಂತೆಕೋಸ್
+ ತದ ನಂತರದ ಎಂಟನೆಯ ವಾರದ ಸೋಮವಾ
+ ರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-13-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270714
+SUMMARY:ಮಾರ್ ಶೀಲಾಸ್
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಎಂಟ
+ ನೆಯ ವಾರದ ಮಂಗಳವಾರ · ಮಾರ್ ಶೀಲ
+ ಾಸ್\nರೋಮನರಿಗೆ 14:7–12 · ಮತ್ತಾಯ 9:35
+ –38\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordre
+ flections.org/?d=2027-07-13&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-07-13&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಮಾರ್ ಶೀಲಾಸ
+ ್
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-14-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಎಂಟನೆ
+ ಯ ವಾರದ ಬುಧವಾರ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಎಂಟ
+ ನೆಯ ವಾರದ ಬುಧವಾರ\n1 ಕೊರಿಂಥಿಯರ
+ ಿಗೆ 3:5–9 · ಮತ್ತಾಯ 9:27–31\n\nಓದಿ\, ಪ್
+ ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-07-14
+ &r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-07-14&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪೆಂತೆಕೋಸ್
+ ತದ ನಂತರದ ಎಂಟನೆಯ ವಾರದ ಬುಧವಾ
+ ರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-15-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:ಆರ್ಚ್‌ಬಿಷಪ್ ಮಾರ್ ಈವಾನಿಯ
+ ೋಸರ ಸ್ಮರಣೆ
+DESCRIPTION:ಆರ್ಚ್‌ಬಿಷಪ್ ಮಾರ್ ಈವಾನ
+ ಿಯೋಸರ ಸ್ಮರಣೆ\nಮತ್ತಾಯ 25:14–30 · ವ
+ ಿಮೋಚನಕಾಂಡ 3:9–12 · ಧರ್ಮೋಪದೇಶಕ
+ ಾಂಡ 34:1–8 · ಸಿರಾಕನ ಗ್ರಂಥ 7:29–36 · 
+ ಯೆಶಾಯ 65:13–16 · ಪ್ರೇಷಿತರ ಕಾರ್ಯ
+ ಕಲಾಪಗಳು 20:25–35 · ಹಿಬ್ರಿಯರಿಗೆ 13
+ :7–16 · ಮತ್ತಾಯ 24:45–51\n\nಓದಿ\, ಪ್ರಾರ
+ ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-07-15&r=smk&l=
+ kn
+URL:https://dailywordreflections.org/?d=2027-07-15&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಆರ್ಚ್‌ಬಿಷ
+ ಪ್ ಮಾರ್ ಈವಾನಿಯೋಸರ ಸ್ಮರಣೆ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-16-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270717
+SUMMARY:ಕಾರ್ಮೆಲ್ ಬೆಟ್ಟದ ಮಾತೆ · ಪ
+ ೆಂತೆಕೋಸ್ತದ ನಂತರದ ಎಂಟನೆಯ ವಾ
+ ರದ ಶುಕ್ರವಾರ
+DESCRIPTION:ಕಾರ್ಮೆಲ್ ಬೆಟ್ಟದ ಮಾತೆ · 
+ ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಎಂಟನೆಯ ವ
+ ಾರದ ಶುಕ್ರವಾರ\nಗಲಾತ್ಯರಿಗೆ 4:4
+ –7 · ಲೂಕ 11:27–28\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸ
+ ಿ: https://dailywordreflections.org/?d=2027-07-16&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-07-16&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಕಾರ್ಮೆಲ್ ಬ
+ ೆಟ್ಟದ ಮಾತೆ · ಪೆಂತೆಕೋಸ್ತದ ನಂ
+ ತರದ ಎಂಟನೆಯ ವಾರದ ಶುಕ್ರವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-17-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:ರೋಮಿನ ಸಂತ ಅಲೆಕ್ಸಿಯಸ್
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಎಂಟ
+ ನೆಯ ವಾರದ ಶನಿವಾರ · ರೋಮಿನ ಸಂತ 
+ ಅಲೆಕ್ಸಿಯಸ್\n2 ಕೊರಿಂಥಿಯರಿಗೆ 2
+ :12–17 · ಲೂಕ 4:16–19\n\nಓದಿ\, ಪ್ರಾರ್ಥಿ
+ ಸಿ: https://dailywordreflections.org/?d=2027-07-17&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-07-17&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ರೋಮಿನ ಸಂತ 
+ ಅಲೆಕ್ಸಿಯಸ್
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-18-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಒಂಬತ್
+ ತನೆಯ ಭಾನುವಾರ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಒಂಬ
+ ತ್ತನೆಯ ಭಾನುವಾರ\nಮತ್ತಾಯ 13:24–35 
+ · ಧರ್ಮೋಪದೇಶಕಾಂಡ 4:1–6 · ಸಿರಾಕನ
+  ಗ್ರಂಥ 13:1–7 · ಕೀರ್ತನೆ 22:1–11 · ಯೆ
+ ಶಾಯ 24:1–5 · ಪ್ರೇಷಿತರ ಕಾರ್ಯಕಲಾ
+ ಪಗಳು 28:11–22 · 1 ಕೊರಿಂಥಿಯರಿಗೆ 6:1–
+ 11 · ಲೂಕ 14:7–11\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ:
+  https://dailywordreflections.org/?d=2027-07-18&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-07-18&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪೆಂತೆಕೋಸ್
+ ತದ ನಂತರದ ಒಂಬತ್ತನೆಯ ಭಾನುವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-19-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:ಮೋರ್ತ್ ಮಕ್ರೀನಾ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಒಂಬ
+ ತ್ತನೆಯ ವಾರದ ಸೋಮವಾರ · ಮೋರ್ತ್
+  ಮಕ್ರೀನಾ\n2 ಥೆಸಲೋನಿಕದವರಿಗೆ 2:7
+ –12 · ಮಾರ್ಕ 8:11–13\n\nಓದಿ\, ಪ್ರಾರ್ಥ
+ ಿಸಿ: https://dailywordreflections.org/?d=2027-07-19&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-07-19&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಮೋರ್ತ್ ಮಕ್
+ ರೀನಾ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-20-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:ಪ್ರವಾದಿ ಎಲೀಯ · ಪೆಂತೆಕೋಸ್
+ ತದ ನಂತರದ ಒಂಬತ್ತನೆಯ ವಾರದ ಮಂ
+ ಗಳವಾರ
+DESCRIPTION:ಪ್ರವಾದಿ ಎಲೀಯ · ಪೆಂತೆಕೋ
+ ಸ್ತದ ನಂತರದ ಒಂಬತ್ತನೆಯ ವಾರದ 
+ ಮಂಗಳವಾರ\nಕೊಲೊಸ್ಸೆಯರಿಗೆ 2:16–19
+  · ಮಾರ್ಕ 9:9–13\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸ
+ ಿ: https://dailywordreflections.org/?d=2027-07-20&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-07-20&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪ್ರವಾದಿ ಎಲ
+ ೀಯ · ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಒಂಬತ
+ ್ತನೆಯ ವಾರದ ಮಂಗಳವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-21-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270722
+SUMMARY:ಪ್ರವಾದಿ ದಾನಿಯೇಲ · ಪೆಂತೆಕ
+ ೋಸ್ತದ ನಂತರದ ಒಂಬತ್ತನೆಯ ವಾರದ
+  ಬುಧವಾರ
+DESCRIPTION:ಪ್ರವಾದಿ ದಾನಿಯೇಲ · ಪೆಂತ
+ ೆಕೋಸ್ತದ ನಂತರದ ಒಂಬತ್ತನೆಯ ವಾ
+ ರದ ಬುಧವಾರ\nರೋಮನರಿಗೆ 15:1–6 · ಮತ
+ ್ತಾಯ 13:31–35\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: h
+ ttps://dailywordreflections.org/?d=2027-07-21&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-07-21&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪ್ರವಾದಿ ದಾ
+ ನಿಯೇಲ · ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಒ
+ ಂಬತ್ತನೆಯ ವಾರದ ಬುಧವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-22-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:ಸಂತ ಮರಿಯ ಮಗ್ದಲೇನಳು · ಪೆಂ
+ ತೆಕೋಸ್ತದ ನಂತರದ ಒಂಬತ್ತನೆಯ ವ
+ ಾರದ ಗುರುವಾರ
+DESCRIPTION:ಸಂತ ಮರಿಯ ಮಗ್ದಲೇನಳು · ಪೆ
+ ಂತೆಕೋಸ್ತದ ನಂತರದ ಒಂಬತ್ತನೆಯ 
+ ವಾರದ ಗುರುವಾರ\n2 ಕೊರಿಂಥಿಯರಿಗ
+ ೆ 5:17–21 · ಯೊವಾನ್ನ 20:1–2\, 11–18\n\nಓದಿ\,
+  ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=202
+ 7-07-22&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-07-22&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸಂತ ಮರಿಯ ಮ
+ ಗ್ದಲೇನಳು · ಪೆಂತೆಕೋಸ್ತದ ನಂತ
+ ರದ ಒಂಬತ್ತನೆಯ ವಾರದ ಗುರುವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-23-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:ಪ್ರವಾದಿ ಯೆಹೆಜ್ಕೇಲ · ಪೆಂತ
+ ೆಕೋಸ್ತದ ನಂತರದ ಒಂಬತ್ತನೆಯ ವಾ
+ ರದ ಶುಕ್ರವಾರ
+DESCRIPTION:ಪ್ರವಾದಿ ಯೆಹೆಜ್ಕೇಲ · ಪೆ
+ ಂತೆಕೋಸ್ತದ ನಂತರದ ಒಂಬತ್ತನೆಯ 
+ ವಾರದ ಶುಕ್ರವಾರ\nಕೊಲೊಸ್ಸೆಯರಿ
+ ಗೆ 1:12–14 · ಮತ್ತಾಯ 24:3–14\n\nಓದಿ\, ಪ್
+ ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-07-23
+ &r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-07-23&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪ್ರವಾದಿ ಯೆ
+ ಹೆಜ್ಕೇಲ · ಪೆಂತೆಕೋಸ್ತದ ನಂತರ
+ ದ ಒಂಬತ್ತನೆಯ ವಾರದ ಶುಕ್ರವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-24-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+SUMMARY:ಸಂತ ಶರ್ಬೆಲ್
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಒಂಬ
+ ತ್ತನೆಯ ವಾರದ ಶನಿವಾರ · ಸಂತ ಶರ
+ ್ಬೆಲ್\n2 ಕೊರಿಂಥಿಯರಿಗೆ 3:12–18 · ಲ
+ ೂಕ 9:57–62\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://
+ dailywordreflections.org/?d=2027-07-24&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-07-24&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸಂತ ಶರ್ಬೆಲ
+ ್
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-25-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಹತ್ತನ
+ ೆಯ ಭಾನುವಾರ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಹತ್
+ ತನೆಯ ಭಾನುವಾರ\nಲೂಕ 9:12–17 · ವಿಮೋ
+ ಚನಕಾಂಡ 15:23–27 · ಯೋಬ 42:7–17 · ಕೀರ್ತ
+ ನೆ 112:1–10 · ಯೆಶಾಯ 57:14–21 · ಪ್ರೇಷಿತ
+ ರ ಕಾರ್ಯಕಲಾಪಗಳು 28:23–30 · ರೋಮನರ
+ ಿಗೆ 10:5–13 · ಮತ್ತಾಯ 18:1–14\n\nಓದಿ\, ಪ
+ ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-07
+ -25&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-07-25&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪೆಂತೆಕೋಸ್
+ ತದ ನಂತರದ ಹತ್ತನೆಯ ಭಾನುವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-26-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270727
+SUMMARY:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಹತ್ತನ
+ ೆಯ ವಾರದ ಸೋಮವಾರ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಹತ್
+ ತನೆಯ ವಾರದ ಸೋಮವಾರ\n2 ಕೊರಿಂಥಿಯ
+ ರಿಗೆ 7:10–16 · ಲೂಕ 13:31–35\n\nಓದಿ\, ಪ್ರ
+ ಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-07-26&r=
+ smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-07-26&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪೆಂತೆಕೋಸ್
+ ತದ ನಂತರದ ಹತ್ತನೆಯ ವಾರದ ಸೋಮವ
+ ಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-27-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270728
+SUMMARY:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಹತ್ತನ
+ ೆಯ ವಾರದ ಮಂಗಳವಾರ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಹತ್
+ ತನೆಯ ವಾರದ ಮಂಗಳವಾರ\n2 ಕೊರಿಂಥಿ
+ ಯರಿಗೆ 5:6–10 · ಲೂಕ 13:6–9\n\nಓದಿ\, ಪ್ರ
+ ಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-07-27&r=
+ smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-07-27&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪೆಂತೆಕೋಸ್
+ ತದ ನಂತರದ ಹತ್ತನೆಯ ವಾರದ ಮಂಗಳ
+ ವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-28-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:ಮೋರ್ತ್ ಅಲ್ಫೋನ್ಸಾ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಹತ್
+ ತನೆಯ ವಾರದ ಬುಧವಾರ · ಮೋರ್ತ್ ಅ
+ ಲ್ಫೋನ್ಸಾ\nಗಲಾತ್ಯರಿಗೆ 2:19–21 · 
+ ಯೊವಾನ್ನ 12:24–26\n\nಓದಿ\, ಪ್ರಾರ್ಥಿ
+ ಸಿ: https://dailywordreflections.org/?d=2027-07-28&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-07-28&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಮೋರ್ತ್ ಅಲ್
+ ಫೋನ್ಸಾ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-29-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:ಬೇಥಾನ್ಯದ ಮಾರ್ಥ\, ಮರಿಯ ಮತ್
+ ತು ಲಾಜರ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಹತ್
+ ತನೆಯ ವಾರದ ಗುರುವಾರ · ಬೇಥಾನ್ಯ
+ ದ ಮಾರ್ಥ\, ಮರಿಯ ಮತ್ತು ಲಾಜರ\nಹಿ
+ ಬ್ರಿಯರಿಗೆ 13:1–6 · ಲೂಕ 10:38–42\n\nಓದ
+ ಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?
+ d=2027-07-29&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-07-29&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಬೇಥಾನ್ಯದ ಮ
+ ಾರ್ಥ\, ಮರಿಯ ಮತ್ತು ಲಾಜರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-30-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಹತ್ತನ
+ ೆಯ ವಾರದ ಶುಕ್ರವಾರ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಹತ್
+ ತನೆಯ ವಾರದ ಶುಕ್ರವಾರ\n1 ಥೆಸಲೋನ
+ ಿಕದವರಿಗೆ 5:1–6 · ಲೂಕ 4:42–44\n\nಓದಿ\, 
+ ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027
+ -07-30&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-07-30&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪೆಂತೆಕೋಸ್
+ ತದ ನಂತರದ ಹತ್ತನೆಯ ವಾರದ ಶುಕ್
+ ರವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-31-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:ಲೊಯೊಲಾದ ಸಂತ ಇಗ್ನೇಷಿಯಸ್
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಹತ್
+ ತನೆಯ ವಾರದ ಶನಿವಾರ · ಲೊಯೊಲಾದ 
+ ಸಂತ ಇಗ್ನೇಷಿಯಸ್\n1 ಕೊರಿಂಥಿಯರ
+ ಿಗೆ 10:31–11:1 · ಲೂಕ 14:25–33\n\nಓದಿ\, ಪ್ರ
+ ಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-07-31&r=
+ smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-07-31&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಲೊಯೊಲಾದ ಸಂ
+ ತ ಇಗ್ನೇಷಿಯಸ್
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-01-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಹನ್ನೊ
+ ಂದನೆಯ ಭಾನುವಾರ · ಭಾನುವಾರದ ಶಾ
+ ಲೆಯ ದಿನ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಹನ್
+ ನೊಂದನೆಯ ಭಾನುವಾರ · ಭಾನುವಾರದ 
+ ಶಾಲೆಯ ದಿನ\nಮತ್ತಾಯ 18:15–20 · ಯಾಜಕ
+ ಕಾಂಡ 19:13–18 · ಯೆಹೋಶುವ 23:7–14 · ಮಲಾ
+ ಕಿ 4:1–6 · ಸಿರಾಕನ ಗ್ರಂಥ 7:29–36 · ಯಾ
+ ಕೋಬ 2:14–26 · 1 ಕೊರಿಂಥಿಯರಿಗೆ 14:26–33
+  · ಮಾರ್ಕ 6:7–13\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸ
+ ಿ: https://dailywordreflections.org/?d=2027-08-01&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-08-01&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪೆಂತೆಕೋಸ್
+ ತದ ನಂತರದ ಹನ್ನೊಂದನೆಯ ಭಾನುವಾ
+ ರ · ಭಾನುವಾರದ ಶಾಲೆಯ ದಿನ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-02-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಹನ್ನೊ
+ ಂದನೆಯ ವಾರದ ಸೋಮವಾರ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಹನ್
+ ನೊಂದನೆಯ ವಾರದ ಸೋಮವಾರ\nರೋಮನರ
+ ಿಗೆ 6:1–5 · ಮತ್ತಾಯ 12:43–45\n\nಓದಿ\, ಪ್
+ ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-08-02
+ &r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-08-02&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪೆಂತೆಕೋಸ್
+ ತದ ನಂತರದ ಹನ್ನೊಂದನೆಯ ವಾರದ ಸ
+ ೋಮವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-03-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಹನ್ನೊ
+ ಂದನೆಯ ವಾರದ ಮಂಗಳವಾರ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಹನ್
+ ನೊಂದನೆಯ ವಾರದ ಮಂಗಳವಾರ\n1 ಕೊರಿ
+ ಂಥಿಯರಿಗೆ 14:20–25 · ಯೊವಾನ್ನ 13:31–35\
+ n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflecti
+ ons.org/?d=2027-08-03&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-08-03&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪೆಂತೆಕೋಸ್
+ ತದ ನಂತರದ ಹನ್ನೊಂದನೆಯ ವಾರದ ಮ
+ ಂಗಳವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-04-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:ಸಂತ ಜಾನ್ ಮರಿಯ ವಿಯಾನಿ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಹನ್
+ ನೊಂದನೆಯ ವಾರದ ಬುಧವಾರ · ಸಂತ ಜ
+ ಾನ್ ಮರಿಯ ವಿಯಾನಿ\n1 ತಿಮೊಥೇಯನಿ
+ ಗೆ 4:11–16 · ಮತ್ತಾಯ 9:35–38\n\nಓದಿ\, ಪ್
+ ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-08-04
+ &r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-08-04&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸಂತ ಜಾನ್ ಮ
+ ರಿಯ ವಿಯಾನಿ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-05-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:ಪಾರಶ್ಶಾಲ ಧರ್ಮಪ್ರಾಂತ್ಯದ 
+ ಸ್ಥಾಪನಾ ದಿನ
+DESCRIPTION:ಪೆಂತೆಕೋಸ್ತದ ನಂತರದ ಹನ್
+ ನೊಂದನೆಯ ವಾರದ ಗುರುವಾರ · ಪಾರಶ
+ ್ಶಾಲ ಧರ್ಮಪ್ರಾಂತ್ಯದ ಸ್ಥಾಪನ
+ ಾ ದಿನ\n2 ಕೊರಿಂಥಿಯರಿಗೆ 11:30–33 · ಮ
+ ತ್ತಾಯ 4:12–17\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ:
+  https://dailywordreflections.org/?d=2027-08-05&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-08-05&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪಾರಶ್ಶಾಲ ಧ
+ ರ್ಮಪ್ರಾಂತ್ಯದ ಸ್ಥಾಪನಾ ದಿನ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-06-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:ನಮ್ಮ ಕರ್ತರ ರೂಪಾಂತರ
+DESCRIPTION:ನಮ್ಮ ಕರ್ತರ ರೂಪಾಂತರ\nಮತ್
+ ತಾಯ 17:1–8 · ವಿಮೋಚನಕಾಂಡ 19:24–20:6 · ಧ
+ ರ್ಮೋಪದೇಶಕಾಂಡ 16:13–17 · ಕೀರ್ತನೆ
+  24:1–10 · ಯೆಶಾಯ 60:8–14 · 2 ಪೇತ್ರ 1:16–21 
+ · ರೋಮನರಿಗೆ 11:25–36 · ಲೂಕ 9:28–36\n\nಓದ
+ ಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?
+ d=2027-08-06&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-08-06&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ನಮ್ಮ ಕರ್ತರ
+  ರೂಪಾಂತರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-07-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:ರೂಪಾಂತರದ ನಂತರದ ಶನಿವಾರ
+DESCRIPTION:ರೂಪಾಂತರದ ನಂತರದ ಶನಿವಾರ\n
+ ರೋಮನರಿಗೆ 9:30–33 · ಮತ್ತಾಯ 14:34–36\n\n
+ ಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections
+ .org/?d=2027-08-07&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-08-07&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ರೂಪಾಂತರದ ನ
+ ಂತರದ ಶನಿವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-08-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:ರೂಪಾಂತರದ ನಂತರದ ಮೊದಲನೆಯ 
+ ಭಾನುವಾರ
+DESCRIPTION:ರೂಪಾಂತರದ ನಂತರದ ಮೊದಲನೆ
+ ಯ ಭಾನುವಾರ\nಮಾರ್ಕ 4:21–34 · ಧರ್ಮೋ
+ ಪದೇಶಕಾಂಡ 25:13–16 · 1 ಸಮುವೇಲ 2:31–36 ·
+  1 ಅರಸುಗಳು 18:36–46 · ಯೆಹೆಜ್ಕೇಲ 7:1
+ –4 · ಯಾಕೋಬ 4:7–10 · ಫಿಲಿಪ್ಪಿಯರಿಗ
+ ೆ 4:8–20 · ಮತ್ತಾಯ 21:28–32\n\nಓದಿ\, ಪ್ರ
+ ಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-08-08&r=
+ smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-08-08&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ರೂಪಾಂತರದ ನ
+ ಂತರದ ಮೊದಲನೆಯ ಭಾನುವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-09-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270810
+SUMMARY:ಮಾರ್ ಮತ್ತಿಯಾಸ್ ಶ್ಲೀಹಾ
+DESCRIPTION:ರೂಪಾಂತರದ ನಂತರದ ಮೊದಲನೆ
+ ಯ ವಾರದ ಸೋಮವಾರ · ಮಾರ್ ಮತ್ತಿಯ
+ ಾಸ್ ಶ್ಲೀಹಾ\nಹಿಬ್ರಿಯರಿಗೆ 6:9–12
+  · ಮತ್ತಾಯ 7:7–12\n\nಓದಿ\, ಪ್ರಾರ್ಥಿ
+ ಸಿ: https://dailywordreflections.org/?d=2027-08-09&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-08-09&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಮಾರ್ ಮತ್ತಿ
+ ಯಾಸ್ ಶ್ಲೀಹಾ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-10-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:ಸಂತ ಲಾರೆನ್ಸ್
+DESCRIPTION:ರೂಪಾಂತರದ ನಂತರದ ಮೊದಲನೆ
+ ಯ ವಾರದ ಮಂಗಳವಾರ · ಸಂತ ಲಾರೆನ್
+ ಸ್\n1 ಕೊರಿಂಥಿಯರಿಗೆ 1:26–31 · ಮತ್ತ
+ ಾಯ 12:15–21\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https:/
+ /dailywordreflections.org/?d=2027-08-10&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-08-10&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸಂತ ಲಾರೆನ್
+ ಸ್
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-11-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270812
+SUMMARY:ಪ್ರವಾದಿ ಮೀಕ · ಸಂತ ಕ್ಲಾರ
+DESCRIPTION:ರೂಪಾಂತರದ ನಂತರದ ಮೊದಲನೆ
+ ಯ ವಾರದ ಬುಧವಾರ · ಪ್ರವಾದಿ ಮೀಕ 
+ · ಸಂತ ಕ್ಲಾರ\nಹಿಬ್ರಿಯರಿಗೆ 8:7–13
+  · ಯೊವಾನ್ನ 12:44–50\n\nಓದಿ\, ಪ್ರಾರ್
+ ಥಿಸಿ: https://dailywordreflections.org/?d=2027-08-11&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-08-11&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪ್ರವಾದಿ ಮೀ
+ ಕ · ಸಂತ ಕ್ಲಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-12-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:ಸಂತ ಸೂಸನ್ನಾ
+DESCRIPTION:ರೂಪಾಂತರದ ನಂತರದ ಮೊದಲನೆ
+ ಯ ವಾರದ ಗುರುವಾರ · ಸಂತ ಸೂಸನ್ನ
+ ಾ\nಹಿಬ್ರಿಯರಿಗೆ 3:7–11 · ಯೊವಾನ್ನ
+  8:12–20\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailyw
+ ordreflections.org/?d=2027-08-12&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-08-12&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸಂತ ಸೂಸನ್ನ
+ ಾ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-13-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+SUMMARY:ಮಾರ್ ಹಿಪ್ಪೊಲಿಟಸ್ · ಸಂತ ಜ
+ ಾನ್ ಬೆರ್ಕ್‌ಮನ್ಸ್
+DESCRIPTION:ರೂಪಾಂತರದ ನಂತರದ ಮೊದಲನೆ
+ ಯ ವಾರದ ಶುಕ್ರವಾರ · ಮಾರ್ ಹಿಪ್
+ ಪೊಲಿಟಸ್ · ಸಂತ ಜಾನ್ ಬೆರ್ಕ್‌ಮ
+ ನ್ಸ್\nಫಿಲಿಪ್ಪಿಯರಿಗೆ 3:8–11 · ಮತ
+ ್ತಾಯ 19:27–29\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: h
+ ttps://dailywordreflections.org/?d=2027-08-13&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-08-13&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಮಾರ್ ಹಿಪ್ಪ
+ ೊಲಿಟಸ್ · ಸಂತ ಜಾನ್ ಬೆರ್ಕ್‌ಮನ
+ ್ಸ್
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-14-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:ಸಂತ ಮ್ಯಾಕ್ಸಿಮಿಲಿಯನ್ ಕೋಲ
+ ್ಬೆ
+DESCRIPTION:ರೂಪಾಂತರದ ನಂತರದ ಮೊದಲನೆ
+ ಯ ವಾರದ ಶನಿವಾರ · ಸಂತ ಮ್ಯಾಕ್ಸ
+ ಿಮಿಲಿಯನ್ ಕೋಲ್ಬೆ\nಹಿಬ್ರಿಯರಿ
+ ಗೆ 2:1–4 · ಯೊವಾನ್ನ 15:18–21\n\nಓದಿ\, ಪ್
+ ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-08-14
+ &r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-08-14&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸಂತ ಮ್ಯಾಕ್
+ ಸಿಮಿಲಿಯನ್ ಕೋಲ್ಬೆ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-15-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:ಶೂನೋಯೋ: ದೇವಮಾತೆ ಮರಿಯಳ ಸ್
+ ವರ್ಗಾರೋಪಣ
+DESCRIPTION:ಶೂನೋಯೋ: ದೇವಮಾತೆ ಮರಿಯಳ ಸ
+ ್ವರ್ಗಾರೋಪಣ\nಮತ್ತಾಯ 12:46–50 · ಆದ
+ ಿಕಾಂಡ 3:14–18 · ಯೆಹೋಶುವ 4:1–14 · ಕೀರ
+ ್ತನೆ 45:9–17 · ಯೆಶಾಯ 45:9–19 · ಪ್ರೇಷ
+ ಿತರ ಕಾರ್ಯಕಲಾಪಗಳು 7:44–53 · ಹಿಬ್
+ ರಿಯರಿಗೆ 9:1–12 · ಯೊವಾನ್ನ 19:25–27\n\n
+ ಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections
+ .org/?d=2027-08-15&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-08-15&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಶೂನೋಯೋ: ದೇ
+ ವಮಾತೆ ಮರಿಯಳ ಸ್ವರ್ಗಾರೋಪಣ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-16-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:ರೂಪಾಂತರದ ನಂತರದ ಎರಡನೆಯ ವ
+ ಾರದ ಸೋಮವಾರ
+DESCRIPTION:ರೂಪಾಂತರದ ನಂತರದ ಎರಡನೆಯ 
+ ವಾರದ ಸೋಮವಾರ\nಕೊಲೊಸ್ಸೆಯರಿಗೆ
+  1:15–20 · ಯೊವಾನ್ನ 6:60–66\n\nಓದಿ\, ಪ್ರ
+ ಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-08-16&r=
+ smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-08-16&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ರೂಪಾಂತರದ ನ
+ ಂತರದ ಎರಡನೆಯ ವಾರದ ಸೋಮವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-17-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:ರೂಪಾಂತರದ ನಂತರದ ಎರಡನೆಯ ವ
+ ಾರದ ಮಂಗಳವಾರ
+DESCRIPTION:ರೂಪಾಂತರದ ನಂತರದ ಎರಡನೆಯ 
+ ವಾರದ ಮಂಗಳವಾರ\n2 ಕೊರಿಂಥಿಯರಿಗ
+ ೆ 1:8–11 · ಮಾರ್ಕ 7:14–16\n\nಓದಿ\, ಪ್ರಾರ
+ ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-08-17&r=smk&l=
+ kn
+URL:https://dailywordreflections.org/?d=2027-08-17&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ರೂಪಾಂತರದ ನ
+ ಂತರದ ಎರಡನೆಯ ವಾರದ ಮಂಗಳವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-18-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270819
+SUMMARY:ರೂಪಾಂತರದ ನಂತರದ ಎರಡನೆಯ ವ
+ ಾರದ ಬುಧವಾರ
+DESCRIPTION:ರೂಪಾಂತರದ ನಂತರದ ಎರಡನೆಯ 
+ ವಾರದ ಬುಧವಾರ\nರೋಮನರಿಗೆ 5:15–21 · 
+ ಲೂಕ 7:1–10\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https:
+ //dailywordreflections.org/?d=2027-08-18&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-08-18&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ರೂಪಾಂತರದ ನ
+ ಂತರದ ಎರಡನೆಯ ವಾರದ ಬುಧವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-19-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270820
+SUMMARY:ರೂಪಾಂತರದ ನಂತರದ ಎರಡನೆಯ ವ
+ ಾರದ ಗುರುವಾರ
+DESCRIPTION:ರೂಪಾಂತರದ ನಂತರದ ಎರಡನೆಯ 
+ ವಾರದ ಗುರುವಾರ\nಹಿಬ್ರಿಯರಿಗೆ 3:
+ 12–19 · ಮಾರ್ಕ 5:35–43\n\nಓದಿ\, ಪ್ರಾರ್
+ ಥಿಸಿ: https://dailywordreflections.org/?d=2027-08-19&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-08-19&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ರೂಪಾಂತರದ ನ
+ ಂತರದ ಎರಡನೆಯ ವಾರದ ಗುರುವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-20-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+SUMMARY:ಸಂತ ಬರ್ನಾರ್ಡ್
+DESCRIPTION:ರೂಪಾಂತರದ ನಂತರದ ಎರಡನೆಯ 
+ ವಾರದ ಶುಕ್ರವಾರ · ಸಂತ ಬರ್ನಾರ್
+ ಡ್\n2 ಕೊರಿಂಥಿಯರಿಗೆ 13:11–13 · ಮತ್
+ ತಾಯ 6:22–23\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https
+ ://dailywordreflections.org/?d=2027-08-20&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-08-20&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸಂತ ಬರ್ನಾರ
+ ್ಡ್
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-21-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:ಪೋಪರಾದ ಸಂತ ಹತ್ತನೆಯ ಪಿಯು
+ ಸ್
+DESCRIPTION:ರೂಪಾಂತರದ ನಂತರದ ಎರಡನೆಯ 
+ ವಾರದ ಶನಿವಾರ · ಪೋಪರಾದ ಸಂತ ಹತ
+ ್ತನೆಯ ಪಿಯುಸ್\nಹಿಬ್ರಿಯರಿಗೆ 13
+ :20–25 · ಯೊವಾನ್ನ 16:25–27\n\nಓದಿ\, ಪ್ರಾ
+ ರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-08-21&r=smk
+ &l=kn
+URL:https://dailywordreflections.org/?d=2027-08-21&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪೋಪರಾದ ಸಂತ
+  ಹತ್ತನೆಯ ಪಿಯುಸ್
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-22-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+SUMMARY:ರೂಪಾಂತರದ ನಂತರದ ಮೂರನೆಯ ಭ
+ ಾನುವಾರ
+DESCRIPTION:ರೂಪಾಂತರದ ನಂತರದ ಮೂರನೆಯ 
+ ಭಾನುವಾರ\nಲೂಕ 11:5–13 · ಆದಿಕಾಂಡ 6:1
+ –12 · ಪ್ರಸಂಗಿ 5:1–7 · ಸಿರಾಕನ ಗ್ರ
+ ಂಥ 4:1–10 · ಯೆಶಾಯ 43:1–7 · 2 ಪೇತ್ರ 3:1–7
+  · 2 ಕೊರಿಂಥಿಯರಿಗೆ 12:1–10 · ಲೂಕ 18:9
+ –14\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordre
+ flections.org/?d=2027-08-22&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-08-22&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ರೂಪಾಂತರದ ನ
+ ಂತರದ ಮೂರನೆಯ ಭಾನುವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-23-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270824
+SUMMARY:ಮೊನ್ಸಿನ್ಯೋರ್ ಜೋಸೆಫ್ ಕುಳ
+ ಿಂಜಾಲಿಲ್
+DESCRIPTION:ರೂಪಾಂತರದ ನಂತರದ ಮೂರನೆಯ 
+ ವಾರದ ಸೋಮವಾರ · ಮೊನ್ಸಿನ್ಯೋರ್ 
+ ಜೋಸೆಫ್ ಕುಳಿಂಜಾಲಿಲ್\nಹಿಬ್ರಿ
+ ಯರಿಗೆ 13:7–16 · ಮತ್ತಾಯ 24:45–51\n\nಓದಿ\
+ , ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=20
+ 27-08-23&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-08-23&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಮೊನ್ಸಿನ್ಯ
+ ೋರ್ ಜೋಸೆಫ್ ಕುಳಿಂಜಾಲಿಲ್
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-24-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270825
+SUMMARY:ರೂಪಾಂತರದ ನಂತರದ ಮೂರನೆಯ ವ
+ ಾರದ ಮಂಗಳವಾರ
+DESCRIPTION:ರೂಪಾಂತರದ ನಂತರದ ಮೂರನೆಯ 
+ ವಾರದ ಮಂಗಳವಾರ\n1 ಕೊರಿಂಥಿಯರಿಗ
+ ೆ 2:1–5 · ಲೂಕ 17:3–10\n\nಓದಿ\, ಪ್ರಾರ್ಥ
+ ಿಸಿ: https://dailywordreflections.org/?d=2027-08-24&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-08-24&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ರೂಪಾಂತರದ ನ
+ ಂತರದ ಮೂರನೆಯ ವಾರದ ಮಂಗಳವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-25-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:ಮಾರ್ ತೀತೋಸ್ (ಸಂತ ತೀತ)
+DESCRIPTION:ರೂಪಾಂತರದ ನಂತರದ ಮೂರನೆಯ 
+ ವಾರದ ಬುಧವಾರ · ಮಾರ್ ತೀತೋಸ್ (ಸ
+ ಂತ ತೀತ)\nತೀತನಿಗೆ 2:1–5 · ಮಾರ್ಕ 6:30
+ –44\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordre
+ flections.org/?d=2027-08-25&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-08-25&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಮಾರ್ ತೀತೋಸ
+ ್ (ಸಂತ ತೀತ)
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-26-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:ಯಾಕೋಬ್ ಮಾರ್ ಬರ್ನಬಾಸರ ಸ್
+ ಮರಣೆ
+DESCRIPTION:ರೂಪಾಂತರದ ನಂತರದ ಮೂರನೆಯ 
+ ವಾರದ ಗುರುವಾರ · ಯಾಕೋಬ್ ಮಾರ್ 
+ ಬರ್ನಬಾಸರ ಸ್ಮರಣೆ\nಹಿಬ್ರಿಯರಿ
+ ಗೆ 13:7–16 · ಮತ್ತಾಯ 24:45–51 · ಯೊವಾನ್
+ ನ 10:11–18\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://da
+ ilywordreflections.org/?d=2027-08-26&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-08-26&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಯಾಕೋಬ್ ಮಾರ
+ ್ ಬರ್ನಬಾಸರ ಸ್ಮರಣೆ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-27-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+SUMMARY:ಸಂತ ಮೋನಿಕಾ
+DESCRIPTION:ರೂಪಾಂತರದ ನಂತರದ ಮೂರನೆಯ 
+ ವಾರದ ಶುಕ್ರವಾರ · ಸಂತ ಮೋನಿಕಾ\n1
+  ಕೊರಿಂಥಿಯರಿಗೆ 14:6–11 · ಮತ್ತಾಯ 10
+ :40–42\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywor
+ dreflections.org/?d=2027-08-27&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-08-27&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸಂತ ಮೋನಿಕಾ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-28-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:ಸಂತ ಅಗಸ್ಟೀನ್
+DESCRIPTION:ರೂಪಾಂತರದ ನಂತರದ ಮೂರನೆಯ 
+ ವಾರದ ಶನಿವಾರ · ಸಂತ ಅಗಸ್ಟೀನ್\n
+ ರೋಮನರಿಗೆ 8:26–30 · ಯೊವಾನ್ನ 15:1–10\n\
+ nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflection
+ s.org/?d=2027-08-28&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-08-28&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸಂತ ಅಗಸ್ಟೀ
+ ನ್
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-29-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:ರೂಪಾಂತರದ ನಂತರದ ನಾಲ್ಕನೆಯ
+  ಭಾನುವಾರ
+DESCRIPTION:ರೂಪಾಂತರದ ನಂತರದ ನಾಲ್ಕನ
+ ೆಯ ಭಾನುವಾರ\nಮತ್ತಾಯ 20:20–28 · ಧರ್
+ ಮೋಪದೇಶಕಾಂಡ 18:1–8 · 2 ಪೂರ್ವಕಾಲವ
+ ೃತ್ತಾಂತ 19:8–11 · ಕೀರ್ತನೆ 119:1–8 · 
+ ಯೆಹೆಜ್ಕೇಲ 47:1–12 · 1 ಪೇತ್ರ 4:1–11 · 
+ ಫಿಲಿಪ್ಪಿಯರಿಗೆ 2:1–11 · ಮಾರ್ಕ 10:3
+ 5–45\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordr
+ eflections.org/?d=2027-08-29&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-08-29&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ರೂಪಾಂತರದ ನ
+ ಂತರದ ನಾಲ್ಕನೆಯ ಭಾನುವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-30-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270830
+DTEND;VALUE=DATE:20270831
+SUMMARY:ಅರಿಮಥಾಯದ ಯೋಸೇಫ ಮತ್ತು ನಿ
+ ಕೋದೇಮ
+DESCRIPTION:ರೂಪಾಂತರದ ನಂತರದ ನಾಲ್ಕನ
+ ೆಯ ವಾರದ ಸೋಮವಾರ · ಅರಿಮಥಾಯದ ಯ
+ ೋಸೇಫ ಮತ್ತು ನಿಕೋದೇಮ\n2 ಕೊರಿಂಥ
+ ಿಯರಿಗೆ 11:7–15 · ಯೊವಾನ್ನ 19:38–42\n\nಓ
+ ದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.or
+ g/?d=2027-08-30&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-08-30&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಅರಿಮಥಾಯದ ಯ
+ ೋಸೇಫ ಮತ್ತು ನಿಕೋದೇಮ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-31-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:ರೂಪಾಂತರದ ನಂತರದ ನಾಲ್ಕನೆಯ
+  ವಾರದ ಮಂಗಳವಾರ
+DESCRIPTION:ರೂಪಾಂತರದ ನಂತರದ ನಾಲ್ಕನ
+ ೆಯ ವಾರದ ಮಂಗಳವಾರ\nರೋಮನರಿಗೆ 8:18
+ –25 · ಯೊವಾನ್ನ 7:32–36\n\nಓದಿ\, ಪ್ರಾರ
+ ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-08-31&r=smk&l=
+ kn
+URL:https://dailywordreflections.org/?d=2027-08-31&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ರೂಪಾಂತರದ ನ
+ ಂತರದ ನಾಲ್ಕನೆಯ ವಾರದ ಮಂಗಳವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-01-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:ಎಂಟು ದಿನಗಳ ಉಪವಾಸ ಆರಂಭ · ಪ
+ ್ರವಾದಿ ಯೆಹೋಶುವ
+DESCRIPTION:ರೂಪಾಂತರದ ನಂತರದ ನಾಲ್ಕನ
+ ೆಯ ವಾರದ ಬುಧವಾರ · ಎಂಟು ದಿನಗಳ 
+ ಉಪವಾಸ ಆರಂಭ · ಪ್ರವಾದಿ ಯೆಹೋಶು
+ ವ\nಗಲಾತ್ಯರಿಗೆ 4:1–7 · ಲೂಕ 1:26–38\n\n
+ ಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections
+ .org/?d=2027-09-01&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-09-01&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಎಂಟು ದಿನಗಳ
+  ಉಪವಾಸ ಆರಂಭ · ಪ್ರವಾದಿ ಯೆಹೋಶ
+ ುವ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-02-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+SUMMARY:ಮಾರ್ ಶೆಮಾವೂನ್ ದಸ್ತೂನಿ (ಕ
+ ಂಬವಾಸಿ ಸಂತ ಸಿಮಿಯೋನ್)
+DESCRIPTION:ರೂಪಾಂತರದ ನಂತರದ ನಾಲ್ಕನ
+ ೆಯ ವಾರದ ಗುರುವಾರ · ಮಾರ್ ಶೆಮಾ
+ ವೂನ್ ದಸ್ತೂನಿ (ಕಂಬವಾಸಿ ಸಂತ ಸ
+ ಿಮಿಯೋನ್)\nಹಿಬ್ರಿಯರಿಗೆ 4:14–16 · 
+ ಲೂಕ 1:39–45\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https
+ ://dailywordreflections.org/?d=2027-09-02&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-09-02&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಮಾರ್ ಶೆಮಾವ
+ ೂನ್ ದಸ್ತೂನಿ (ಕಂಬವಾಸಿ ಸಂತ ಸಿ
+ ಮಿಯೋನ್)
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-03-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+SUMMARY:ರೂಪಾಂತರದ ನಂತರದ ನಾಲ್ಕನೆಯ
+  ವಾರದ ಶುಕ್ರವಾರ
+DESCRIPTION:ರೂಪಾಂತರದ ನಂತರದ ನಾಲ್ಕನ
+ ೆಯ ವಾರದ ಶುಕ್ರವಾರ\n1 ಥೆಸಲೋನಿಕ
+ ದವರಿಗೆ 4:1–8 · ಲೂಕ 1:46–56\n\nಓದಿ\, ಪ್
+ ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-09-03
+ &r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-09-03&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ರೂಪಾಂತರದ ನ
+ ಂತರದ ನಾಲ್ಕನೆಯ ವಾರದ ಶುಕ್ರವಾ
+ ರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-04-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:ರೂಪಾಂತರದ ನಂತರದ ನಾಲ್ಕನೆಯ
+  ವಾರದ ಶನಿವಾರ
+DESCRIPTION:ರೂಪಾಂತರದ ನಂತರದ ನಾಲ್ಕನ
+ ೆಯ ವಾರದ ಶನಿವಾರ\nಹಿಬ್ರಿಯರಿಗ
+ ೆ 7:26–28 · ಲೂಕ 2:15–20\n\nಓದಿ\, ಪ್ರಾರ್
+ ಥಿಸಿ: https://dailywordreflections.org/?d=2027-09-04&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-09-04&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ರೂಪಾಂತರದ ನ
+ ಂತರದ ನಾಲ್ಕನೆಯ ವಾರದ ಶನಿವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-05-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:ರೂಪಾಂತರದ ನಂತರದ ಐದನೆಯ ಭಾ
+ ನುವಾರ
+DESCRIPTION:ರೂಪಾಂತರದ ನಂತರದ ಐದನೆಯ ಭ
+ ಾನುವಾರ\nಲೂಕ 18:1–8 · ಧರ್ಮೋಪದೇಶಕ
+ ಾಂಡ 9:25–29 · 1 ಸಮುವೇಲ 12:16–25 · ಜ್ಞಾ
+ ನೋಕ್ತಿಗಳು 16:1–9 · ಯೆಶಾಯ 40:1–11 · ಯ
+ ಾಕೋಬ 1:2–8 · ಹಿಬ್ರಿಯರಿಗೆ 13:5–6 · 
+ ಲೂಕ 18:18–30\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: http
+ s://dailywordreflections.org/?d=2027-09-05&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-09-05&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ರೂಪಾಂತರದ ನ
+ ಂತರದ ಐದನೆಯ ಭಾನುವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-06-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:ರೂಪಾಂತರದ ನಂತರದ ಐದನೆಯ ವಾ
+ ರದ ಸೋಮವಾರ
+DESCRIPTION:ರೂಪಾಂತರದ ನಂತರದ ಐದನೆಯ ವ
+ ಾರದ ಸೋಮವಾರ\nಹಿಬ್ರಿಯರಿಗೆ 5:11–1
+ 4 · ಯೊವಾನ್ನ 2:1–11\n\nಓದಿ\, ಪ್ರಾರ್ಥ
+ ಿಸಿ: https://dailywordreflections.org/?d=2027-09-06&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-09-06&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ರೂಪಾಂತರದ ನ
+ ಂತರದ ಐದನೆಯ ವಾರದ ಸೋಮವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-07-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270908
+SUMMARY:ರೂಪಾಂತರದ ನಂತರದ ಐದನೆಯ ವಾ
+ ರದ ಮಂಗಳವಾರ
+DESCRIPTION:ರೂಪಾಂತರದ ನಂತರದ ಐದನೆಯ ವ
+ ಾರದ ಮಂಗಳವಾರ\nಹಿಬ್ರಿಯರಿಗೆ 9:1
+ –11 · ಮತ್ತಾಯ 12:46–50\n\nಓದಿ\, ಪ್ರಾರ್
+ ಥಿಸಿ: https://dailywordreflections.org/?d=2027-09-07&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-09-07&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ರೂಪಾಂತರದ ನ
+ ಂತರದ ಐದನೆಯ ವಾರದ ಮಂಗಳವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-08-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:ದೇವಮಾತೆ ಮರಿಯಳ ಜನನ
+DESCRIPTION:ದೇವಮಾತೆ ಮರಿಯಳ ಜನನ\nಮಾರ್
+ ಕ 3:31–35 · ಆದಿಕಾಂಡ 3:8–15 · ಪರಮಗೀತ 4:
+ 1–9 · ಕೀರ್ತನೆ 45:9–15 · ಯೆಶಾಯ 7:1–15 · 
+ ಪ್ರಕಟನೆ 12:1–12 · ರೋಮನರಿಗೆ 6:1–11 · 
+ ಯೊವಾನ್ನ 19:25–27\n\nಓದಿ\, ಪ್ರಾರ್ಥಿ
+ ಸಿ: https://dailywordreflections.org/?d=2027-09-08&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-09-08&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ದೇವಮಾತೆ ಮರ
+ ಿಯಳ ಜನನ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-09-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270910
+SUMMARY:ಮಾರ್ ಯೋವಾಕ್ಕೀಮ್ ಮತ್ತು ಮ
+ ೋರ್ತ್ ಹನ್ನಾ (ಸಂತ ಯೊವಾಕಿಮ್ ಮ
+ ತ್ತು ಅನ್ನಮ್ಮ)
+DESCRIPTION:ರೂಪಾಂತರದ ನಂತರದ ಐದನೆಯ ವ
+ ಾರದ ಗುರುವಾರ · ಮಾರ್ ಯೋವಾಕ್ಕೀ
+ ಮ್ ಮತ್ತು ಮೋರ್ತ್ ಹನ್ನಾ (ಸಂತ ಯ
+ ೊವಾಕಿಮ್ ಮತ್ತು ಅನ್ನಮ್ಮ)\nಹಿಬ
+ ್ರಿಯರಿಗೆ 11:8–16 · ಲೂಕ 8:19–21\n\nಓದಿ\,
+  ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=202
+ 7-09-09&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-09-09&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಮಾರ್ ಯೋವಾಕ
+ ್ಕೀಮ್ ಮತ್ತು ಮೋರ್ತ್ ಹನ್ನಾ (ಸ
+ ಂತ ಯೊವಾಕಿಮ್ ಮತ್ತು ಅನ್ನಮ್ಮ)
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-10-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270911
+SUMMARY:ರೂಪಾಂತರದ ನಂತರದ ಐದನೆಯ ವಾ
+ ರದ ಶುಕ್ರವಾರ
+DESCRIPTION:ರೂಪಾಂತರದ ನಂತರದ ಐದನೆಯ ವ
+ ಾರದ ಶುಕ್ರವಾರ\n2 ಕೊರಿಂಥಿಯರಿಗ
+ ೆ 7:2–4 · ಲೂಕ 14:1–6\n\nಓದಿ\, ಪ್ರಾರ್ಥ
+ ಿಸಿ: https://dailywordreflections.org/?d=2027-09-10&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-09-10&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ರೂಪಾಂತರದ ನ
+ ಂತರದ ಐದನೆಯ ವಾರದ ಶುಕ್ರವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-11-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:ರೂಪಾಂತರದ ನಂತರದ ಐದನೆಯ ವಾ
+ ರದ ಶನಿವಾರ
+DESCRIPTION:ರೂಪಾಂತರದ ನಂತರದ ಐದನೆಯ ವ
+ ಾರದ ಶನಿವಾರ\nಹಿಬ್ರಿಯರಿಗೆ 11:3–7
+  · ಮತ್ತಾಯ 22:34–40\n\nಓದಿ\, ಪ್ರಾರ್ಥ
+ ಿಸಿ: https://dailywordreflections.org/?d=2027-09-11&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-09-11&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ರೂಪಾಂತರದ ನ
+ ಂತರದ ಐದನೆಯ ವಾರದ ಶನಿವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-12-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:ರೂಪಾಂತರದ ನಂತರದ ಆರನೆಯ ಭಾ
+ ನುವಾರ
+DESCRIPTION:ರೂಪಾಂತರದ ನಂತರದ ಆರನೆಯ ಭ
+ ಾನುವಾರ\nಲೂಕ 20:27–40 · ಆದಿಕಾಂಡ 4:1–
+ 7 · 1 ಪೂರ್ವಕಾಲವೃತ್ತಾಂತ 29:1–19 · ಕ
+ ೀರ್ತನೆ 150:1–6 · ಯೆಶಾಯ 43:16–28 · ಯಾಕ
+ ೋಬ 1:19–27 · 1 ಕೊರಿಂಥಿಯರಿಗೆ 3:16–23 · 
+ ಲೂಕ 21:34–38\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: http
+ s://dailywordreflections.org/?d=2027-09-12&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-09-12&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ರೂಪಾಂತರದ ನ
+ ಂತರದ ಆರನೆಯ ಭಾನುವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-13-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270914
+SUMMARY:ರೂಪಾಂತರದ ನಂತರದ ಆರನೆಯ ವಾ
+ ರದ ಸೋಮವಾರ
+DESCRIPTION:ರೂಪಾಂತರದ ನಂತರದ ಆರನೆಯ ವ
+ ಾರದ ಸೋಮವಾರ\nರೋಮನರಿಗೆ 15:30–33 · ಮ
+ ಾರ್ಕ 11:20–26\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: h
+ ttps://dailywordreflections.org/?d=2027-09-13&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-09-13&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ರೂಪಾಂತರದ ನ
+ ಂತರದ ಆರನೆಯ ವಾರದ ಸೋಮವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-14-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270915
+SUMMARY:ಪವಿತ್ರ ಶಿಲುಬೆಯ ಉನ್ನತೀಕರ
+ ಣ (ಸ್ಲೀಬೋ)
+DESCRIPTION:ಪವಿತ್ರ ಶಿಲುಬೆಯ ಉನ್ನತೀ
+ ಕರಣ (ಸ್ಲೀಬೋ)\nಮತ್ತಾಯ 24:29–36 · ಆದ
+ ಿಕಾಂಡ 48:13–20 · ಸಂಖ್ಯಾಕಾಂಡ 21:4–9 ·
+  1 ಸಮುವೇಲ 17:37–51 · ಯೆಶಾಯ 65:1–7 · ಪ್
+ ರೇಷಿತರ ಕಾರ್ಯಕಲಾಪಗಳು 13:26–39 · 
+ ಗಲಾತ್ಯರಿಗೆ 3:1–14 · ಲೂಕ 21:5–28\n\nಓದ
+ ಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?
+ d=2027-09-14&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-09-14&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪವಿತ್ರ ಶಿಲ
+ ುಬೆಯ ಉನ್ನತೀಕರಣ (ಸ್ಲೀಬೋ)
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-15-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:ವ್ಯಾಕುಲ ಮಾತೆ
+DESCRIPTION:ಸ್ಲೀಬೋ ನಂತರದ ಬುಧವಾರ · ವ
+ ್ಯಾಕುಲ ಮಾತೆ\n2 ಕೊರಿಂಥಿಯರಿಗೆ 
+ 11:16–22 · ಲೂಕ 2:25–35\n\nಓದಿ\, ಪ್ರಾರ್ಥ
+ ಿಸಿ: https://dailywordreflections.org/?d=2027-09-15&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-09-15&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ವ್ಯಾಕುಲ ಮಾ
+ ತೆ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-16-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+SUMMARY:ಕಾರ್ಥೇಜಿನ ಸಂತ ಸಿಪ್ರಿಯನ್
+DESCRIPTION:ಸ್ಲೀಬೋ ನಂತರದ ಗುರುವಾರ · 
+ ಕಾರ್ಥೇಜಿನ ಸಂತ ಸಿಪ್ರಿಯನ್\nಫ
+ ಿಲಿಪ್ಪಿಯರಿಗೆ 1:3–11 · ಯೊವಾನ್ನ 1
+ 7:6–8\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailyword
+ reflections.org/?d=2027-09-16&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-09-16&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಕಾರ್ಥೇಜಿನ 
+ ಸಂತ ಸಿಪ್ರಿಯನ್
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-17-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+SUMMARY:ಶ್ರೀ ಕಿಳಿಲೇತ್ತು ಚಾಕ್ಕೋಚ
+ ್ಚನ್ ಸ್ಮರಣೆ
+DESCRIPTION:ಸ್ಲೀಬೋ ನಂತರದ ಶುಕ್ರವಾರ 
+ · ಶ್ರೀ ಕಿಳಿಲೇತ್ತು ಚಾಕ್ಕೋಚ್
+ ಚನ್ ಸ್ಮರಣೆ\nರೋಮನರಿಗೆ 14:1–6 · ಯ
+ ೊವಾನ್ನ 5:24–29\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸ
+ ಿ: https://dailywordreflections.org/?d=2027-09-17&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-09-17&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಶ್ರೀ ಕಿಳಿಲ
+ ೇತ್ತು ಚಾಕ್ಕೋಚ್ಚನ್ ಸ್ಮರಣೆ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-18-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+SUMMARY:ಸ್ಲೀಬೋ ನಂತರದ ಶನಿವಾರ
+DESCRIPTION:ಸ್ಲೀಬೋ ನಂತರದ ಶನಿವಾರ\nಎಫ
+ ೆಸಿಯರಿಗೆ 6:10–17 · ಮತ್ತಾಯ 16:21–23\n\n
+ ಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections
+ .org/?d=2027-09-18&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-09-18&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸ್ಲೀಬೋ ನಂತ
+ ರದ ಶನಿವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-19-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+SUMMARY:ಸ್ಲೀಬೋ ನಂತರದ ಮೊದಲನೆಯ ಭಾ
+ ನುವಾರ
+DESCRIPTION:ಸ್ಲೀಬೋ ನಂತರದ ಮೊದಲನೆಯ ಭ
+ ಾನುವಾರ\nಲೂಕ 17:20–35 · ಆದಿಕಾಂಡ 42:1
+ –8 · ಹೋಶೇಯ 5:1–7 · ದಾನಿಯೇಲ 4:1–9 · ಯ
+ ೆಶಾಯ 57:14–21 · ಪ್ರೇಷಿತರ ಕಾರ್ಯಕ
+ ಲಾಪಗಳು 3:21–26 · 1 ಕೊರಿಂಥಿಯರಿಗೆ 2
+ :10–15 · ಮಾರ್ಕ 13:28–37\n\nಓದಿ\, ಪ್ರಾರ್
+ ಥಿಸಿ: https://dailywordreflections.org/?d=2027-09-19&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-09-19&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸ್ಲೀಬೋ ನಂತ
+ ರದ ಮೊದಲನೆಯ ಭಾನುವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-20-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270921
+SUMMARY:ಮಲಂಕರ ಪುನರೈಕ್ಯ ದಿನ · ಪುನ
+ ರೈಕ್ಯದ (1930) 97ನೆಯ ವಾರ್ಷಿಕೋತ್ಸ
+ ವ
+DESCRIPTION:ಮಲಂಕರ ಪುನರೈಕ್ಯ ದಿನ · ಪು
+ ನರೈಕ್ಯದ (1930) 97ನೆಯ ವಾರ್ಷಿಕೋತ್
+ ಸವ\nಯೊವಾನ್ನ 17:6–16 · ಆದಿಕಾಂಡ 15:1–
+ 21 · ವಿಮೋಚನಕಾಂಡ 34:10–28 · ಹಬಕ್ಕೂಕ
+  3:17–19 · ಯೆಶಾಯ 41:1–7 · 1 ಯೊವಾನ್ನ 3:11
+ –18 · ಎಫೆಸಿಯರಿಗೆ 4:1–6 · ಯೊವಾನ್ನ
+  17:16–23\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://daily
+ wordreflections.org/?d=2027-09-20&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-09-20&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಮಲಂಕರ ಪುನರ
+ ೈಕ್ಯ ದಿನ · ಪುನರೈಕ್ಯದ (1930) 97ನೆಯ
+  ವಾರ್ಷಿಕೋತ್ಸವ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-21-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270922
+SUMMARY:ಬೆಥನಿ ಸಹೋದರಿಯರ ಸ್ಥಾಪನಾ 
+ ದಿನ (1925)
+DESCRIPTION:ಸ್ಲೀಬೋ ನಂತರದ ಮೊದಲನೆಯ ವ
+ ಾರದ ಮಂಗಳವಾರ · ಬೆಥನಿ ಸಹೋದರಿಯ
+ ರ ಸ್ಥಾಪನಾ ದಿನ (1925)\nರೋಮನರಿಗೆ 3:2
+ 7–31 · ಯೊವಾನ್ನ 15:11–17\n\nಓದಿ\, ಪ್ರಾ
+ ರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-09-21&r=smk
+ &l=kn
+URL:https://dailywordreflections.org/?d=2027-09-21&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಬೆಥನಿ ಸಹೋದ
+ ರಿಯರ ಸ್ಥಾಪನಾ ದಿನ (1925)
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-22-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270923
+SUMMARY:ಸ್ಲೀಬೋ ನಂತರದ ಮೊದಲನೆಯ ವಾ
+ ರದ ಬುಧವಾರ
+DESCRIPTION:ಸ್ಲೀಬೋ ನಂತರದ ಮೊದಲನೆಯ ವ
+ ಾರದ ಬುಧವಾರ\nಕೊಲೊಸ್ಸೆಯರಿಗೆ 4:
+ 7–9 · ಯೊವಾನ್ನ 10:11–16\n\nಓದಿ\, ಪ್ರಾರ
+ ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-09-22&r=smk&l=
+ kn
+URL:https://dailywordreflections.org/?d=2027-09-22&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸ್ಲೀಬೋ ನಂತ
+ ರದ ಮೊದಲನೆಯ ವಾರದ ಬುಧವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-23-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:ಸಂತ ಪಾದ್ರೆ ಪಿಯೋ
+DESCRIPTION:ಸ್ಲೀಬೋ ನಂತರದ ಮೊದಲನೆಯ ವ
+ ಾರದ ಗುರುವಾರ · ಸಂತ ಪಾದ್ರೆ ಪಿ
+ ಯೋ\n1 ಕೊರಿಂಥಿಯರಿಗೆ 14:26–33 · ಲೂಕ 9
+ :1–6\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordr
+ eflections.org/?d=2027-09-23&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-09-23&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸಂತ ಪಾದ್ರೆ
+  ಪಿಯೋ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-24-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
+SUMMARY:ಸ್ಲೀಬೋ ನಂತರದ ಮೊದಲನೆಯ ವಾ
+ ರದ ಶುಕ್ರವಾರ
+DESCRIPTION:ಸ್ಲೀಬೋ ನಂತರದ ಮೊದಲನೆಯ ವ
+ ಾರದ ಶುಕ್ರವಾರ\n1 ಕೊರಿಂಥಿಯರಿಗ
+ ೆ 12:27–31 · ಮತ್ತಾಯ 6:16–18\n\nಓದಿ\, ಪ್ರ
+ ಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-09-24&r=
+ smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-09-24&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸ್ಲೀಬೋ ನಂತ
+ ರದ ಮೊದಲನೆಯ ವಾರದ ಶುಕ್ರವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-25-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270926
+SUMMARY:ಸ್ಲೀಬೋ ನಂತರದ ಮೊದಲನೆಯ ವಾ
+ ರದ ಶನಿವಾರ
+DESCRIPTION:ಸ್ಲೀಬೋ ನಂತರದ ಮೊದಲನೆಯ ವ
+ ಾರದ ಶನಿವಾರ\n1 ಕೊರಿಂಥಿಯರಿಗೆ 15:
+ 12–19 · ಮಾರ್ಕ 13:14–23\n\nಓದಿ\, ಪ್ರಾರ್
+ ಥಿಸಿ: https://dailywordreflections.org/?d=2027-09-25&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-09-25&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸ್ಲೀಬೋ ನಂತ
+ ರದ ಮೊದಲನೆಯ ವಾರದ ಶನಿವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-26-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:ಸ್ಲೀಬೋ ನಂತರದ ಎರಡನೆಯ ಭಾನ
+ ುವಾರ
+DESCRIPTION:ಸ್ಲೀಬೋ ನಂತರದ ಎರಡನೆಯ ಭಾ
+ ನುವಾರ\nಮತ್ತಾಯ 15:1–9 · ಆದಿಕಾಂಡ 42
+ :9–17 · 1 ಅರಸುಗಳು 3:5–9 · ಸುಜ್ಞಾನ ಗ
+ ್ರಂಥ 6:1–9 · ಯೆಶಾಯ 48:12–16 · ಪ್ರೇಷಿ
+ ತರ ಕಾರ್ಯಕಲಾಪಗಳು 5:17–32 · 1 ಕೊರಿ
+ ಂಥಿಯರಿಗೆ 3:1–9 · ಮತ್ತಾಯ 16:5–12\n\nಓ
+ ದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.or
+ g/?d=2027-09-26&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-09-26&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸ್ಲೀಬೋ ನಂತ
+ ರದ ಎರಡನೆಯ ಭಾನುವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-27-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20270928
+SUMMARY:ಸಂತ ವಿನ್ಸೆಂಟ್ ಡಿ ಪಾಲ್
+DESCRIPTION:ಸ್ಲೀಬೋ ನಂತರದ ಎರಡನೆಯ ವಾ
+ ರದ ಸೋಮವಾರ · ಸಂತ ವಿನ್ಸೆಂಟ್ ಡ
+ ಿ ಪಾಲ್\n1 ಕೊರಿಂಥಿಯರಿಗೆ 3:10–17 · 
+ ಮತ್ತಾಯ 25:31–40\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸ
+ ಿ: https://dailywordreflections.org/?d=2027-09-27&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-09-27&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸಂತ ವಿನ್ಸೆ
+ ಂಟ್ ಡಿ ಪಾಲ್
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-28-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20270929
+SUMMARY:ಜಕರಿಯಾಸ್ ಮಾರ್ ಅಥನಾಸಿಯೋಸ
+ ರ ಸ್ಮರಣೆ
+DESCRIPTION:ಸ್ಲೀಬೋ ನಂತರದ ಎರಡನೆಯ ವಾ
+ ರದ ಮಂಗಳವಾರ · ಜಕರಿಯಾಸ್ ಮಾರ್ 
+ ಅಥನಾಸಿಯೋಸರ ಸ್ಮರಣೆ\nಹಿಬ್ರಿಯ
+ ರಿಗೆ 13:7–16 · ಮತ್ತಾಯ 24:45–51 · ಯೊವಾ
+ ನ್ನ 10:11–18\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: http
+ s://dailywordreflections.org/?d=2027-09-28&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-09-28&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಜಕರಿಯಾಸ್ ಮ
+ ಾರ್ ಅಥನಾಸಿಯೋಸರ ಸ್ಮರಣೆ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-29-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20270930
+SUMMARY:ಪ್ರಧಾನದೂತರಾದ ಸಂತ ಮೀಕಾಯೇ
+ ಲ್\, ಸಂತ ಗಬ್ರಿಯೇಲ್ ಮತ್ತು ಸಂತ
+  ರಫಾಯೇಲ್ · ಸ್ಲೀಬೋ ನಂತರದ ಎರಡ
+ ನೆಯ ವಾರದ ಬುಧವಾರ
+DESCRIPTION:ಪ್ರಧಾನದೂತರಾದ ಸಂತ ಮೀಕಾ
+ ಯೇಲ್\, ಸಂತ ಗಬ್ರಿಯೇಲ್ ಮತ್ತು ಸ
+ ಂತ ರಫಾಯೇಲ್ · ಸ್ಲೀಬೋ ನಂತರದ ಎ
+ ರಡನೆಯ ವಾರದ ಬುಧವಾರ\nಗಲಾತ್ಯರ
+ ಿಗೆ 1:6–10 · ಯೊವಾನ್ನ 1:47–51\n\nಓದಿ\, ಪ
+ ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-09
+ -29&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-09-29&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪ್ರಧಾನದೂತ
+ ರಾದ ಸಂತ ಮೀಕಾಯೇಲ್\, ಸಂತ ಗಬ್ರಿ
+ ಯೇಲ್ ಮತ್ತು ಸಂತ ರಫಾಯೇಲ್ · ಸ್
+ ಲೀಬೋ ನಂತರದ ಎರಡನೆಯ ವಾರದ ಬುಧ
+ ವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-30-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:ಸಂತ ಜೆರೋಮ್
+DESCRIPTION:ಸ್ಲೀಬೋ ನಂತರದ ಎರಡನೆಯ ವಾ
+ ರದ ಗುರುವಾರ · ಸಂತ ಜೆರೋಮ್\n2 ತಿ
+ ಮೊಥೆಯನಿಗೆ 3:12–17 · ಮತ್ತಾಯ 15:10–18\n
+ \nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflectio
+ ns.org/?d=2027-09-30&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-09-30&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸಂತ ಜೆರೋಮ್
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-01-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:ಬಾಲಯೇಸುವಿನ ಸಂತ ತೆರೇಸಾ · 
+ ಸ್ಲೀಬೋ ನಂತರದ ಎರಡನೆಯ ವಾರದ ಶ
+ ುಕ್ರವಾರ
+DESCRIPTION:ಬಾಲಯೇಸುವಿನ ಸಂತ ತೆರೇಸಾ 
+ · ಸ್ಲೀಬೋ ನಂತರದ ಎರಡನೆಯ ವಾರದ 
+ ಶುಕ್ರವಾರ\n1 ಕೊರಿಂಥಿಯರಿಗೆ 13:7–
+ 13 · ಮತ್ತಾಯ 18:1–5\n\nಓದಿ\, ಪ್ರಾರ್ಥ
+ ಿಸಿ: https://dailywordreflections.org/?d=2027-10-01&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-10-01&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಬಾಲಯೇಸುವಿ
+ ನ ಸಂತ ತೆರೇಸಾ · ಸ್ಲೀಬೋ ನಂತರದ 
+ ಎರಡನೆಯ ವಾರದ ಶುಕ್ರವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-02-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:ಪವಿತ್ರ ರಕ್ಷಕದೂತರು · ಸ್ಲೀ
+ ಬೋ ನಂತರದ ಎರಡನೆಯ ವಾರದ ಶನಿವಾ
+ ರ
+DESCRIPTION:ಪವಿತ್ರ ರಕ್ಷಕದೂತರು · ಸ್
+ ಲೀಬೋ ನಂತರದ ಎರಡನೆಯ ವಾರದ ಶನಿ
+ ವಾರ\nಹಿಬ್ರಿಯರಿಗೆ 1:5–14 · ಮತ್ತಾ
+ ಯ 18:10–14\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://da
+ ilywordreflections.org/?d=2027-10-02&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-10-02&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪವಿತ್ರ ರಕ್
+ ಷಕದೂತರು · ಸ್ಲೀಬೋ ನಂತರದ ಎರಡನ
+ ೆಯ ವಾರದ ಶನಿವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-03-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:ಸ್ಲೀಬೋ ನಂತರದ ಮೂರನೆಯ ಭಾನ
+ ುವಾರ
+DESCRIPTION:ಸ್ಲೀಬೋ ನಂತರದ ಮೂರನೆಯ ಭಾ
+ ನುವಾರ\nಮತ್ತಾಯ 18:15–20 · ಆದಿಕಾಂಡ 
+ 42:18–21 · ಜ್ಞಾನೋಕ್ತಿಗಳು 1:2–9 · ಯೆ
+ ರೆಮೀಯ 31:7–9 · ಯೆಶಾಯ 48:12–16 · ಪ್ರೇ
+ ಷಿತರ ಕಾರ್ಯಕಲಾಪಗಳು 7:1–8 · ರೋಮ
+ ನರಿಗೆ 8:9–11 · ಮತ್ತಾಯ 18:21–35\n\nಓದಿ\,
+  ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=202
+ 7-10-03&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-10-03&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸ್ಲೀಬೋ ನಂತ
+ ರದ ಮೂರನೆಯ ಭಾನುವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-04-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271005
+SUMMARY:ಅಸ್ಸಿಸಿಯ ಸಂತ ಫ್ರಾನ್ಸಿಸ್
+  · ಸ್ಲೀಬೋ ನಂತರದ ಮೂರನೆಯ ವಾರದ 
+ ಸೋಮವಾರ
+DESCRIPTION:ಅಸ್ಸಿಸಿಯ ಸಂತ ಫ್ರಾನ್ಸಿ
+ ಸ್ · ಸ್ಲೀಬೋ ನಂತರದ ಮೂರನೆಯ ವಾ
+ ರದ ಸೋಮವಾರ\n2 ತಿಮೊಥೆಯನಿಗೆ 3:1–9 
+ · ಲೂಕ 6:39–42\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: ht
+ tps://dailywordreflections.org/?d=2027-10-04&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-10-04&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಅಸ್ಸಿಸಿಯ ಸ
+ ಂತ ಫ್ರಾನ್ಸಿಸ್ · ಸ್ಲೀಬೋ ನಂತರ
+ ದ ಮೂರನೆಯ ವಾರದ ಸೋಮವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-05-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+SUMMARY:ಸಂತ ಫೌಸ್ಟಿನಾ · ಸ್ಲೀಬೋ ನಂ
+ ತರದ ಮೂರನೆಯ ವಾರದ ಮಂಗಳವಾರ
+DESCRIPTION:ಸಂತ ಫೌಸ್ಟಿನಾ · ಸ್ಲೀಬೋ ನ
+ ಂತರದ ಮೂರನೆಯ ವಾರದ ಮಂಗಳವಾರ\nಗ
+ ಲಾತ್ಯರಿಗೆ 6:14–17 · ಮತ್ತಾಯ 11:25–30\n
+ \nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflectio
+ ns.org/?d=2027-10-05&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-10-05&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸಂತ ಫೌಸ್ಟಿ
+ ನಾ · ಸ್ಲೀಬೋ ನಂತರದ ಮೂರನೆಯ ವಾ
+ ರದ ಮಂಗಳವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-06-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271007
+SUMMARY:ಸ್ಲೀಬೋ ನಂತರದ ಮೂರನೆಯ ವಾರ
+ ದ ಬುಧವಾರ
+DESCRIPTION:ಸ್ಲೀಬೋ ನಂತರದ ಮೂರನೆಯ ವಾ
+ ರದ ಬುಧವಾರ\nಕೊಲೊಸ್ಸೆಯರಿಗೆ 1:3
+ –6 · ಲೂಕ 6:46–49\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸ
+ ಿ: https://dailywordreflections.org/?d=2027-10-06&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-10-06&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸ್ಲೀಬೋ ನಂತ
+ ರದ ಮೂರನೆಯ ವಾರದ ಬುಧವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-07-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+SUMMARY:ಜಪಮಾಲೆಯ ಹಬ್ಬ
+DESCRIPTION:ಸ್ಲೀಬೋ ನಂತರದ ಮೂರನೆಯ ವಾ
+ ರದ ಗುರುವಾರ · ಜಪಮಾಲೆಯ ಹಬ್ಬ\nಕ
+ ೊಲೊಸ್ಸೆಯರಿಗೆ 1:15–20 · ಲೂಕ 1:46–55\n\
+ nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflection
+ s.org/?d=2027-10-07&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-10-07&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಜಪಮಾಲೆಯ ಹಬ
+ ್ಬ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-08-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:ಸ್ಲೀಬೋ ನಂತರದ ಮೂರನೆಯ ವಾರ
+ ದ ಶುಕ್ರವಾರ
+DESCRIPTION:ಸ್ಲೀಬೋ ನಂತರದ ಮೂರನೆಯ ವಾ
+ ರದ ಶುಕ್ರವಾರ\nಗಲಾತ್ಯರಿಗೆ 5:16–2
+ 1 · ಲೂಕ 9:51–56\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: 
+ https://dailywordreflections.org/?d=2027-10-08&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-10-08&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸ್ಲೀಬೋ ನಂತ
+ ರದ ಮೂರನೆಯ ವಾರದ ಶುಕ್ರವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-09-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:ಗೋತ್ರಪಿತೃ ಅಬ್ರಹಾಮ
+DESCRIPTION:ಸ್ಲೀಬೋ ನಂತರದ ಮೂರನೆಯ ವಾ
+ ರದ ಶನಿವಾರ · ಗೋತ್ರಪಿತೃ ಅಬ್ರಹ
+ ಾಮ\nರೋಮನರಿಗೆ 4:1–8 · ಯೊವಾನ್ನ 8:39
+ –47\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordre
+ flections.org/?d=2027-10-09&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-10-09&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಗೋತ್ರಪಿತೃ 
+ ಅಬ್ರಹಾಮ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-10-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:ಸ್ಲೀಬೋ ನಂತರದ ನಾಲ್ಕನೆಯ ಭ
+ ಾನುವಾರ
+DESCRIPTION:ಸ್ಲೀಬೋ ನಂತರದ ನಾಲ್ಕನೆಯ 
+ ಭಾನುವಾರ\nಮಾರ್ಕ 10:1–16 · ಸಂಖ್ಯಾ
+ ಕಾಂಡ 29:35–40 · 1 ಅರಸುಗಳು 8:22–30 · ಕೀ
+ ರ್ತನೆ 42:1–11 · ಯೆಶಾಯ 54:5–8 · ಯಾಕೋಬ
+  2:18–26 · ಕೊಲೊಸ್ಸೆಯರಿಗೆ 1:21–26 · ಲ
+ ೂಕ 16:13–18\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https:/
+ /dailywordreflections.org/?d=2027-10-10&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-10-10&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸ್ಲೀಬೋ ನಂತ
+ ರದ ನಾಲ್ಕನೆಯ ಭಾನುವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-11-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:ಶೆಮ್ಮಾಶರಾದ ಮಾರ್ ಫೀಲಿಪ್ಪ
+ ೋಸ್ · ಸಂತ ಇಪ್ಪತ್ತಮೂರನೆಯ ಜಾನ
+ ್
+DESCRIPTION:ಸ್ಲೀಬೋ ನಂತರದ ನಾಲ್ಕನೆಯ 
+ ವಾರದ ಸೋಮವಾರ · ಶೆಮ್ಮಾಶರಾದ ಮಾ
+ ರ್ ಫೀಲಿಪ್ಪೋಸ್ · ಸಂತ ಇಪ್ಪತ್ತ
+ ಮೂರನೆಯ ಜಾನ್\nಕೊಲೊಸ್ಸೆಯರಿಗೆ
+  3:22–25 · ಲೂಕ 6:46–48\n\nಓದಿ\, ಪ್ರಾರ್ಥ
+ ಿಸಿ: https://dailywordreflections.org/?d=2027-10-11&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-10-11&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಶೆಮ್ಮಾಶರಾ
+ ದ ಮಾರ್ ಫೀಲಿಪ್ಪೋಸ್ · ಸಂತ ಇಪ್
+ ಪತ್ತಮೂರನೆಯ ಜಾನ್
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-12-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271013
+SUMMARY:ಸಂತ ಕಾರ್ಲೋ ಅಕ್ಯೂಟಿಸ್
+DESCRIPTION:ಸ್ಲೀಬೋ ನಂತರದ ನಾಲ್ಕನೆಯ 
+ ವಾರದ ಮಂಗಳವಾರ · ಸಂತ ಕಾರ್ಲೋ ಅ
+ ಕ್ಯೂಟಿಸ್\nಫಿಲಿಪ್ಪಿಯರಿಗೆ 4:12
+ –14 · ಮತ್ತಾಯ 5:13–16\n\nಓದಿ\, ಪ್ರಾರ್
+ ಥಿಸಿ: https://dailywordreflections.org/?d=2027-10-12&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-10-12&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸಂತ ಕಾರ್ಲೋ
+  ಅಕ್ಯೂಟಿಸ್
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-13-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271014
+SUMMARY:ಮಾರ್ ಕಾರ್ಪೋಸ್
+DESCRIPTION:ಸ್ಲೀಬೋ ನಂತರದ ನಾಲ್ಕನೆಯ 
+ ವಾರದ ಬುಧವಾರ · ಮಾರ್ ಕಾರ್ಪೋಸ್
+ \n1 ಕೊರಿಂಥಿಯರಿಗೆ 7:8–16 · ಮಾರ್ಕ 10:
+ 17–27\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailyword
+ reflections.org/?d=2027-10-13&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-10-13&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಮಾರ್ ಕಾರ್ಪ
+ ೋಸ್
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-14-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:ಸ್ಲೀಬೋ ನಂತರದ ನಾಲ್ಕನೆಯ ವ
+ ಾರದ ಗುರುವಾರ
+DESCRIPTION:ಸ್ಲೀಬೋ ನಂತರದ ನಾಲ್ಕನೆಯ 
+ ವಾರದ ಗುರುವಾರ\n1 ತಿಮೊಥೇಯನಿಗೆ 
+ 3:8–13 · ಮತ್ತಾಯ 10:34–39\n\nಓದಿ\, ಪ್ರಾರ
+ ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-10-14&r=smk&l=
+ kn
+URL:https://dailywordreflections.org/?d=2027-10-14&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸ್ಲೀಬೋ ನಂತ
+ ರದ ನಾಲ್ಕನೆಯ ವಾರದ ಗುರುವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-15-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:ಆವಿಲದ ಸಂತ ತೆರೇಸಾ
+DESCRIPTION:ಸ್ಲೀಬೋ ನಂತರದ ನಾಲ್ಕನೆಯ 
+ ವಾರದ ಶುಕ್ರವಾರ · ಆವಿಲದ ಸಂತ ತ
+ ೆರೇಸಾ\n1 ಕೊರಿಂಥಿಯರಿಗೆ 1:26–31 · ಯ
+ ೊವಾನ್ನ 12:24–26\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸ
+ ಿ: https://dailywordreflections.org/?d=2027-10-15&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-10-15&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಆವಿಲದ ಸಂತ 
+ ತೆರೇಸಾ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-16-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+SUMMARY:ಸ್ಲೀಬೋ ನಂತರದ ನಾಲ್ಕನೆಯ ವ
+ ಾರದ ಶನಿವಾರ
+DESCRIPTION:ಸ್ಲೀಬೋ ನಂತರದ ನಾಲ್ಕನೆಯ 
+ ವಾರದ ಶನಿವಾರ\nಕೊಲೊಸ್ಸೆಯರಿಗೆ
+  2:20–3:4 · ಯೊವಾನ್ನ 14:21–24\n\nಓದಿ\, ಪ್ರ
+ ಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-10-16&r=
+ smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-10-16&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸ್ಲೀಬೋ ನಂತ
+ ರದ ನಾಲ್ಕನೆಯ ವಾರದ ಶನಿವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-17-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271017
+DTEND;VALUE=DATE:20271018
+SUMMARY:ಸ್ಲೀಬೋ ನಂತರದ ಐದನೆಯ ಭಾನು
+ ವಾರ
+DESCRIPTION:ಸ್ಲೀಬೋ ನಂತರದ ಐದನೆಯ ಭಾನ
+ ುವಾರ\nಲೂಕ 20:27–40 · ಯಾಜಕಕಾಂಡ 2:1–3 
+ · ಕೀರ್ತನೆ 46:1–11 · 2 ಸಮುವೇಲ 3:17–21 · 
+ ಯೆಶಾಯ 40:27–31 · ಪ್ರೇಷಿತರ ಕಾರ್ಯ
+ ಕಲಾಪಗಳು 22:22–29 · 1 ತಿಮೊಥೇಯನಿಗೆ 
+ 6:13–21 · ಮತ್ತಾಯ 23:1–12\n\nಓದಿ\, ಪ್ರಾರ
+ ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-10-17&r=smk&l=
+ kn
+URL:https://dailywordreflections.org/?d=2027-10-17&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸ್ಲೀಬೋ ನಂತ
+ ರದ ಐದನೆಯ ಭಾನುವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-18-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+SUMMARY:ಸುವಾರ್ತಾಲೇಖಕರಾದ ಸಂತ ಲೂಕ
+  · ಸ್ಲೀಬೋ ನಂತರದ ಐದನೆಯ ವಾರದ ಸ
+ ೋಮವಾರ
+DESCRIPTION:ಸುವಾರ್ತಾಲೇಖಕರಾದ ಸಂತ ಲ
+ ೂಕ · ಸ್ಲೀಬೋ ನಂತರದ ಐದನೆಯ ವಾರ
+ ದ ಸೋಮವಾರ\nಕೊಲೊಸ್ಸೆಯರಿಗೆ 2:12–1
+ 5 · ಲೂಕ 10:1–12\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: 
+ https://dailywordreflections.org/?d=2027-10-18&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-10-18&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸುವಾರ್ತಾಲ
+ ೇಖಕರಾದ ಸಂತ ಲೂಕ · ಸ್ಲೀಬೋ ನಂತ
+ ರದ ಐದನೆಯ ವಾರದ ಸೋಮವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-19-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271020
+SUMMARY:ಸ್ಲೀಬೋ ನಂತರದ ಐದನೆಯ ವಾರದ 
+ ಮಂಗಳವಾರ
+DESCRIPTION:ಸ್ಲೀಬೋ ನಂತರದ ಐದನೆಯ ವಾರ
+ ದ ಮಂಗಳವಾರ\n2 ತಿಮೊಥೆಯನಿಗೆ 4:9–17 
+ · ಲೂಕ 10:21–24\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: h
+ ttps://dailywordreflections.org/?d=2027-10-19&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-10-19&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸ್ಲೀಬೋ ನಂತ
+ ರದ ಐದನೆಯ ವಾರದ ಮಂಗಳವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-20-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:ಪ್ರವಾದಿ ಯೋವೇಲ
+DESCRIPTION:ಸ್ಲೀಬೋ ನಂತರದ ಐದನೆಯ ವಾರ
+ ದ ಬುಧವಾರ · ಪ್ರವಾದಿ ಯೋವೇಲ\n1 ಥ
+ ೆಸಲೋನಿಕದವರಿಗೆ 1:2–5 · ಲೂಕ 12:49–53\
+ n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflecti
+ ons.org/?d=2027-10-20&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-10-20&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಪ್ರವಾದಿ ಯೋ
+ ವೇಲ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-21-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271022
+SUMMARY:ಸ್ಲೀಬೋ ನಂತರದ ಐದನೆಯ ವಾರದ 
+ ಗುರುವಾರ
+DESCRIPTION:ಸ್ಲೀಬೋ ನಂತರದ ಐದನೆಯ ವಾರ
+ ದ ಗುರುವಾರ\nಗಲಾತ್ಯರಿಗೆ 3:21–25 · 
+ ಮತ್ತಾಯ 5:27–30\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸ
+ ಿ: https://dailywordreflections.org/?d=2027-10-21&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-10-21&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸ್ಲೀಬೋ ನಂತ
+ ರದ ಐದನೆಯ ವಾರದ ಗುರುವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-22-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:ಮಾರ್ ಹಿಲಾರಿಯೋನ್ · ಸಂತ ದ್
+ ವಿತೀಯ ಜಾನ್ ಪಾಲ್
+DESCRIPTION:ಸ್ಲೀಬೋ ನಂತರದ ಐದನೆಯ ವಾರ
+ ದ ಶುಕ್ರವಾರ · ಮಾರ್ ಹಿಲಾರಿಯೋನ
+ ್ · ಸಂತ ದ್ವಿತೀಯ ಜಾನ್ ಪಾಲ್\nಫಿ
+ ಲೆಮೋನನಿಗೆ 8–16 · ಮತ್ತಾಯ 9:35–38\n\n
+ ಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailywordreflections
+ .org/?d=2027-10-22&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-10-22&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಮಾರ್ ಹಿಲಾರ
+ ಿಯೋನ್ · ಸಂತ ದ್ವಿತೀಯ ಜಾನ್ ಪಾ
+ ಲ್
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-23-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271024
+SUMMARY:ಅಲ್ಫಾಯನ ಮಗನಾದ ಪ್ರೇಷಿತ ಮ
+ ಾರ್ ಯಾಕೋಬ್ (ಸಂತ ಯಾಕೋಬ)
+DESCRIPTION:ಸ್ಲೀಬೋ ನಂತರದ ಐದನೆಯ ವಾರ
+ ದ ಶನಿವಾರ · ಅಲ್ಫಾಯನ ಮಗನಾದ ಪ್
+ ರೇಷಿತ ಮಾರ್ ಯಾಕೋಬ್ (ಸಂತ ಯಾಕೋ
+ ಬ)\nಗಲಾತ್ಯರಿಗೆ 1:11–17 · ಮತ್ತಾಯ 13:
+ 53–58\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://dailyword
+ reflections.org/?d=2027-10-23&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-10-23&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಅಲ್ಫಾಯನ ಮಗ
+ ನಾದ ಪ್ರೇಷಿತ ಮಾರ್ ಯಾಕೋಬ್ (ಸಂ
+ ತ ಯಾಕೋಬ)
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-24-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+SUMMARY:ಸ್ಲೀಬೋ ನಂತರದ ಆರನೆಯ ಭಾನು
+ ವಾರ · ಮಿಷನ್ ಭಾನುವಾರ
+DESCRIPTION:ಸ್ಲೀಬೋ ನಂತರದ ಆರನೆಯ ಭಾನ
+ ುವಾರ · ಮಿಷನ್ ಭಾನುವಾರ\nಲೂಕ 12:13
+ –21 · ವಿಮೋಚನಕಾಂಡ 12:43–51 · ಯೋಬ 23:1–7
+  · ಎಜ್ರ 10:18–22 · ಯೆಶಾಯ 52:7–15 · 1 ಪೇತ
+ ್ರ 2:13–17 · 1 ಕೊರಿಂಥಿಯರಿಗೆ 6:9–11 · 
+ ಮತ್ತಾಯ 25:31–46 · ಮತ್ತಾಯ 28:16–20 · ಆದ
+ ಿಕಾಂಡ 42:29–38 · ಸಿರಾಕನ ಗ್ರಂಥ 35:1–
+ 13 · ಜ್ಞಾನೋಕ್ತಿಗಳು 27:1–9 · ಯೆಶಾ
+ ಯ 6:8–13 · ಪ್ರೇಷಿತರ ಕಾರ್ಯಕಲಾಪಗ
+ ಳು 22:17–21 · ರೋಮನರಿಗೆ 10:14–20 · ಮಾರ್
+ ಕ 16:14–18\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: https://da
+ ilywordreflections.org/?d=2027-10-24&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-10-24&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸ್ಲೀಬೋ ನಂತ
+ ರದ ಆರನೆಯ ಭಾನುವಾರ · ಮಿಷನ್ ಭಾ
+ ನುವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-25-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271026
+SUMMARY:ಸ್ಲೀಬೋ ನಂತರದ ಆರನೆಯ ವಾರದ 
+ ಸೋಮವಾರ
+DESCRIPTION:ಸ್ಲೀಬೋ ನಂತರದ ಆರನೆಯ ವಾರ
+ ದ ಸೋಮವಾರ\n1 ತಿಮೊಥೇಯನಿಗೆ 5:1–2 · 
+ ಲೂಕ 12:35–40\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: http
+ s://dailywordreflections.org/?d=2027-10-25&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-10-25&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸ್ಲೀಬೋ ನಂತ
+ ರದ ಆರನೆಯ ವಾರದ ಸೋಮವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-26-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271027
+SUMMARY:ಸ್ಲೀಬೋ ನಂತರದ ಆರನೆಯ ವಾರದ 
+ ಮಂಗಳವಾರ
+DESCRIPTION:ಸ್ಲೀಬೋ ನಂತರದ ಆರನೆಯ ವಾರ
+ ದ ಮಂಗಳವಾರ\n2 ಕೊರಿಂಥಿಯರಿಗೆ 8:16
+ –24 · ಮಾರ್ಕ 12:32–34\n\nಓದಿ\, ಪ್ರಾರ್ಥ
+ ಿಸಿ: https://dailywordreflections.org/?d=2027-10-26&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-10-26&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸ್ಲೀಬೋ ನಂತ
+ ರದ ಆರನೆಯ ವಾರದ ಮಂಗಳವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-27-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+SUMMARY:ಸ್ಲೀಬೋ ನಂತರದ ಆರನೆಯ ವಾರದ 
+ ಬುಧವಾರ
+DESCRIPTION:ಸ್ಲೀಬೋ ನಂತರದ ಆರನೆಯ ವಾರ
+ ದ ಬುಧವಾರ\n2 ಕೊರಿಂಥಿಯರಿಗೆ 7:5–13 
+ · ಮಾರ್ಕ 12:38–40\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸ
+ ಿ: https://dailywordreflections.org/?d=2027-10-27&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-10-27&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸ್ಲೀಬೋ ನಂತ
+ ರದ ಆರನೆಯ ವಾರದ ಬುಧವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-28-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:ಸ್ಲೀಬೋ ನಂತರದ ಆರನೆಯ ವಾರದ 
+ ಗುರುವಾರ
+DESCRIPTION:ಸ್ಲೀಬೋ ನಂತರದ ಆರನೆಯ ವಾರ
+ ದ ಗುರುವಾರ\n2 ಕೊರಿಂಥಿಯರಿಗೆ 9:1–
+ 5 · ಮಾರ್ಕ 13:32–37\n\nಓದಿ\, ಪ್ರಾರ್ಥಿ
+ ಸಿ: https://dailywordreflections.org/?d=2027-10-28&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-10-28&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸ್ಲೀಬೋ ನಂತ
+ ರದ ಆರನೆಯ ವಾರದ ಗುರುವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-29-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:ಸ್ಲೀಬೋ ನಂತರದ ಆರನೆಯ ವಾರದ 
+ ಶುಕ್ರವಾರ
+DESCRIPTION:ಸ್ಲೀಬೋ ನಂತರದ ಆರನೆಯ ವಾರ
+ ದ ಶುಕ್ರವಾರ\n2 ಕೊರಿಂಥಿಯರಿಗೆ 8:8
+ –15 · ಲೂಕ 8:22–25\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸ
+ ಿ: https://dailywordreflections.org/?d=2027-10-29&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-10-29&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸ್ಲೀಬೋ ನಂತ
+ ರದ ಆರನೆಯ ವಾರದ ಶುಕ್ರವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-30-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:ಸ್ಲೀಬೋ ನಂತರದ ಆರನೆಯ ವಾರದ 
+ ಶನಿವಾರ
+DESCRIPTION:ಸ್ಲೀಬೋ ನಂತರದ ಆರನೆಯ ವಾರ
+ ದ ಶನಿವಾರ\n2 ಕೊರಿಂಥಿಯರಿಗೆ 13:1–4 
+ · ಲೂಕ 8:1–3\n\nಓದಿ\, ಪ್ರಾರ್ಥಿಸಿ: http
+ s://dailywordreflections.org/?d=2027-10-30&r=smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-10-30&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಸ್ಲೀಬೋ ನಂತ
+ ರದ ಆರನೆಯ ವಾರದ ಶನಿವಾರ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-31-smk-kn@dailywordreflections.org
+DTSTAMP:20261229T055721Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:ಕೂದೋಶ್ ಈತ್ತೋ ಭಾನುವಾರ · ಸ
+ ಭೆಯ ಪವಿತ್ರೀಕರಣ
+DESCRIPTION:ಕೂದೋಶ್ ಈತ್ತೋ ಭಾನುವಾರ · 
+ ಸಭೆಯ ಪವಿತ್ರೀಕರಣ\nಮಾರ್ಕ 8:27–30 
+ · ವಿಮೋಚನಕಾಂಡ 40:1–5 · 1 ಅರಸುಗಳು 6:
+ 1–8 · ಯೆಹೆಜ್ಕೇಲ 10:1–5\, 18–22 · ಯೆಶಾ
+ ಯ 6:1–8 · 1 ಪೇತ್ರ 2:1–12 · ಎಫೆಸಿಯರಿಗ
+ ೆ 2:14–22 · ಮತ್ತಾಯ 16:13–23\n\nಓದಿ\, ಪ್ರ
+ ಾರ್ಥಿಸಿ: https://dailywordreflections.org/?d=2027-10-31&r=
+ smk&l=kn
+URL:https://dailywordreflections.org/?d=2027-10-31&r=smk&l=kn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ನಾಳೆಯ ವಾಕ್ಯ: ಕೂದೋಶ್ ಈತ್
+ ತೋ ಭಾನುವಾರ · ಸಭೆಯ ಪವಿತ್ರೀಕರ
+ ಣ
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+name: Evening reminder
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'evening (7 pm local), now (test, at once) or dry'
+        default: 'now'
+permissions:
+  contents: read
+concurrency: reminder
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Send tomorrow's reminder
+        env:
+          ONESIGNAL_API_KEY: ${{ secrets.ONESIGNAL_API_KEY }}
+          MODE: ${{ github.event.inputs.mode || 'evening' }}
+        run: python3 tools/reminder_send.py

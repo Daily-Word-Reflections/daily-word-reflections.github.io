@@ -1,0 +1,14 @@
+/* Daily Word: one standard image/card component (.dwm) for Saints, Apparitions, Miracles, Fathers, Apologetics */
+.dwm{margin:12px 0;max-width:800px}
+.dwm-frame{position:relative;aspect-ratio:4/5;max-height:420px;border-radius:12px;overflow:hidden;background:#f3efe6}
+.dwm-frame img{width:100%;height:100%;object-fit:cover;display:block}
+.dwm-cap{font-size:.78rem;line-height:1.35;color:#666;margin-top:6px}
+.dwm-cap a{color:inherit}
+.dwm-fb{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#f6e7b4;text-align:center;padding:16px;box-sizing:border-box}
+.dwm-fb svg{width:38%;max-width:150px;height:auto}
+.dwm-fb b{font:600 1rem/1.3 Georgia,serif;color:#fff}
+.dwm-fb small{opacity:.75;font-size:.72rem;letter-spacing:.06em}
+.dwm-c-white{background:linear-gradient(160deg,#8a6d2b,#c9a54c)} .dwm-c-red{background:linear-gradient(160deg,#6d1018,#a3222c)}
+.dwm-c-green{background:linear-gradient(160deg,#1d4a2c,#2f7046)} .dwm-c-violet{background:linear-gradient(160deg,#3b1f5c,#5d3a86)}
+.dwm-c-blue{background:linear-gradient(160deg,#1c3766,#3460a3)} .dwm-c-rose{background:linear-gradient(160deg,#8a4157,#b86b82)}
+@media print{.dwm-frame{max-height:260px}}
