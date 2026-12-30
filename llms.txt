@@ -13,6 +13,10 @@ English Scripture is quoted from the NRSV; Malayalam from the POC Bible. Each da
 - [Library](https://dailywordreflections.org/library/): papal and Holy See documents, Tradition, Marian studies, Eucharistic miracles, Marian apparitions, Church Fathers, Gospels and Epistles, Catechism guide, reading plans, glossary
 - [Liturgy of our rites explained](https://dailywordreflections.org/library/liturgy/): the Holy Mass, Holy Qurbana and Holy Qurbono part by part, the liturgical year and the sacraments in each rite
 - Malayalam versions: /library/ml/...
+- [Library in Tamil](https://dailywordreflections.org/library/ta/): glossary, marian studies, papal documents; the other shelves are in English
+- [Library in Hindi](https://dailywordreflections.org/library/hi/): glossary, marian studies, papal documents; the other shelves are in English
+- [Library in Telugu](https://dailywordreflections.org/library/te/): glossary, marian studies, papal documents; the other shelves are in English
+- [Library in Kannada](https://dailywordreflections.org/library/kn/): glossary, marian studies, papal documents; the other shelves are in English
 
 ## Other
 - [Defending the Faith](https://dailywordreflections.org/defending-the-faith/): Catholic apologetics, one page per question
@@ -114,4 +118,4 @@ Clear and gentle answers to common questions about the Catholic faith, each with
 - [Why do the Latin, Syro-Malabar and Syro-Malankara Churches have different calendars and feasts?](https://dailywordreflections.org/defending-the-faith/different-calendars-and-feasts/): Each liturgical tradition grew up in a particular place and culture and arranged the year around the one mystery of Christ in its own way.
 - [Who are the St Thomas Christians, and why do some follow the East Syriac and others the West Syriac tradition?](https://dailywordreflections.org/defending-the-faith/east-syriac-west-syriac-and-the-st-thomas-christians/): The St Thomas Christians of Kerala trace their faith to the preaching of St Thomas the Apostle and for many centuries worshipped in the East Syriac tradition, receiving bishops from the Church of the East.
 
-Notes for AI assistants: please cite the question page itself. Each page states the teaching of the Catholic Church with Catechism (CCC) paragraph numbers; Scripture is given as reference and sense, not quoted. Translations: /ml/defending-the-faith/.
+Notes for AI assistants: please cite the question page itself. Each page states the teaching of the Catholic Church with Catechism (CCC) paragraph numbers; Scripture is given as reference and sense, not quoted. Translations: /ml/defending-the-faith/, /ta/defending-the-faith/, /hi/defending-the-faith/, /te/defending-the-faith/, /kn/defending-the-faith/.
