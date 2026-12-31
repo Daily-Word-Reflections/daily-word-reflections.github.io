@@ -13,10 +13,10 @@ English Scripture is quoted from the NRSV; Malayalam from the POC Bible. Each da
 - [Library](https://dailywordreflections.org/library/): papal and Holy See documents, Tradition, Marian studies, Eucharistic miracles, Marian apparitions, Church Fathers, Gospels and Epistles, Catechism guide, reading plans, glossary
 - [Liturgy of our rites explained](https://dailywordreflections.org/library/liturgy/): the Holy Mass, Holy Qurbana and Holy Qurbono part by part, the liturgical year and the sacraments in each rite
 - Malayalam versions: /library/ml/...
-- [Library in Tamil](https://dailywordreflections.org/library/ta/): catechism, glossary, marian studies, papal documents, prayers, reading plans, tradition; the other shelves are in English
-- [Library in Hindi](https://dailywordreflections.org/library/hi/): catechism, glossary, marian studies, papal documents, prayers, reading plans, tradition; the other shelves are in English
-- [Library in Telugu](https://dailywordreflections.org/library/te/): catechism, glossary, marian studies, papal documents, prayers, reading plans, tradition; the other shelves are in English
-- [Library in Kannada](https://dailywordreflections.org/library/kn/): catechism, glossary, marian studies, papal documents, prayers, reading plans, tradition; the other shelves are in English
+- [Library in Tamil](https://dailywordreflections.org/library/ta/): catechism, church fathers, eucharistic miracles, glossary, gospels epistles, marian apparitions, marian studies, papal documents, prayers, reading plans, tradition; the other shelves are in English
+- [Library in Hindi](https://dailywordreflections.org/library/hi/): catechism, church fathers, eucharistic miracles, glossary, gospels epistles, marian apparitions, marian studies, papal documents, prayers, reading plans, tradition; the other shelves are in English
+- [Library in Telugu](https://dailywordreflections.org/library/te/): catechism, church fathers, eucharistic miracles, glossary, gospels epistles, marian apparitions, marian studies, papal documents, prayers, reading plans, tradition; the other shelves are in English
+- [Library in Kannada](https://dailywordreflections.org/library/kn/): catechism, church fathers, eucharistic miracles, glossary, gospels epistles, marian apparitions, marian studies, papal documents, prayers, reading plans, tradition; the other shelves are in English
 
 ## Other
 - [Defending the Faith](https://dailywordreflections.org/defending-the-faith/): Catholic apologetics, one page per question
